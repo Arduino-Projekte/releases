@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.19.5",
+  "version": "0.19.6",
   "notes": {
-    "de": "Firmwarefreigaben können im SMB-Webordner der NAS abgelegt werden. Beim Update übernehmen die Gateways die zentrale LAN-Updateadresse. Datenbank-Schema 10.",
-    "en": "Publish approved firmware to a NAS web folder over SMB. Gateways adopt the central LAN update URL when an update starts. Database schema 10."
+    "de": "Gateways werden parallel abgeholt, Timeouts kürzer. Eine nicht bis zum Ende lesbare Gateway-Historie wird gemeldet. Die Speicherprüfung bei der Inbetriebnahme funktioniert wieder. Datenbank-Schema 10.",
+    "en": "Gateways are collected in parallel with shorter timeouts. A gateway history that cannot be read to the end is reported. The commissioning storage check works again. Database schema 10."
   }
 }

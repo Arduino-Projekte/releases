@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.19.5",
+  "version": "0.19.6",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.19.5-debian13-amd64-python313.tar.gz",
-  "sha256": "4023ef4acc3e30a87c8fc9e56643466eebf98c9501ba5b95559d51a396af4da6",
+  "file": "FCG-Zentrale-0.19.6-debian13-amd64-python313.tar.gz",
+  "sha256": "e7e78718e5c5a9d644e95bf84dd786737cd54bcfd8a1e0deea9956933de3fd19",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Firmwarefreigaben k\u00f6nnen im SMB-Webordner der NAS abgelegt werden. Beim Update \u00fcbernehmen die Gateways die zentrale LAN-Updateadresse. Datenbank-Schema 10.",
-    "en": "Publish approved firmware to a NAS web folder over SMB. Gateways adopt the central LAN update URL when an update starts. Database schema 10."
+    "de": "Gateways werden parallel abgeholt, Timeouts k\u00fcrzer. Eine nicht bis zum Ende lesbare Gateway-Historie wird gemeldet. Die Speicherpr\u00fcfung bei der Inbetriebnahme funktioniert wieder. Datenbank-Schema 10.",
+    "en": "Gateways are collected in parallel with shorter timeouts. A gateway history that cannot be read to the end is reported. The commissioning storage check works again. Database schema 10."
   },
-  "signature": "MEUCIHSZAQZqO80K9uE6ralrScZC2/gZMeq4HWw1RCKI2ugcAiEAvYWzEupFfKJPsiI/Cx0RZGmdpXaykyxZzWahzLl3mrk="
+  "signature": "MEUCIQD3HMTPIJWn4igrbRyBa7/MD+bjb/ClsGmsga4Hvk+yLQIgfFzkP0aMOkhWUxQV9MknVxR3A5IFfeqpQANULi51Qdk="
 }
