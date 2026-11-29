@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V4.26.11.29.1",
+            "bin": "word-clock-IV_V4.26.11.29.1.bin",
+            "sha256": "df522a95ada8de8502d21ee1383f54bd7ec4177108c1a4470ee0f4139d1234f1",
+            "date": "2026-11-29",
+            "note": "Fluessigere Anzeige: kein schwarzer Blitz mehr bei jeder Einstellungsaenderung (Web/HA), Laufschrift laeuft im Pixeltakt ohne Stottern, gleichmaessiger Frame-Takt, LED-Ausgabe per DMA im Hintergrund, MQTT-Discovery und Speichern halten die Uhr nicht mehr an, schlankere Statusabfrage, klassische Effekte als Wortwechsel loeschen die Matrix"
+        },
+        {
             "version": "V4.26.11.26.1",
             "bin": "word-clock-IV_V4.26.11.26.1.bin",
             "sha256": "4fae875042c7100708d0bb3cf6f9ccaa2912bda2c9753b2d8393559847ef55bc",
@@ -27,13 +34,6 @@
             "sha256": "20bb297243f2a6ee0be5a9a08d919ef612467fa3fbd314c7a2dc18be8eb0e936",
             "date": "2026-11-12",
             "note": "Home Assistant: neue Auswahl Icon mit allen eigenen Icons (zeigt sofort an, Keine stoppt, Zustand = angezeigtes Icon); Liste aktualisiert sich nach jeder Aenderung der Icons"
-        },
-        {
-            "version": "V4.26.11.11.2",
-            "bin": "word-clock-IV_V4.26.11.11.2.bin",
-            "sha256": "01c314793fb6b105e2f493ddf51a340011897b6266cc05d6c08c86f989bfbd92",
-            "date": "2026-11-11",
-            "note": "Laufschrift laeuft ueber den Ambilight-Rand ein und aus (Schalter in den Ticker-Einstellungen); Home Assistant: neue Auswahl Audio-Datei mit allen WAV-Dateien (spielt sofort ab, Liste aktualisiert sich nach Hochladen/Loeschen), Anzahl-Sensor ab 50 Dateien; alle Eingabe-Entitaeten melden einen Zustand statt unbekannt"
         }
     ]
 }
