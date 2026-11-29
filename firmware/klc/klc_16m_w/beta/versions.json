@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.231",
+      "bin": "knx-led-controller-16m-w_0.1.231.bin.gz",
+      "sha256": "5bede01e52d1c01e33932a6ebf7d2b06c7c76315b2b6999e89a02eaf2fba34db",
+      "date": "2026-11-29",
+      "note": "Gleichmaessigere Animationen: Bildzeit = Ausgabezeit, keine Flash-Schreiber waehrend Daueranimationen"
+    },
+    {
       "version": "0.1.230",
       "bin": "knx-led-controller-16m-w_0.1.230.bin.gz",
       "sha256": "6635c01f3d383e18a4f675a71632380152ee0ef500a853413c1f5eefe8b6d6a1",
@@ -27,13 +34,6 @@
       "sha256": "08e9b8bc04af3c6f8cb6254ecfb514c7b71aba87d39d8252feace29ab13b25f7",
       "date": "2026-11-22",
       "note": "KNX-Strom bei Daueranimationen geglaettet, Telegrammzaehler je Art in /api/knx"
-    },
-    {
-      "version": "0.1.225",
-      "bin": "knx-led-controller-16m-w_0.1.225.bin.gz",
-      "sha256": "be74d753e2ce31e24eae0ed6fe0216aa95701306e4bcbeed47e4f64cb162d4c1",
-      "date": "2026-11-21",
-      "note": "Seitenfuss zeigt das echte Build-Datum statt des festen Datums Sep 19 2026"
     }
   ]
 }

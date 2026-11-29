@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.230.bin.gz",
+  "url": "knx-led-controller-16m_0.1.231.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.230",
-  "bin": "knx-led-controller-16m_0.1.230.bin.gz",
-  "file": "knx-led-controller-16m_0.1.230.bin.gz",
-  "sha256": "8f9b4054720bbcd38fc27af97194b62aed923136b33ca0b30c5d99b5043b75b7",
-  "message": "Trockenlauf fuer Ausgangsfolgen, Backup-Aenderungsvorschau und KNX-Befehlsdiagnose je Ausgang",
+  "version": "0.1.231",
+  "bin": "knx-led-controller-16m_0.1.231.bin.gz",
+  "file": "knx-led-controller-16m_0.1.231.bin.gz",
+  "sha256": "9b00a266efa3ba68a30b621e81883d7ed8d8bb3ef54db6e77d1d713820415663",
+  "message": "Gleichmaessigere Animationen: Bildzeit = Ausgabezeit, keine Flash-Schreiber waehrend Daueranimationen",
   "http_code": 200
 }
