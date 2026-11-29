@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.65",
-  "file": "fcg_main_V0.21.65.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.65.bin",
+  "version": "V0.21.69",
+  "file": "fcg_main_V0.21.69.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.69.bin",
   "min_version": "V0.21.45",
-  "sha256": "28d7f87c4401c80808c51e8c38473efc064ba2f85f39dca9e2a0ed43801ac4e1",
+  "sha256": "1ff6f5d6542126f37104c14952140359b77cfa8f50cf6bcf10a3296df0c71ad8",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEQCIChbUWAWFbR9DA81eEfLywnNEFLItdimSx9gDnqJ45VQAiAblxZpeXuhTlxEseQDyNpOcNvdcED0Jql+Q2gdoZpAwg==",
-  "notes": "# FCG V0.21.65\n\n- Ohne eigene Manifestadresse verwendet das Gateway die \u00f6ffentliche Online-Standardquelle \u00fcber HTTPS mit Zertifikatspr\u00fcfung. Daf\u00fcr braucht es Internetzugang und eine synchronisierte Ger\u00e4tezeit.\n- Eine gespeicherte LAN-Updateadresse hat Vorrang. Signatur und SHA-256 werden bei beiden Quellen gepr\u00fcft."
+  "signature": "MEQCIEP0r2rWMle8istFCziqULxMf3udOl+tyUnWv8qqAaiDAiAPTkBgkRql89l2JEQ5lTPOoAzxrpiOPbg/HQAtzvBbMg==",
+  "notes": "# FCG V0.21.69\n\n- AVL PUMA 2 kann Kraftstoffart (KRART, 0\u20139) und Zusatzaggregat (N_Aggregate, 0/1) \u00fcber Modbus TCP schreiben: Register 32 und 33, Funktion 06 oder 16. Ung\u00fcltige Werte werden mit Ausnahme 03, andere Register mit Ausnahme 02 abgewiesen.\n- Neue Einstellung unter Schnittstellen \u203a Modbus TCP: Quelle f\u00fcr beide Signale CAN (Standard) oder Modbus TCP. Bei CAN bleibt Schreiben aus (Ausnahme 01). Optional darf nur eine IP-Adresse schreiben.\n- Geschriebene Werte laufen durch dieselbe Verarbeitung wie der CAN-Statusblock: Statusgrenze f\u00fcr Collector/CSV, Statusbits in Register 21, Update-Sperre bei aktivem Zusatzaggregat, R\u00fccksetzen nach einer Stunde ohne Schreibzugriff.\n- Lesebelegung 0\u201331 inklusive Register 20 und 21 unver\u00e4ndert; Register 34 meldet die Quelle. Modbus RTU bleibt nur lesend.\n- Kein zus\u00e4tzlicher NVS-Eintrag. Hilfe mit Registerplan und PUMA-Ausgangsblock erg\u00e4nzt."
 }
