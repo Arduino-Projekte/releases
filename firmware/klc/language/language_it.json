@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.22",
+  "package_version": "2.7.23",
   "translations": {
     "Steuerung": "Controllo",
     "Abläufe": "Sequenze",
@@ -2614,6 +2614,9 @@
     "Wahrnehmung": "Percezione",
     "Linear": "Lineare",
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Andamento della rampa con accensione, spegnimento o regolazione KNX.",
-    "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Percezione appare uniforme. Lineare appare più veloce in basso."
+    "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Percezione appare uniforme. Lineare appare più veloce in basso.",
+    "Zufällige Farbe": "Colore casuale",
+    "Vorerst nur beim Funkeln.": "Per ora solo con Scintillio.",
+    "Jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Ogni scintilla riceve un colore casuale. La luminosità resta."
   }
 }

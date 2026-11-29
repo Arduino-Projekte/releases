@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.22",
+  "package_version": "2.7.23",
   "translations": {
     "Steuerung": "Commande",
     "Abläufe": "Séquences",
@@ -1314,11 +1314,11 @@
     "Schaltet diesen Ablauf ein oder aus. Deaktiviert bleiben alle Werte gespeichert; der Ablauf wird aber weder per KNX noch in der Steuerung angeboten.": "Active ou désactive cette séquence. Lorsqu'elle est désactivée, toutes les valeurs restent enregistrées, mais la séquence n'est proposée ni via KNX ni dans la commande.",
     "Freier Anzeigename des Ablaufs. Erscheint in Steuerung, Auswahlfeldern und der Ablauf-Übersicht.": "Nom d'affichage libre de la séquence. Il apparaît dans la commande, les listes de sélection et la vue d'ensemble des séquences.",
     "In den KNX-Szenen-Pool aufnehmen. Nur Pool-Szenen schaltet das KNX-Objekt Nächste/Vorherige Szene durch (Telegramm 1 = weiter, 0 = zurück), aufsteigend mit Umlauf.": "Ajouter au pool de scènes KNX. L'objet KNX scène suivante/précédente commute uniquement entre les scènes de piscine (télégramme 1 = avant, 0 = arrière), en montant avec circulation.",
-    "Animation beim Einschalten des Ablaufs, bevor die Hauptphase beginnt. Kein Start-Effekt heißt: direkt mit der Hauptphase starten.": "Animation lors de l'activation de la séquence, avant le début de la phase principale. Aucun effet de démarrage signifie que la phase principale commence immédiatement.",
+    "Animation beim Einschalten des Ablaufs, bevor die Hauptphase beginnt. Kein Start-Effekt heißt: direkt mit der Hauptphase starten.": "Animation à l'allumage, avant la phase principale. Sans effet de démarrage, la phase principale commence tout de suite.",
     "Dauer der Start-Animation in Millisekunden. 0 = sofort; bei Rampe die Aufblendzeit. Leer bzw. 0 nutzt bei Lauf-Effekten die automatische Dauer aus Pixelzahl mal Schrittzeit.": "Durée de l'animation de démarrage en ms. 0 = immédiat ; avec rampe, temps de fondu. Pour les effets de course, vide ou 0 = pixels × temps de pas.",
     "Laufende Effekte ziehen in der Startphase einen weich abfallenden Schweif hinter sich her. Die Schweiflänge steht unter Nachleuchten Prozent.": "Les effets de course laissent derrière eux une queue légèrement inclinée dans la phase de démarrage. La longueur de la queue est inférieure au pourcentage de rémanence.",
     "Effekt während der Hauptphase, also solange der Ablauf eingeschaltet ist. Aus bedeutet: nach dem Start-Effekt bleibt alles dunkel.": "Effet pendant la phase principale, tant que la séquence est active. Arrêt signifie que tout reste éteint après l'effet de démarrage.",
-    "Dauer der Hauptphase in Millisekunden. 0 = dauerhaft an, bis der Ablauf per KNX oder Steuerung beendet wird. Ein Wert größer 0 startet danach automatisch den Aus-Effekt.": "Durée de la phase principale en millisecondes. 0 = activation permanente jusqu'à ce que la séquence soit arrêtée via KNX ou la commande. Une valeur supérieure à 0 lance ensuite automatiquement l'effet d'arrêt.",
+    "Dauer der Hauptphase in Millisekunden. 0 = dauerhaft an, bis der Ablauf per KNX oder Steuerung beendet wird. Ein Wert größer 0 startet danach automatisch den Aus-Effekt.": "Durée de la phase principale en ms. 0 = permanent jusqu'à l'arrêt via KNX ou la commande. Au-delà de 0, l'effet d'arrêt suit automatiquement.",
     "Fallrichtung der Bausteine in der Startphase umdrehen: statt von Pixel 1 Richtung Ende fällt alles vom Ende Richtung Pixel 1.": "Inversez le sens de chute des blocs dans la phase de démarrage : au lieu du pixel 1 vers la fin, tout tombe de la fin vers le pixel 1.",
     "Fallrichtung der Bausteine in der Hauptphase umdrehen.": "Inversez le sens de chute des blocs dans la phase principale.",
     "Fallrichtung der Bausteine in der Ausschaltphase umdrehen.": "Inverser le sens de chute des blocs en phase d'arrêt.",
@@ -2508,7 +2508,7 @@
     "Alle Werte gelten für Aufbau, Hauptphase und Abschalten. Der Füllgrad ist der Anteil gleichzeitig funkelnder LEDs; ist die Lebenszeit dafür zu kurz, funkt jede LED öfter als die Geschwindigkeit angibt. Grundlicht und Mindestanteil halten den Raum zwischen den Funken hell.": "Valable pour allumage, phase principale et extinction. Remplissage = part de LED scintillant en même temps ; si la durée de vie est trop courte, chaque LED scintille plus souvent que la vitesse. Lumière de base et part minimale éclairent entre les étincelles.",
     "Grundhelligkeit aller LEDs zwischen den Funken.": "Luminosité de base de toutes les LED entre les étincelles.",
     "Anteil der LEDs, die immer voll leuchten.": "Part des LED toujours allumées à fond.",
-    "Aufbau- und Abschalteffekte sind mit diesem Haupteffekt nicht kompatibel und deshalb abgeschaltet. Der Effekt bespielt den ganzen Streifen selbst. Sanft Ein, Sanft Aus und der Szenenwechsel bleiben einstellbar.": "Les effets de montée et d'extinction ne sont pas compatibles avec cet effet principal et sont donc désactivés. L'effet occupe lui-même toute la bande. L'allumage doux, l'extinction douce et le changement de scène restent réglables.",
+    "Aufbau- und Abschalteffekte sind mit diesem Haupteffekt nicht kompatibel und deshalb abgeschaltet. Der Effekt bespielt den ganzen Streifen selbst. Sanft Ein, Sanft Aus und der Szenenwechsel bleiben einstellbar.": "Montée et extinction sont incompatibles avec cet effet principal et donc désactivées. L'effet occupe toute la bande. Allumage doux, extinction douce et changement de scène restent réglables.",
     "nur Sanft Ein/Aus": "allumage/extinction doux seulement",
     "Szenenwechsel": "Changement de scène",
     "Pixelweise übernehmen": "Reprendre pixel par pixel",
@@ -2614,6 +2614,9 @@
     "Wahrnehmung": "Perçue",
     "Linear": "Linéaire",
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Forme de la rampe KNX.",
-    "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Perçue : régulier. Linéaire : rapide en bas."
+    "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Perçue : régulier. Linéaire : rapide en bas.",
+    "Zufällige Farbe": "Couleur aléatoire",
+    "Vorerst nur beim Funkeln.": "Scintillement seul.",
+    "Jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Couleur aléatoire par étincelle."
   }
 }

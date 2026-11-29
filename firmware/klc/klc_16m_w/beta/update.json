@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.234.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.235.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.234",
-  "bin": "knx-led-controller-16m-w_0.1.234.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.234.bin.gz",
-  "sha256": "759445eb68742f847f51b2593ae9b52078607d588dba1b9df9711624576ab758",
-  "message": "Lauflicht bewegt sich unterpixelgenau statt in Pixelspruengen (inkl. 0.1.233, WebUI-Assets neu erzeugt)",
+  "version": "0.1.235",
+  "bin": "knx-led-controller-16m-w_0.1.235.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.235.bin.gz",
+  "sha256": "22bb231abbf5a069a1e30aaa77ae0c2d3edcb4ae79e339548fb8ecbcca8a228e",
+  "message": "Szenenfarbe Zufaellig: Funkeln mit zufaelligen Farben je Funke",
   "http_code": 200
 }

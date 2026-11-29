@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.22",
+  "package_version": "2.7.23",
   "translations": {
     "Steuerung": "Bediening",
     "Abläufe": "Verlopen",
@@ -2614,6 +2614,9 @@
     "Wahrnehmung": "Waarneming",
     "Linear": "Lineair",
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Verloop bij in-, uitschakelen en dimmen via KNX.",
-    "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Waarneming oogt gelijkmatig. Lineair oogt onderaan sneller."
+    "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Waarneming oogt gelijkmatig. Lineair oogt onderaan sneller.",
+    "Zufällige Farbe": "Willekeurige kleur",
+    "Vorerst nur beim Funkeln.": "Voorlopig alleen bij Sprankelen.",
+    "Jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Elke vonk krijgt een willekeurige kleur. De helderheid blijft."
   }
 }

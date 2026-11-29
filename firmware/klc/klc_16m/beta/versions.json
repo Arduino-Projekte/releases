@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.235",
+      "bin": "knx-led-controller-16m_0.1.235.bin.gz",
+      "sha256": "e7f95cc1a7a644413a57fb5bc4d4aa382e736f00fb09edaba2d256f7f6bf1c8a",
+      "date": "2026-11-29",
+      "note": "Szenenfarbe Zufaellig: Funkeln mit zufaelligen Farben je Funke"
+    },
+    {
       "version": "0.1.234",
       "bin": "knx-led-controller-16m_0.1.234.bin.gz",
       "sha256": "00801dc2b21d163aec8e208af69f8143110da0a1ea41f4f62f80311dde751b05",
@@ -27,13 +34,6 @@
       "sha256": "8f9b4054720bbcd38fc27af97194b62aed923136b33ca0b30c5d99b5043b75b7",
       "date": "2026-11-24",
       "note": "Trockenlauf fuer Ausgangsfolgen, Backup-Aenderungsvorschau und KNX-Befehlsdiagnose je Ausgang"
-    },
-    {
-      "version": "0.1.228",
-      "bin": "knx-led-controller-16m_0.1.228.bin.gz",
-      "sha256": "c1c2478a061a948448cd2b9a9a02697bc5d6d3afa7042237602b3d46067761b8",
-      "date": "2026-11-23",
-      "note": "Keine Dauerlast mehr bei Funkeln auf vielen Pixeln: Core 1 gibt die Rendersperre zwischen den Ausgaengen an Core 0 ab, Funkeln und Zufaelliger Aufbau rechnen schneller (gleiches Bild)"
     }
   ]
 }
