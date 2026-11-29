@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.23",
+  "package_version": "2.7.24",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Secuencias",
@@ -2616,7 +2616,6 @@
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Forma de la rampa al encender, apagar o regular por KNX.",
     "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Percepción parece uniforme. Lineal parece más rápido abajo.",
     "Zufällige Farbe": "Color aleatorio",
-    "Vorerst nur beim Funkeln.": "Por ahora solo con Destellos.",
-    "Jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Cada destello recibe un color aleatorio. El brillo se mantiene."
+    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Cada LED o destello recibe un color aleatorio. El brillo se mantiene."
   }
 }

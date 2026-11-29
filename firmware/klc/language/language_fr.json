@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.23",
+  "package_version": "2.7.24",
   "translations": {
     "Steuerung": "Commande",
     "Abläufe": "Séquences",
@@ -2616,7 +2616,6 @@
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Forme de la rampe KNX.",
     "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Perçue : régulier. Linéaire : rapide en bas.",
     "Zufällige Farbe": "Couleur aléatoire",
-    "Vorerst nur beim Funkeln.": "Scintillement seul.",
-    "Jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Couleur aléatoire par étincelle."
+    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Couleur aléatoire par LED ou étincelle."
   }
 }

@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.23",
+  "package_version": "2.7.24",
   "translations": {
     "Steuerung": "Steuerung",
     "Abläufe": "Abläufe",
@@ -2616,7 +2616,6 @@
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Verlauf beim Ein-, Aus- und Dimmen über KNX.",
     "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.",
     "Zufällige Farbe": "Zufällige Farbe",
-    "Vorerst nur beim Funkeln.": "Vorerst nur beim Funkeln.",
-    "Jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt."
+    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt."
   }
 }

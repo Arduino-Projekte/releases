@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.23",
+  "package_version": "2.7.24",
   "translations": {
     "Steuerung": "Sterowanie",
     "Abläufe": "Sekwencje",
@@ -2616,7 +2616,6 @@
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Przebieg rampy przy włączaniu, wyłączaniu i ściemnianiu przez KNX.",
     "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Percepcyjna wygląda równomiernie. Liniowa u dołu wydaje się szybsza.",
     "Zufällige Farbe": "Losowy kolor",
-    "Vorerst nur beim Funkeln.": "Na razie tylko dla Iskrzenia.",
-    "Jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Każda iskra dostaje losowy kolor. Jasność pozostaje."
+    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Każda dioda lub iskra dostaje losowy kolor. Jasność pozostaje."
   }
 }

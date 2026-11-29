@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.235.bin.gz",
+  "url": "knx-led-controller-16m_0.1.236.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.235",
-  "bin": "knx-led-controller-16m_0.1.235.bin.gz",
-  "file": "knx-led-controller-16m_0.1.235.bin.gz",
-  "sha256": "e7f95cc1a7a644413a57fb5bc4d4aa382e736f00fb09edaba2d256f7f6bf1c8a",
-  "message": "Szenenfarbe Zufaellig: Funkeln mit zufaelligen Farben je Funke",
+  "version": "0.1.236",
+  "bin": "knx-led-controller-16m_0.1.236.bin.gz",
+  "file": "knx-led-controller-16m_0.1.236.bin.gz",
+  "sha256": "8345eb6283ac1be02e289563149e4a666ce431acdf8b768b3cb26e0ece99fd8d",
+  "message": "Zufaellige Farbe fuer alle Effekte, Farbkreis sofort ausgeblendet",
   "http_code": 200
 }

@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.23",
+  "package_version": "2.7.24",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Sequences",
@@ -2616,7 +2616,6 @@
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Ramp shape when switching or dimming via KNX.",
     "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Perceptual looks even. Linear looks faster at the low end.",
     "Zufällige Farbe": "Random color",
-    "Vorerst nur beim Funkeln.": "Sparkle only for now.",
-    "Jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Each sparkle gets a random color. Brightness stays."
+    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Each LED or sparkle gets a random color. Brightness stays."
   }
 }
