@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.21",
+  "package_version": "2.7.22",
   "translations": {
     "Steuerung": "Sterowanie",
     "Abläufe": "Sekwencje",
@@ -2609,6 +2609,11 @@
     "Ohne Bestätigung: direkter KI-Zugriff. Backup auf NAS. Gilt nur hier.": "Bez potwierdzenia: bezpośrednie zmiany AI. Kopia na NAS. Tylko ten kontroler.",
     "MCP-Einstellungen gespeichert": "Zapisano ustawienia MCP",
     "KLC Zentrale Szene (DP 2)": "Centralna scena KLC (DP 2)",
-    "Letzte Einstellung, feste Szene oder DP 2; ohne Vorgabe Szene 1.": "Ostatnie ustawienie, stała scena lub DP 2; domyślnie scena 1."
+    "Letzte Einstellung, feste Szene oder DP 2; ohne Vorgabe Szene 1.": "Ostatnie ustawienie, stała scena lub DP 2; domyślnie scena 1.",
+    "Dimmkurve": "Krzywa ściemniania",
+    "Wahrnehmung": "Percepcyjna",
+    "Linear": "Liniowa",
+    "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Przebieg rampy przy włączaniu, wyłączaniu i ściemnianiu przez KNX.",
+    "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Percepcyjna wygląda równomiernie. Liniowa u dołu wydaje się szybsza."
   }
 }

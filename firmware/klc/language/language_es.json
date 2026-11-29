@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.21",
+  "package_version": "2.7.22",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Secuencias",
@@ -2609,6 +2609,11 @@
     "Ohne Bestätigung: direkter KI-Zugriff. Backup auf NAS. Gilt nur hier.": "Sin confirmación: cambios directos por IA. Copia en NAS. Solo este controlador.",
     "MCP-Einstellungen gespeichert": "Ajustes MCP guardados",
     "KLC Zentrale Szene (DP 2)": "Escena central KLC (DP 2)",
-    "Letzte Einstellung, feste Szene oder DP 2; ohne Vorgabe Szene 1.": "Último ajuste, escena fija o DP 2; sin selección, escena 1."
+    "Letzte Einstellung, feste Szene oder DP 2; ohne Vorgabe Szene 1.": "Último ajuste, escena fija o DP 2; sin selección, escena 1.",
+    "Dimmkurve": "Curva de regulación",
+    "Wahrnehmung": "Percepción",
+    "Linear": "Lineal",
+    "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Forma de la rampa al encender, apagar o regular por KNX.",
+    "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Percepción parece uniforme. Lineal parece más rápido abajo."
   }
 }

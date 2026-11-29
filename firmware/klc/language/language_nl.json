@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.21",
+  "package_version": "2.7.22",
   "translations": {
     "Steuerung": "Bediening",
     "Abläufe": "Verlopen",
@@ -2609,6 +2609,11 @@
     "Ohne Bestätigung: direkter KI-Zugriff. Backup auf NAS. Gilt nur hier.": "Zonder bevestiging: directe AI-wijzigingen. Back-up op NAS. Alleen deze controller.",
     "MCP-Einstellungen gespeichert": "MCP-instellingen opgeslagen",
     "KLC Zentrale Szene (DP 2)": "KLC centrale scène (DP 2)",
-    "Letzte Einstellung, feste Szene oder DP 2; ohne Vorgabe Szene 1.": "Laatste instelling, vaste scène of DP 2; anders scène 1."
+    "Letzte Einstellung, feste Szene oder DP 2; ohne Vorgabe Szene 1.": "Laatste instelling, vaste scène of DP 2; anders scène 1.",
+    "Dimmkurve": "Dimcurve",
+    "Wahrnehmung": "Waarneming",
+    "Linear": "Lineair",
+    "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Verloop bij in-, uitschakelen en dimmen via KNX.",
+    "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Waarneming oogt gelijkmatig. Lineair oogt onderaan sneller."
   }
 }

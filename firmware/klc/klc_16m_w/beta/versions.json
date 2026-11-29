@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.232",
+      "bin": "knx-led-controller-16m-w_0.1.232.bin.gz",
+      "sha256": "989a072b9d73882cc762c0e434c085790f50bf7b8c79fc2cc889e63b67396ee9",
+      "date": "2026-11-29",
+      "note": "KNX-Dimmkurve umschaltbar (Wahrnehmung/Linear), KNX-Rampen im gemeinsamen Bildtakt"
+    },
+    {
       "version": "0.1.231",
       "bin": "knx-led-controller-16m-w_0.1.231.bin.gz",
       "sha256": "5bede01e52d1c01e33932a6ebf7d2b06c7c76315b2b6999e89a02eaf2fba34db",
@@ -27,13 +34,6 @@
       "sha256": "be6680f13ebad4af0d5a2160430c90db167232bee01a4db5dd2164a54d3fe7ed",
       "date": "2026-11-23",
       "note": "Animation stockt nicht mehr hinter der KNX-Verarbeitung: Core 0 gibt die Rendersperre zwischen den Schritten an Core 1 ab, KNX-Teilschritte einzeln gemessen"
-    },
-    {
-      "version": "0.1.226",
-      "bin": "knx-led-controller-16m-w_0.1.226.bin.gz",
-      "sha256": "08e9b8bc04af3c6f8cb6254ecfb514c7b71aba87d39d8252feace29ab13b25f7",
-      "date": "2026-11-22",
-      "note": "KNX-Strom bei Daueranimationen geglaettet, Telegrammzaehler je Art in /api/knx"
     }
   ]
 }

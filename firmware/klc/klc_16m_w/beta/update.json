@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.231.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.232.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.231",
-  "bin": "knx-led-controller-16m-w_0.1.231.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.231.bin.gz",
-  "sha256": "5bede01e52d1c01e33932a6ebf7d2b06c7c76315b2b6999e89a02eaf2fba34db",
-  "message": "Gleichmaessigere Animationen: Bildzeit = Ausgabezeit, keine Flash-Schreiber waehrend Daueranimationen",
+  "version": "0.1.232",
+  "bin": "knx-led-controller-16m-w_0.1.232.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.232.bin.gz",
+  "sha256": "989a072b9d73882cc762c0e434c085790f50bf7b8c79fc2cc889e63b67396ee9",
+  "message": "KNX-Dimmkurve umschaltbar (Wahrnehmung/Linear), KNX-Rampen im gemeinsamen Bildtakt",
   "http_code": 200
 }

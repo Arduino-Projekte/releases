@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.21",
+  "package_version": "2.7.22",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Sequences",
@@ -2609,6 +2609,11 @@
     "Ohne Bestätigung: direkter KI-Zugriff. Backup auf NAS. Gilt nur hier.": "No confirmation: direct AI changes. Backup on NAS. This controller only.",
     "MCP-Einstellungen gespeichert": "MCP settings saved",
     "KLC Zentrale Szene (DP 2)": "KLC Central Scene (DP 2)",
-    "Letzte Einstellung, feste Szene oder DP 2; ohne Vorgabe Szene 1.": "Last setting, fixed scene or DP 2; scene 1 if no selection."
+    "Letzte Einstellung, feste Szene oder DP 2; ohne Vorgabe Szene 1.": "Last setting, fixed scene or DP 2; scene 1 if no selection.",
+    "Dimmkurve": "Dim curve",
+    "Wahrnehmung": "Perceptual",
+    "Linear": "Linear",
+    "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Ramp shape when switching or dimming via KNX.",
+    "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Perceptual looks even. Linear looks faster at the low end."
   }
 }
