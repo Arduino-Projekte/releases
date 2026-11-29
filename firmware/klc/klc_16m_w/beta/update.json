@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.236.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.237.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.236",
-  "bin": "knx-led-controller-16m-w_0.1.236.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.236.bin.gz",
-  "sha256": "272ff4907f1efa2c1b950e89e1c2d0b57314dbcfbfbeda5f72247f97c760f5e1",
-  "message": "Zufaellige Farbe fuer alle Effekte, Farbkreis sofort ausgeblendet",
+  "version": "0.1.237",
+  "bin": "knx-led-controller-16m-w_0.1.237.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.237.bin.gz",
+  "sha256": "592ebf5ce7c46c7c15a48606e13b29ab8ddda273b4f36c4e2ebb9e40ff9cb8c8",
+  "message": "Zufallsaufbau/-abbau, Zufallsfuellen, Funkeln und Feuerwerk bei jedem Start neu gewuerfelt",
   "http_code": 200
 }

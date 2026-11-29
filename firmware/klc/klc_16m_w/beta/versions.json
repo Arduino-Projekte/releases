@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.237",
+      "bin": "knx-led-controller-16m-w_0.1.237.bin.gz",
+      "sha256": "592ebf5ce7c46c7c15a48606e13b29ab8ddda273b4f36c4e2ebb9e40ff9cb8c8",
+      "date": "2026-11-29",
+      "note": "Zufallsaufbau/-abbau, Zufallsfuellen, Funkeln und Feuerwerk bei jedem Start neu gewuerfelt"
+    },
+    {
       "version": "0.1.236",
       "bin": "knx-led-controller-16m-w_0.1.236.bin.gz",
       "sha256": "272ff4907f1efa2c1b950e89e1c2d0b57314dbcfbfbeda5f72247f97c760f5e1",
@@ -27,13 +34,6 @@
       "sha256": "989a072b9d73882cc762c0e434c085790f50bf7b8c79fc2cc889e63b67396ee9",
       "date": "2026-11-29",
       "note": "KNX-Dimmkurve umschaltbar (Wahrnehmung/Linear), KNX-Rampen im gemeinsamen Bildtakt"
-    },
-    {
-      "version": "0.1.231",
-      "bin": "knx-led-controller-16m-w_0.1.231.bin.gz",
-      "sha256": "5bede01e52d1c01e33932a6ebf7d2b06c7c76315b2b6999e89a02eaf2fba34db",
-      "date": "2026-11-29",
-      "note": "Gleichmaessigere Animationen: Bildzeit = Ausgabezeit, keine Flash-Schreiber waehrend Daueranimationen"
     }
   ]
 }
