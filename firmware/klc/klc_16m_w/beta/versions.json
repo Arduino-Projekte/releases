@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.234",
+      "bin": "knx-led-controller-16m-w_0.1.234.bin.gz",
+      "sha256": "759445eb68742f847f51b2593ae9b52078607d588dba1b9df9711624576ab758",
+      "date": "2026-11-29",
+      "note": "Lauflicht bewegt sich unterpixelgenau statt in Pixelspruengen (inkl. 0.1.233, WebUI-Assets neu erzeugt)"
+    },
+    {
       "version": "0.1.232",
       "bin": "knx-led-controller-16m-w_0.1.232.bin.gz",
       "sha256": "989a072b9d73882cc762c0e434c085790f50bf7b8c79fc2cc889e63b67396ee9",
@@ -27,13 +34,6 @@
       "sha256": "d1abfddd2ed35c6786991ad589adcf75a8593fca6382d772f8c3f4079f810488",
       "date": "2026-11-23",
       "note": "Keine Dauerlast mehr bei Funkeln auf vielen Pixeln: Core 1 gibt die Rendersperre zwischen den Ausgaengen an Core 0 ab, Funkeln und Zufaelliger Aufbau rechnen schneller (gleiches Bild)"
-    },
-    {
-      "version": "0.1.227",
-      "bin": "knx-led-controller-16m-w_0.1.227.bin.gz",
-      "sha256": "be6680f13ebad4af0d5a2160430c90db167232bee01a4db5dd2164a54d3fe7ed",
-      "date": "2026-11-23",
-      "note": "Animation stockt nicht mehr hinter der KNX-Verarbeitung: Core 0 gibt die Rendersperre zwischen den Schritten an Core 1 ab, KNX-Teilschritte einzeln gemessen"
     }
   ]
 }

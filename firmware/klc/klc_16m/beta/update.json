@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.232.bin.gz",
+  "url": "knx-led-controller-16m_0.1.234.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.232",
-  "bin": "knx-led-controller-16m_0.1.232.bin.gz",
-  "file": "knx-led-controller-16m_0.1.232.bin.gz",
-  "sha256": "8dbc48a1e1364d5e4b1c7b0d1d3923e0e3345976c5562c87dcaf807687631e59",
-  "message": "KNX-Dimmkurve umschaltbar (Wahrnehmung/Linear), KNX-Rampen im gemeinsamen Bildtakt",
+  "version": "0.1.234",
+  "bin": "knx-led-controller-16m_0.1.234.bin.gz",
+  "file": "knx-led-controller-16m_0.1.234.bin.gz",
+  "sha256": "00801dc2b21d163aec8e208af69f8143110da0a1ea41f4f62f80311dde751b05",
+  "message": "Lauflicht bewegt sich unterpixelgenau statt in Pixelspruengen (inkl. 0.1.233, WebUI-Assets neu erzeugt)",
   "http_code": 200
 }
