@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.19.6",
+  "version": "0.19.8",
   "notes": {
-    "de": "Gateways werden parallel abgeholt, Timeouts kürzer. Eine nicht bis zum Ende lesbare Gateway-Historie wird gemeldet. Die Speicherprüfung bei der Inbetriebnahme funktioniert wieder. Datenbank-Schema 10.",
-    "en": "Gateways are collected in parallel with shorter timeouts. A gateway history that cannot be read to the end is reported. The commissioning storage check works again. Database schema 10."
+    "de": "Enthält auch 0.19.7. Neu unter Sicherung: „Testdaten zurücksetzen“ setzt ausgewählte Gateways (Messdaten-Reset ab V0.21.56) und die Messdaten der Zentrale in einem Schritt auf null, nach automatischer Sicherung. Ausweichadresse: Die Zentrale lernt LAN- und WLAN-Adresse jedes Gateways (ab V0.21.70) und holt bei LAN-Ausfall über WLAN ab; Anzeige „aktiv“/„Reserve“ unter Gateways und Übersicht. Datenbank-Schema 11.",
+    "en": "Includes 0.19.7. New under Backup: \"Reset test data\" resets selected gateways (measurement reset, V0.21.56 or later) and the central server's measurement data to zero in one step, after an automatic backup. Fallback address: the central server learns each gateway's LAN and Wi-Fi address (V0.21.70 or later) and collects over Wi-Fi when LAN fails; shown as \"active\"/\"backup\" under Gateways and Overview. Database schema 11."
   }
 }

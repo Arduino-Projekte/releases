@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.19.6",
+  "version": "0.19.8",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.19.6-debian13-amd64-python313.tar.gz",
-  "sha256": "e7e78718e5c5a9d644e95bf84dd786737cd54bcfd8a1e0deea9956933de3fd19",
+  "file": "FCG-Zentrale-0.19.8-debian13-amd64-python313.tar.gz",
+  "sha256": "d094355ebac3c8f68dbcc0f20fb269333fce8ace4ddf916772fc3a55622d6e85",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Gateways werden parallel abgeholt, Timeouts k\u00fcrzer. Eine nicht bis zum Ende lesbare Gateway-Historie wird gemeldet. Die Speicherpr\u00fcfung bei der Inbetriebnahme funktioniert wieder. Datenbank-Schema 10.",
-    "en": "Gateways are collected in parallel with shorter timeouts. A gateway history that cannot be read to the end is reported. The commissioning storage check works again. Database schema 10."
+    "de": "Enth\u00e4lt auch 0.19.7. Neu unter Sicherung: \u201eTestdaten zur\u00fccksetzen\u201c setzt ausgew\u00e4hlte Gateways (Messdaten-Reset ab V0.21.56) und die Messdaten der Zentrale in einem Schritt auf null, nach automatischer Sicherung. Ausweichadresse: Die Zentrale lernt LAN- und WLAN-Adresse jedes Gateways (ab V0.21.70) und holt bei LAN-Ausfall \u00fcber WLAN ab; Anzeige \u201eaktiv\u201c/\u201eReserve\u201c unter Gateways und \u00dcbersicht. Datenbank-Schema 11.",
+    "en": "Includes 0.19.7. New under Backup: \"Reset test data\" resets selected gateways (measurement reset, V0.21.56 or later) and the central server's measurement data to zero in one step, after an automatic backup. Fallback address: the central server learns each gateway's LAN and Wi-Fi address (V0.21.70 or later) and collects over Wi-Fi when LAN fails; shown as \"active\"/\"backup\" under Gateways and Overview. Database schema 11."
   },
-  "signature": "MEUCIQD3HMTPIJWn4igrbRyBa7/MD+bjb/ClsGmsga4Hvk+yLQIgfFzkP0aMOkhWUxQV9MknVxR3A5IFfeqpQANULi51Qdk="
+  "signature": "MEYCIQCL3kTrNWCpRLoeZVYlIKkHXGwuWGFHNtXFXPwe6alB9AIhALEIDfnfZ8SXFt7AFqeyd/qg7kmqDs9LXe9Z8QPE7D6a"
 }
