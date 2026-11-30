@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "V2.26.11.30.1",
+      "bin": "clock-clock24_V2.26.11.30.1.bin",
+      "sha256": "09f86658975cf6e4660d751ab2ad0e5ec72a4862d21e3884fc6c676f01aead6b",
+      "date": "2026-11-30",
+      "note": "Webseiten laden deutlich schneller."
+    },
+    {
       "version": "V2.26.11.28.4",
       "bin": "clock-clock24_V2.26.11.28.4.bin",
       "sha256": "1c84763ff297550f2d7964579e48597c4e86f32dfeacf73d69b29b3b87489e6b",
@@ -27,13 +34,6 @@
       "sha256": "60d3eec74550ba7816bfe48889782b05dc575f6bd2c3be6905167fea2a9d414b",
       "date": "2026-11-24",
       "note": "Fehler behoben: Nach dem Aufbau des Animationsmotivs (z. B. Gesicht) blieben die Zeiger bis zu 60 Sekunden stehen, bevor Bewegung und Uhrzeit kamen. Der Master wartete auf die READY-Rückmeldung der Slaves und lief bei jeder Animation in den 60-s-Timeout."
-    },
-    {
-      "version": "V2.26.11.15.2",
-      "bin": "clock-clock24_V2.26.11.15.2.bin",
-      "sha256": "4aad9195cbc8f01b9f697f09a27f93bb62eab8bb8de9b3614659d667ff59c085",
-      "date": "2026-11-15",
-      "note": "Startanimation der Slaves: Jeder Slave zeigt nach dem Boot selbst, dass er läuft, ohne auf den Master zu warten. Oben steht wie bisher die Slave-ID. In den unteren zwei Reihen drehen die Zeigerpaare gegenläufig 1,5 Umdrehungen von 6 auf 12 Uhr und laufen danach gemeinsam als Sekundenzeiger weiter (eine Runde pro Minute). Später gestartete Module liegen dadurch sichtbar zurück."
     }
   ]
 }
