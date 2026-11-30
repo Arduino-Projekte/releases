@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.20.0",
+  "version": "0.21.0",
   "notes": {
-    "de": "Mehrere Zähler pro Gateway (ab Firmware V0.21.72): Jeder weitere Zähler eines Gateways wird automatisch als eigene Messstelle mit eigenem Verlauf, Export und eigener Auswertung abgeholt. Gateways mit einem Zähler und ältere Firmware bleiben unverändert. Kein Schema-Wechsel (Datenbank-Schema 11).",
-    "en": "Multiple counters per gateway (firmware V0.21.72 or later): each additional counter of a gateway is collected automatically as its own site with its own history, export and analysis. Gateways with one counter and older firmware stay unchanged. No schema change (database schema 11)."
+    "de": "Neu unter Geräte: Geräteregister mit Seriennummer, Chip-ID, MAC, Status, Aktivierung und Nutzung, als CSV. Gateways werden beim Abholen erkannt, unbekannte Geräte und Gerätetausch gemeldet. Aktivierung über die FCG Lizenzstelle: Anfragedatei herunterladen, Lizenzdatei einlesen, Lizenzen aufs Gateway spielen (ab Firmware V0.21.73). Online-Aktivierung vorbereitet. Die Zentrale selbst braucht keine Aktivierung. Nicht aktivierte Geräte bekommen keine Firmware aus der Zentrale; gezählt wird immer. Datenbank-Schema 12.",
+    "en": "New under Devices: device register with serial number, chip ID, MAC, status, activation and usage, as CSV. Gateways are detected during collection; unknown devices and device swaps are reported. Activation via the FCG licence authority: download a request file, import the licence file, install licences on the gateway (firmware V0.21.73 or later). Online activation is prepared. The central server itself needs no activation. Devices that are not activated receive no firmware from the central server; counting always continues. Database schema 12."
   }
 }
