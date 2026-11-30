@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.69",
-  "file": "fcg_main_V0.21.69.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.69.bin",
+  "version": "V0.21.71",
+  "file": "fcg_main_V0.21.71.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.71.bin",
   "min_version": "V0.21.45",
-  "sha256": "1ff6f5d6542126f37104c14952140359b77cfa8f50cf6bcf10a3296df0c71ad8",
+  "sha256": "744625442d5c849dee9a9d2bdd01a4fb7c3e362b80c96913dd4304d85f2c18dd",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEQCIEP0r2rWMle8istFCziqULxMf3udOl+tyUnWv8qqAaiDAiAPTkBgkRql89l2JEQ5lTPOoAzxrpiOPbg/HQAtzvBbMg==",
-  "notes": "# FCG V0.21.69\n\n- AVL PUMA 2 kann Kraftstoffart (KRART, 0\u20139) und Zusatzaggregat (N_Aggregate, 0/1) \u00fcber Modbus TCP schreiben: Register 32 und 33, Funktion 06 oder 16. Ung\u00fcltige Werte werden mit Ausnahme 03, andere Register mit Ausnahme 02 abgewiesen.\n- Neue Einstellung unter Schnittstellen \u203a Modbus TCP: Quelle f\u00fcr beide Signale CAN (Standard) oder Modbus TCP. Bei CAN bleibt Schreiben aus (Ausnahme 01). Optional darf nur eine IP-Adresse schreiben.\n- Geschriebene Werte laufen durch dieselbe Verarbeitung wie der CAN-Statusblock: Statusgrenze f\u00fcr Collector/CSV, Statusbits in Register 21, Update-Sperre bei aktivem Zusatzaggregat, R\u00fccksetzen nach einer Stunde ohne Schreibzugriff.\n- Lesebelegung 0\u201331 inklusive Register 20 und 21 unver\u00e4ndert; Register 34 meldet die Quelle. Modbus RTU bleibt nur lesend.\n- Kein zus\u00e4tzlicher NVS-Eintrag. Hilfe mit Registerplan und PUMA-Ausgangsblock erg\u00e4nzt."
+  "signature": "MEUCIFWxTLF8EfuTOHBOS1UiP6SfLGIGfSuYcSaVFyz2YejOAiEA7nlKYsks8Ctk0Eeewaa7p6uACaBmADCMkofmsREwc88=",
+  "notes": "# FCG V0.21.71\n\nEnth\u00e4lt auch alles aus V0.21.70 (WLAN als Reserve). V0.21.70 kann \u00fcbersprungen werden.\n\n- Mehr Platz im NVS: Collector-Ring und OTA-Verlauf liegen jetzt auf dem bisher ungenutzten internen Dateispeicher (ca. 9,9 MB, LittleFS, stromausfallsicher). Im NVS bleiben Z\u00e4hlerstand, Einstellungen und Tagesbasis.\n- Beim ersten Start zieht das Gateway die Daten einmalig um, pr\u00fcft die Kopie und l\u00f6scht erst dann die alten NVS-Eintr\u00e4ge.\n- /api/storage meldet unter flash_fs Gr\u00f6\u00dfe und Belegung. Partitionstabelle unver\u00e4ndert, normales OTA gen\u00fcgt.\n- WLAN als Reserve: Statusanzeige unter Schnittstellen, Vorrang LAN/WLAN w\u00e4hlbar, \u201eVerbinden und speichern\u201c mit jedem Schritt bis zur IP-Adresse und Fehlergrund, \u201eReserve pr\u00fcfen\u201c, Umschaltungen im Ereignislog.\n- LAN hat nur mit DHCP-Adresse Vorrang, Notadresse je Gateway. Die Zentrale ab 0.19.7 holt bei LAN-Ausfall \u00fcber WLAN ab."
 }
