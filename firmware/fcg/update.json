@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.71",
-  "file": "fcg_main_V0.21.71.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.71.bin",
+  "version": "V0.21.72",
+  "file": "fcg_main_V0.21.72.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.72.bin",
   "min_version": "V0.21.45",
-  "sha256": "744625442d5c849dee9a9d2bdd01a4fb7c3e362b80c96913dd4304d85f2c18dd",
+  "sha256": "84694ebe08bf0adbfcf8f990d95668db9e164ac061a3f9e0538524f5c52bd181",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEUCIFWxTLF8EfuTOHBOS1UiP6SfLGIGfSuYcSaVFyz2YejOAiEA7nlKYsks8Ctk0Eeewaa7p6uACaBmADCMkofmsREwc88=",
-  "notes": "# FCG V0.21.71\n\nEnth\u00e4lt auch alles aus V0.21.70 (WLAN als Reserve). V0.21.70 kann \u00fcbersprungen werden.\n\n- Mehr Platz im NVS: Collector-Ring und OTA-Verlauf liegen jetzt auf dem bisher ungenutzten internen Dateispeicher (ca. 9,9 MB, LittleFS, stromausfallsicher). Im NVS bleiben Z\u00e4hlerstand, Einstellungen und Tagesbasis.\n- Beim ersten Start zieht das Gateway die Daten einmalig um, pr\u00fcft die Kopie und l\u00f6scht erst dann die alten NVS-Eintr\u00e4ge.\n- /api/storage meldet unter flash_fs Gr\u00f6\u00dfe und Belegung. Partitionstabelle unver\u00e4ndert, normales OTA gen\u00fcgt.\n- WLAN als Reserve: Statusanzeige unter Schnittstellen, Vorrang LAN/WLAN w\u00e4hlbar, \u201eVerbinden und speichern\u201c mit jedem Schritt bis zur IP-Adresse und Fehlergrund, \u201eReserve pr\u00fcfen\u201c, Umschaltungen im Ereignislog.\n- LAN hat nur mit DHCP-Adresse Vorrang, Notadresse je Gateway. Die Zentrale ab 0.19.7 holt bei LAN-Ausfall \u00fcber WLAN ab."
+  "signature": "MEUCIF6c78e/SSxIzc3gmq/CsOrn5v5IMW707uQp/XbFblwmAiEAy4uBGFpoBX2P8GA4ic3gIXWL1ALY2YIicxqqKqJjMYs=",
+  "notes": "# FCG V0.21.72\n\n- Neu: mehrere Z\u00e4hler pro Gateway. Unter Z\u00e4hler > Weitere Z\u00e4hler die Anzahl w\u00e4hlen (Standard 1 = wie bisher, diese Version bis 2). Z\u00e4hler 1 bleibt unver\u00e4ndert, inklusive Modbus-Register 0..34 und CAN-IDs.\n- Jeder weitere Z\u00e4hler hat eigenen Eingang (DI1..DI8), Z\u00e4hlflanke, Impulse pro Einheit (dezimal), Einheit, Messstellenname und eigene Messstellenkennung. Er z\u00e4hlt per Hardwarez\u00e4hler (PCNT).\n- Kraftstoffart und Zusatzaggregat je Z\u00e4hler: wie Z\u00e4hler 1, fest eingestellt oder \u00fcber eigene Modbus-Register.\n- Stand, Einstellungen und Verlauf liegen auf dem internen Dateispeicher. Die Zentrale ab 0.20.0 holt jeden Z\u00e4hler als eigene Messstelle ab (/api/collector?counter=2).\n- Modbus: ab 2 Z\u00e4hlern Register 35 = Anzahl, Z\u00e4hler n ab Register 64\u00b7(n\u22121). CAN: optional eigene Sende-IDs."
 }
