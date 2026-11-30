@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.19.8",
+  "version": "0.20.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.19.8-debian13-amd64-python313.tar.gz",
-  "sha256": "d094355ebac3c8f68dbcc0f20fb269333fce8ace4ddf916772fc3a55622d6e85",
+  "file": "FCG-Zentrale-0.20.0-debian13-amd64-python313.tar.gz",
+  "sha256": "e9e9a01a86bdfe01eac11100fe4719b34dd606cc2f071be6f34f5f2a8feff58e",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Enth\u00e4lt auch 0.19.7. Neu unter Sicherung: \u201eTestdaten zur\u00fccksetzen\u201c setzt ausgew\u00e4hlte Gateways (Messdaten-Reset ab V0.21.56) und die Messdaten der Zentrale in einem Schritt auf null, nach automatischer Sicherung. Ausweichadresse: Die Zentrale lernt LAN- und WLAN-Adresse jedes Gateways (ab V0.21.70) und holt bei LAN-Ausfall \u00fcber WLAN ab; Anzeige \u201eaktiv\u201c/\u201eReserve\u201c unter Gateways und \u00dcbersicht. Datenbank-Schema 11.",
-    "en": "Includes 0.19.7. New under Backup: \"Reset test data\" resets selected gateways (measurement reset, V0.21.56 or later) and the central server's measurement data to zero in one step, after an automatic backup. Fallback address: the central server learns each gateway's LAN and Wi-Fi address (V0.21.70 or later) and collects over Wi-Fi when LAN fails; shown as \"active\"/\"backup\" under Gateways and Overview. Database schema 11."
+    "de": "Mehrere Z\u00e4hler pro Gateway (ab Firmware V0.21.72): Jeder weitere Z\u00e4hler eines Gateways wird automatisch als eigene Messstelle mit eigenem Verlauf, Export und eigener Auswertung abgeholt. Gateways mit einem Z\u00e4hler und \u00e4ltere Firmware bleiben unver\u00e4ndert. Kein Schema-Wechsel (Datenbank-Schema 11).",
+    "en": "Multiple counters per gateway (firmware V0.21.72 or later): each additional counter of a gateway is collected automatically as its own site with its own history, export and analysis. Gateways with one counter and older firmware stay unchanged. No schema change (database schema 11)."
   },
-  "signature": "MEYCIQCL3kTrNWCpRLoeZVYlIKkHXGwuWGFHNtXFXPwe6alB9AIhALEIDfnfZ8SXFt7AFqeyd/qg7kmqDs9LXe9Z8QPE7D6a"
+  "signature": "MEYCIQDwvC2sfaRaMNh9WA4EG9Cb/nsdNtf5fVmeZgPAqO9VOQIhAK3oY9qwUj/tDU6ORCAIIsOKNXlJp6937FEUVOhDzvKa"
 }
