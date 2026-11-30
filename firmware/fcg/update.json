@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.72",
-  "file": "fcg_main_V0.21.72.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.72.bin",
+  "version": "V0.21.73",
+  "file": "fcg_main_V0.21.73.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.73.bin",
   "min_version": "V0.21.45",
-  "sha256": "84694ebe08bf0adbfcf8f990d95668db9e164ac061a3f9e0538524f5c52bd181",
+  "sha256": "e2e287159f088adbed8c472269e28b207d55ee6e451ef62307c99915b6a65404",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEUCIF6c78e/SSxIzc3gmq/CsOrn5v5IMW707uQp/XbFblwmAiEAy4uBGFpoBX2P8GA4ic3gIXWL1ALY2YIicxqqKqJjMYs=",
-  "notes": "# FCG V0.21.72\n\n- Neu: mehrere Z\u00e4hler pro Gateway. Unter Z\u00e4hler > Weitere Z\u00e4hler die Anzahl w\u00e4hlen (Standard 1 = wie bisher, diese Version bis 2). Z\u00e4hler 1 bleibt unver\u00e4ndert, inklusive Modbus-Register 0..34 und CAN-IDs.\n- Jeder weitere Z\u00e4hler hat eigenen Eingang (DI1..DI8), Z\u00e4hlflanke, Impulse pro Einheit (dezimal), Einheit, Messstellenname und eigene Messstellenkennung. Er z\u00e4hlt per Hardwarez\u00e4hler (PCNT).\n- Kraftstoffart und Zusatzaggregat je Z\u00e4hler: wie Z\u00e4hler 1, fest eingestellt oder \u00fcber eigene Modbus-Register.\n- Stand, Einstellungen und Verlauf liegen auf dem internen Dateispeicher. Die Zentrale ab 0.20.0 holt jeden Z\u00e4hler als eigene Messstelle ab (/api/collector?counter=2).\n- Modbus: ab 2 Z\u00e4hlern Register 35 = Anzahl, Z\u00e4hler n ab Register 64\u00b7(n\u22121). CAN: optional eigene Sende-IDs."
+  "signature": "MEYCIQCVtTLV3Og8pWGhbs7szn9SjKelOP9QuvvNw9CUZ/NVgQIhANOXfGkmcRZfAhTGK9xdc3Bbv8CN2AqczxzF6YV1M4C3",
+  "notes": "# FCG V0.21.73\n\n- Neu: Ger\u00e4telizenz. Eine Lizenz der FCG Lizenzstelle bindet die Seriennummer an die eFuse-Chip-ID und wird offline mit dem eingebauten Lizenzschl\u00fcssel gepr\u00fcft. Sie l\u00e4uft nicht ab und bleibt bei Updates erhalten.\n- Unter System / OTA > Lizenz: Zustand ansehen, Aktivierungsanfrage herunterladen und Lizenzdatei einspielen (Admin-Login). Die Zentrale ab 0.21.0 spielt Lizenzen auch direkt ein.\n- /api/collector meldet den Lizenzzustand f\u00fcr das Ger\u00e4teregister der Zentrale.\n- Ohne g\u00fcltige Lizenz wird nie das Z\u00e4hlen gesperrt. Nur die automatische Updateinstallation aus dem Netz bleibt aus; Updates per Datei gehen weiter.\n- Eingebauter Lizenzschl\u00fcssel: lic-202611-baac."
 }
