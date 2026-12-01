@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.21.0",
+  "version": "0.22.0",
   "notes": {
-    "de": "Neu unter Geräte: Geräteregister mit Seriennummer, Chip-ID, MAC, Status, Aktivierung und Nutzung, als CSV. Gateways werden beim Abholen erkannt, unbekannte Geräte und Gerätetausch gemeldet. Aktivierung über die FCG Lizenzstelle: Anfragedatei herunterladen, Lizenzdatei einlesen, Lizenzen aufs Gateway spielen (ab Firmware V0.21.73). Online-Aktivierung vorbereitet. Die Zentrale selbst braucht keine Aktivierung. Nicht aktivierte Geräte bekommen keine Firmware aus der Zentrale; gezählt wird immer. Datenbank-Schema 12.",
-    "en": "New under Devices: device register with serial number, chip ID, MAC, status, activation and usage, as CSV. Gateways are detected during collection; unknown devices and device swaps are reported. Activation via the FCG licence authority: download a request file, import the licence file, install licences on the gateway (firmware V0.21.73 or later). Online activation is prepared. The central server itself needs no activation. Devices that are not activated receive no firmware from the central server; counting always continues. Database schema 12."
+    "de": "Neu: Admins können einzelne Zähler auf der Messstellen-Seite für Leser deaktivieren (Probebetrieb), mit Grund. Der Zähler zählt und speichert weiter. Leser und Gäste sehen ihn ausgegraut mit dem Grund als Hinweis, aber ohne Zählerstand, Verbrauch, Einträge, Diagramme, Exporte und ohne ihn in Summen. Beim Aktivieren ist die ganze Probezeit sichtbar. Unter Konten kann der Admin die Hallenanzeige für Leser sperren, ebenfalls mit Grund. Datenbank-Schema 13.",
+    "en": "New: admins can deactivate single counters for readers on the measuring point page (trial run), with a reason. The counter keeps counting and storing. Readers and guests see it greyed out with the reason, but without reading, consumption, entries, charts, exports and without it in totals. On activation the whole trial period becomes visible. Under Accounts the admin can lock the hall display for readers, also with a reason. Database schema 13."
   }
 }
