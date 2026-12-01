@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V4.26.12.1.4",
+            "bin": "word-clock-IV_V4.26.12.1.4.bin",
+            "sha256": "4504d0b5ce82f41496926ed85c4f403cf6e017b9cf7a092e7e843f17fa74d74d",
+            "date": "2026-12-01",
+            "note": "Bilder: Nach Play, Stop oder Sequenz bleibt die Bilderliste auf derselben Seite und beim angeklickten Icon; in Dateien verwalten und im Editor bleibt man ebenfalls auf der Seite"
+        },
+        {
             "version": "V4.26.12.1.2",
             "bin": "word-clock-IV_V4.26.12.1.2.bin",
             "sha256": "e733b66ba79af421cf67590f414e1efa48a75910e557242c2fbf5c9ba2cc2c61",
