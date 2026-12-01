@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V4.26.12.1.1",
+            "bin": "word-clock-IV_V4.26.12.1.1.bin",
+            "sha256": "36f5e793b8c7a94eb99516ac0b87e274104198c7296c9d710e6d16d0123fe5e6",
+            "date": "2026-12-01",
+            "note": "Bilder: Nach Play, Stop oder Sequenz bleibt die Bilderliste auf derselben Seite und beim angeklickten Icon; in Dateien verwalten und im Editor bleibt man ebenfalls auf der Seite"
+        },
+        {
             "version": "V4.26.11.30.1",
             "bin": "word-clock-IV_V4.26.11.30.1.bin",
             "sha256": "7cdc606c04d1da64a8fe236e38240464d69e5f0fc5cb6bb1b15f1e13058ef4f2",
@@ -27,13 +34,6 @@
             "sha256": "198c1dbaa7bd14b408e7c41b1c99687b6a88a94110eba1457c869ce982bef04f",
             "date": "2026-11-18",
             "note": "WLAN: Notfall-AP Word-Clock-IV startet zuverlaessig, wenn das gespeicherte WLAN fehlt (z. B. nach Umzug): sofort statt nach 75 s, als reiner AP ohne haengenden Verbindungsversuch; wechselt von selbst ins WLAN, sobald es wieder da ist; Firmware-Version im seriellen Start-Log"
-        },
-        {
-            "version": "V4.26.11.16.2",
-            "bin": "word-clock-IV_V4.26.11.16.2.bin",
-            "sha256": "0122432765f809521d8ec81a46393cf1c7ad82929a1da762da7fae01bd5335ee",
-            "date": "2026-11-16",
-            "note": "WLAN: Notfall-AP Word-Clock-IV bleibt stabil, wenn das gespeicherte WLAN nicht erreichbar ist (z. B. nach Umzug der Uhr); WLAN-Seite oeffnet sich am AP von selbst; kein Neustart, solange ein Geraet am AP angemeldet ist; Snake/Chase/Meteor: kein Schweif am Matrixende (R von UHR) beim Start"
         }
     ]
 }
