@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.73",
-  "file": "fcg_main_V0.21.73.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.73.bin",
+  "version": "V0.21.74",
+  "file": "fcg_main_V0.21.74.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.74.bin",
   "min_version": "V0.21.45",
-  "sha256": "e2e287159f088adbed8c472269e28b207d55ee6e451ef62307c99915b6a65404",
+  "sha256": "53f03adbb0a4d6dc470c0c1282ed801b394fd67e2c10a35e445534e28789383a",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEYCIQCVtTLV3Og8pWGhbs7szn9SjKelOP9QuvvNw9CUZ/NVgQIhANOXfGkmcRZfAhTGK9xdc3Bbv8CN2AqczxzF6YV1M4C3",
-  "notes": "# FCG V0.21.73\n\n- Neu: Ger\u00e4telizenz. Eine Lizenz der FCG Lizenzstelle bindet die Seriennummer an die eFuse-Chip-ID und wird offline mit dem eingebauten Lizenzschl\u00fcssel gepr\u00fcft. Sie l\u00e4uft nicht ab und bleibt bei Updates erhalten.\n- Unter System / OTA > Lizenz: Zustand ansehen, Aktivierungsanfrage herunterladen und Lizenzdatei einspielen (Admin-Login). Die Zentrale ab 0.21.0 spielt Lizenzen auch direkt ein.\n- /api/collector meldet den Lizenzzustand f\u00fcr das Ger\u00e4teregister der Zentrale.\n- Ohne g\u00fcltige Lizenz wird nie das Z\u00e4hlen gesperrt. Nur die automatische Updateinstallation aus dem Netz bleibt aus; Updates per Datei gehen weiter.\n- Eingebauter Lizenzschl\u00fcssel: lic-202611-baac."
+  "signature": "MEQCIA28s3X/qVTHq540riZBMkS9Xg6viV+VdhtSK9P4re71AiB0lzNesZHTI1RWd3h1U6uPlfzXBQBD8rdExtmoUzr3aQ==",
+  "notes": "# FCG V0.21.74\n\n- Ohne g\u00fcltige Lizenz zeigt jede Seite oben den Hinweis \u201eGer\u00e4t nicht lizenziert\u201c mit dem Knopf \u201eZur Lizenz\u201c.\n- Ohne Lizenz sind Webschutz (Admin-Sperre) und Collector-Zugriff abgeschaltet. /api/collector antwortet 403 \u201elicense_required\u201c, die Zentrale ab 0.22.2 zeigt \u201enicht lizenziert\u201c. Gespeicherte Zugangsdaten bleiben erhalten und gelten nach der Aktivierung sofort wieder.\n- \u00dcbergangsfrist: Ein Ger\u00e4t, das beim ersten Start dieser Version schon Webschutz oder Collector-Zugriff eingerichtet hatte, beh\u00e4lt beides noch 30 Tage (Countdown im Hinweis). Neue Ger\u00e4te haben keine Frist.\n- System / OTA > Lizenz: Lizenzdatei per \u201eLizenzdatei \u00f6ffnen \u2026\u201c ausw\u00e4hlen, sie wird sofort gepr\u00fcft und eingespielt. Einf\u00fcgen geht weiter.\n- Gez\u00e4hlt wird immer, auch ohne Lizenz."
 }
