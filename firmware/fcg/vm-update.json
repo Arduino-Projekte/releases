@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.25.0",
+  "version": "0.25.1",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.25.0-debian13-amd64-python313.tar.gz",
-  "sha256": "78a60b67ec4a264bf22b4d462e484a9634f25d3bca30c670f066a7809025d302",
+  "file": "FCG-Zentrale-0.25.1-debian13-amd64-python313.tar.gz",
+  "sha256": "1312beb6abe766636c4a3815fc1b8d3bf45a2a0d58bcd890478171917c01d683",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Neu: L\u00fccken in der Seq-Folge fragt die Zentrale gezielt noch einmal beim Gateway ab. Hat das Gateway die Eintr\u00e4ge noch, werden sie nachgetragen (\u201enachgeholt\u201c); hat es sie selbst nicht mehr, steht die L\u00fccke als \u201eam Gateway nicht mehr vorhanden\u201c in der Datenpr\u00fcfung. Knopf \u201eL\u00fccken erneut beim Gateway pr\u00fcfen\u201c f\u00fcr Admins. Von Hand gesetzte Z\u00e4hlerst\u00e4nde werden zugeordnet (Marker und Protokoll ab Firmware V0.21.77, bei \u00e4lterer Firmware aus dem Ereignislog): In einer L\u00fccke z\u00e4hlt nur der Rest als ungekl\u00e4rt, eine voll erkl\u00e4rte L\u00fccke ist nur ein Hinweis. Schema 15, vorher automatische Sicherung. Au\u00dferdem enthalten (0.24.0): \u201eMessstelle neu beginnen\u201c f\u00fcr einen Z\u00e4hler nach dem Probebetrieb (Firmware ab V0.21.76), Z\u00e4hlerstand bleibt; Hallenanzeige ohne Grund gesperrt ohne Hinweis f\u00fcr Leser. (0.23.1): Gateway mit g\u00fcltiger Lizenz \u00fcbernimmt die Seriennummer aus der Lizenz.",
-    "en": "New: the Central asks the gateway again for gaps in the sequence. If the gateway still has the entries, they are added (\u201crecovered\u201d); if it no longer has them itself, the gap is shown as \u201cno longer on the gateway\u201d in the data check. Admin button \u201cCheck gaps with the gateway again\u201d. Readings set by hand are recognised (marker and log from firmware V0.21.77, from the event log for older firmware): within a gap only the rest counts as unexplained, a fully explained gap is only a note. Schema 15, automatic backup first. Also included (0.24.0): \u201cStart measuring point anew\u201d for a counter after its trial period (firmware V0.21.76 or later), the reading stays; hall display locked without a reason shows no note to readers. (0.23.1): a gateway with a valid licence takes over the serial number from the licence."
+    "de": "Ger\u00e4te > Aktivierung: \u201eohne Lizenz\u201c z\u00e4hlt nur noch Ger\u00e4te ohne Lizenz. Direkt am Gateway aktivierte Ger\u00e4te mit g\u00fcltiger Lizenz standen dort bisher trotzdem und fehlen jetzt auch in der Anfragedatei. Passend zu Firmware V0.21.78: nach einem Testdaten-Reset keine Log-Fehler-Warnung mehr.",
+    "en": "Devices > Activation: \u201cwithout licence\u201d now only counts devices without a licence. Gateways activated directly on the device with a valid licence were listed there before and are now also left out of the request file. Together with firmware V0.21.78: no more log error alert after a test data reset."
   },
-  "signature": "MEUCIBm0yZX506mXyi7X//Zulrq9awV45/g6w9FNyQu8ePAWAiEAweWHwT29NglvQSEMMT1H1+ctg6z6FeKTavF2a8vcp5A="
+  "signature": "MEYCIQCPaChJaD2UPAX/iPJtbWridCVSTVJVBJPPBLVKk0L+kAIhAJmjNEA+w6/Hoe62qCCb6ZolQUrvoTvJ3a7vGbPH+rF9"
 }
