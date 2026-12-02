@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.74",
-  "file": "fcg_main_V0.21.74.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.74.bin",
+  "version": "V0.21.77",
+  "file": "fcg_main_V0.21.77.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.77.bin",
   "min_version": "V0.21.45",
-  "sha256": "53f03adbb0a4d6dc470c0c1282ed801b394fd67e2c10a35e445534e28789383a",
+  "sha256": "09e8f6d9a59dd3ef0eb8c1b6b0eea8b1f82ca0a41a8e90f95453deecffeafdec",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEQCIA28s3X/qVTHq540riZBMkS9Xg6viV+VdhtSK9P4re71AiB0lzNesZHTI1RWd3h1U6uPlfzXBQBD8rdExtmoUzr3aQ==",
-  "notes": "# FCG V0.21.74\n\n- Ohne g\u00fcltige Lizenz zeigt jede Seite oben den Hinweis \u201eGer\u00e4t nicht lizenziert\u201c mit dem Knopf \u201eZur Lizenz\u201c.\n- Ohne Lizenz sind Webschutz (Admin-Sperre) und Collector-Zugriff abgeschaltet. /api/collector antwortet 403 \u201elicense_required\u201c, die Zentrale ab 0.22.2 zeigt \u201enicht lizenziert\u201c. Gespeicherte Zugangsdaten bleiben erhalten und gelten nach der Aktivierung sofort wieder.\n- \u00dcbergangsfrist: Ein Ger\u00e4t, das beim ersten Start dieser Version schon Webschutz oder Collector-Zugriff eingerichtet hatte, beh\u00e4lt beides noch 30 Tage (Countdown im Hinweis). Neue Ger\u00e4te haben keine Frist.\n- System / OTA > Lizenz: Lizenzdatei per \u201eLizenzdatei \u00f6ffnen \u2026\u201c ausw\u00e4hlen, sie wird sofort gepr\u00fcft und eingespielt. Einf\u00fcgen geht weiter.\n- Gez\u00e4hlt wird immer, auch ohne Lizenz."
+  "signature": "MEQCIA1YdQP7uw2Pwb/EZvp2KlIpKTjoduQVTEnyVYE1UIumAiAKEHQHoi44MRKsdkLUIvbfab/SNVOE7u1xbvyJMpa+qA==",
+  "notes": "# FCG V0.21.77\n\n- Neu: Wird der Z\u00e4hlerstand von Hand gesetzt, tr\u00e4gt der Historieneintrag einen Marker mit altem und neuem Stand. Die Zentrale (ab 0.25.0) erkennt den Sprung so sicher als Handsetzung, nicht als Verbrauch.\n- Neu: Protokoll der letzten 32 Handsetzungen (Zeit, Seq, alt, neu, Grund) im internen Speicher, auch f\u00fcr weitere Z\u00e4hler. In der Expertenansicht unter \u201eZ\u00e4hlerstand setzen\u201c und f\u00fcr die Zentrale abrufbar.\n- Au\u00dferdem enthalten (V0.21.76): \u201eMessstelle neu beginnen\u201c je Z\u00e4hler aus der Zentrale. Historie und Tagesdateien weg, neue Kennung, Z\u00e4hlerstand bleibt, kein Neustart.\n- Au\u00dferdem enthalten (V0.21.75): Ist das Ger\u00e4t aktiviert, steht der Lizenzblock ganz unten."
 }
