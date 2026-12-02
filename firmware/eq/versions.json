@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V2.26.12.2.1",
+            "bin": "equinox-clock_V2.26.12.2.1.bin",
+            "sha256": "01b9db4cb46290f9d81d26afe2473febe2eef0a4e976ba5c006486fbbd2ab626",
+            "date": "2026-12-02",
+            "note": "Weiche Ueberblendung bei Start und Ende von Animationen, Moduswechsel und Uhr an/aus; Wisch-Animationen blenden jede LED weich ein; letzter Punkt von AnimationX 2/4 wird wieder gezeigt; praeziser Sekundenzeiger und Pendel ohne Helligkeitspulsieren; harter Sekundenzeiger tickt genau zur Sekunde; Minutenzeiger springt nicht mehr 30 s zu frueh; Sekundenzeiger im Verbrauchsmodus mit 50 fps; WLAN-Symbol atmet gleichmaessig; Web-Vorschau laeuft fluessig und ohne Sekundenspruenge; neu: weiche Zwischenstufen (Dithering) bei geringer Helligkeit, schaltbar in der Weboberflaeche und per MQTT"
+        },
+        {
             "version": "V2.26.11.28.1",
             "bin": "equinox-clock_V2.26.11.28.1.bin",
             "sha256": "a140fe27aae6df47bdb9d6fb98900d85439dc96d71bb22e9f5ffef75fc810c95",
@@ -26,13 +33,6 @@
             "bin": "equinox-clock_V2.26.8.15.5.bin",
             "sha256": "ed721fe7f9f854eb8eb867573ab475fc310a0023b4e93be6cc46745147ce0ca1",
             "date": "2026-08-15",
-            "note": "Automatisch nach erfolgreichem Arduino-CLI-Build"
-        },
-        {
-            "version": "V2.26.4.3.33",
-            "bin": "equinox-clock_V2.26.4.3.33.bin",
-            "sha256": "6dbd8d23213dff1cc6cb2c790e7bac0dce7ebcf6d523f22020c7d6d888398abb",
-            "date": "2026-05-29",
             "note": "Automatisch nach erfolgreichem Arduino-CLI-Build"
         }
     ]
