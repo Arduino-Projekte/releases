@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.77",
-  "file": "fcg_main_V0.21.77.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.77.bin",
+  "version": "V0.21.78",
+  "file": "fcg_main_V0.21.78.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.78.bin",
   "min_version": "V0.21.45",
-  "sha256": "09e8f6d9a59dd3ef0eb8c1b6b0eea8b1f82ca0a41a8e90f95453deecffeafdec",
+  "sha256": "4fc2581ca4b968ac736779ea14a0f1c72709c90f61882332ab35576d05933d9e",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEQCIA1YdQP7uw2Pwb/EZvp2KlIpKTjoduQVTEnyVYE1UIumAiAKEHQHoi44MRKsdkLUIvbfab/SNVOE7u1xbvyJMpa+qA==",
-  "notes": "# FCG V0.21.77\n\n- Neu: Wird der Z\u00e4hlerstand von Hand gesetzt, tr\u00e4gt der Historieneintrag einen Marker mit altem und neuem Stand. Die Zentrale (ab 0.25.0) erkennt den Sprung so sicher als Handsetzung, nicht als Verbrauch.\n- Neu: Protokoll der letzten 32 Handsetzungen (Zeit, Seq, alt, neu, Grund) im internen Speicher, auch f\u00fcr weitere Z\u00e4hler. In der Expertenansicht unter \u201eZ\u00e4hlerstand setzen\u201c und f\u00fcr die Zentrale abrufbar.\n- Au\u00dferdem enthalten (V0.21.76): \u201eMessstelle neu beginnen\u201c je Z\u00e4hler aus der Zentrale. Historie und Tagesdateien weg, neue Kennung, Z\u00e4hlerstand bleibt, kein Neustart.\n- Au\u00dferdem enthalten (V0.21.75): Ist das Ger\u00e4t aktiviert, steht der Lizenzblock ganz unten."
+  "signature": "MEUCIQCpSPdrnjfQfoPFhaBdt8K0lakld96iIvap6pUiijsyGwIgGWDodsdNmMtj9lMlCHv44YQwNC0QF+Fr5UHbZMw+bUA=",
+  "notes": "# FCG V0.21.78\n\n- Nach \u201eMessdaten l\u00f6schen\u201c (Testdaten-Reset aus der Zentrale) oder beim ersten Start eines neuen Ger\u00e4ts meldet der Boot-Abgleich keinen Fehler mehr. Ohne gespeicherten Z\u00e4hlerstand und ohne State-Datei auf der SD-Karte beginnt der Z\u00e4hler gewollt bei 0; das steht jetzt als Info im Log. Die Zentrale zeigt daf\u00fcr keine Log-Fehler-Warnung mehr.\n- Unvollst\u00e4ndige oder widerspr\u00fcchliche Sicherungen bleiben weiterhin ein Fehler."
 }
