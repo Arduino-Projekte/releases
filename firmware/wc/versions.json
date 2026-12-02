@@ -1,30 +1,16 @@
 {
     "items": [
         {
+            "version": "V4.26.12.2.1",
+            "bin": "word-clock-IV_V4.26.12.2.1.bin",
+            "sha256": "6f91f2e7328f235edc311cca950cb21cdfa2e90eede9892f7d0a465103d1a34a",
+            "date": "2026-12-02",
+            "note": "Bilder: Nach Play, Stop oder Sequenz bleibt die Bilderliste auf derselben Seite und beim angeklickten Icon; in Dateien verwalten und im Editor bleibt man ebenfalls auf der Seite"
+        },
+        {
             "version": "V4.26.12.1.5",
             "bin": "word-clock-IV_V4.26.12.1.5.bin",
             "sha256": "5c71f7f6a797133dc3ebdddf8f1b2b3e9f1ff92b76f886efce030157fdc9d521",
-            "date": "2026-12-01",
-            "note": "Bilder: Nach Play, Stop oder Sequenz bleibt die Bilderliste auf derselben Seite und beim angeklickten Icon; in Dateien verwalten und im Editor bleibt man ebenfalls auf der Seite"
-        },
-        {
-            "version": "V4.26.12.1.4",
-            "bin": "word-clock-IV_V4.26.12.1.4.bin",
-            "sha256": "4504d0b5ce82f41496926ed85c4f403cf6e017b9cf7a092e7e843f17fa74d74d",
-            "date": "2026-12-01",
-            "note": "Bilder: Nach Play, Stop oder Sequenz bleibt die Bilderliste auf derselben Seite und beim angeklickten Icon; in Dateien verwalten und im Editor bleibt man ebenfalls auf der Seite"
-        },
-        {
-            "version": "V4.26.12.1.2",
-            "bin": "word-clock-IV_V4.26.12.1.2.bin",
-            "sha256": "e733b66ba79af421cf67590f414e1efa48a75910e557242c2fbf5c9ba2cc2c61",
-            "date": "2026-12-01",
-            "note": "Bilder: Nach Play, Stop oder Sequenz bleibt die Bilderliste auf derselben Seite und beim angeklickten Icon; in Dateien verwalten und im Editor bleibt man ebenfalls auf der Seite"
-        },
-        {
-            "version": "V4.26.12.1.1",
-            "bin": "word-clock-IV_V4.26.12.1.1.bin",
-            "sha256": "36f5e793b8c7a94eb99516ac0b87e274104198c7296c9d710e6d16d0123fe5e6",
             "date": "2026-12-01",
             "note": "Bilder: Nach Play, Stop oder Sequenz bleibt die Bilderliste auf derselben Seite und beim angeklickten Icon; in Dateien verwalten und im Editor bleibt man ebenfalls auf der Seite"
         },
@@ -48,13 +34,6 @@
             "sha256": "4fae875042c7100708d0bb3cf6f9ccaa2912bda2c9753b2d8393559847ef55bc",
             "date": "2026-11-26",
             "note": "Web-UI: Schalter mit Hinweistext (z. B. ES IST anzeigen, Laufschrift ueber den Ambilight-Rand) - Beschriftung und Hinweis ueberlappen auf dem Handy nicht mehr; Hinweis steht jetzt in voller Breite unter der Zeile"
-        },
-        {
-            "version": "V4.26.11.18.1",
-            "bin": "word-clock-IV_V4.26.11.18.1.bin",
-            "sha256": "198c1dbaa7bd14b408e7c41b1c99687b6a88a94110eba1457c869ce982bef04f",
-            "date": "2026-11-18",
-            "note": "WLAN: Notfall-AP Word-Clock-IV startet zuverlaessig, wenn das gespeicherte WLAN fehlt (z. B. nach Umzug): sofort statt nach 75 s, als reiner AP ohne haengenden Verbindungsversuch; wechselt von selbst ins WLAN, sobald es wieder da ist; Firmware-Version im seriellen Start-Log"
         }
     ]
 }
