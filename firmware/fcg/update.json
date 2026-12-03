@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.78",
-  "file": "fcg_main_V0.21.78.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.78.bin",
+  "version": "V0.21.79",
+  "file": "fcg_main_V0.21.79.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.79.bin",
   "min_version": "V0.21.45",
-  "sha256": "4fc2581ca4b968ac736779ea14a0f1c72709c90f61882332ab35576d05933d9e",
+  "sha256": "423d7d82b708bef0c7d7d24a4cb62bb968a2248b43f656237efb57197786b40d",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEUCIQCpSPdrnjfQfoPFhaBdt8K0lakld96iIvap6pUiijsyGwIgGWDodsdNmMtj9lMlCHv44YQwNC0QF+Fr5UHbZMw+bUA=",
-  "notes": "# FCG V0.21.78\n\n- Nach \u201eMessdaten l\u00f6schen\u201c (Testdaten-Reset aus der Zentrale) oder beim ersten Start eines neuen Ger\u00e4ts meldet der Boot-Abgleich keinen Fehler mehr. Ohne gespeicherten Z\u00e4hlerstand und ohne State-Datei auf der SD-Karte beginnt der Z\u00e4hler gewollt bei 0; das steht jetzt als Info im Log. Die Zentrale zeigt daf\u00fcr keine Log-Fehler-Warnung mehr.\n- Unvollst\u00e4ndige oder widerspr\u00fcchliche Sicherungen bleiben weiterhin ein Fehler."
+  "signature": "MEUCIEDu/07odYEwLtcodPQDUS7TAM2od9S47z9mZkEXbD/YAiEAj6pIA5LBOdN1TC98fMas6/9udU1WvuIJMymIfTvWgK8=",
+  "notes": "# FCG V0.21.79\n\n- Sicherheit: Der Webschutz bleibt auch ohne g\u00fcltige Lizenz aktiv. Bisher war ein unlizenziertes Ger\u00e4t im LAN ohne Anmeldung bedienbar. Ohne Lizenz ist weiter nur der Collector-Zugriff aus.\n- Firmware per Datei: \u00c4ltere Versionen werden abgelehnt (Downgrade gesperrt), dieselbe Version darf erneut installiert werden.\n- Eventlog und SD-Protokolle (/api/log, /api/sd/eventlog, /api/sd/history, /api/sd/state-compare) brauchen bei aktivem Webschutz eine Anmeldung. Der Collector-Login der Zentrale reicht.\n- /api/collector meldet, ob der Webschutz aus ist oder noch der Werks-Login User/PW gilt. Die Zentrale warnt dann.\n- Webschutz- und Collector-Passwort liegen gehasht im Ger\u00e4tespeicher (einmalige Umstellung beim Start), Vergleich zeitkonstant."
 }
