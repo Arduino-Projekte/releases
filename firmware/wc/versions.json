@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V4.26.12.3.1",
+            "bin": "word-clock-IV_V4.26.12.3.1.bin",
+            "sha256": "6eb5b1835f617c11314f61fdea9db3a11342753fc186a0786dfd1f9c28402e51",
+            "date": "2026-12-03",
+            "note": "Online-Update: neue Root-Zertifikate (Let's Encrypt Generation Y, Sectigo, DigiCert), bis zu 3 Versuche je Verbindung und genauere Fehlermeldung bei Zertifikatsfehlern"
+        },
+        {
             "version": "V4.26.12.2.1",
             "bin": "word-clock-IV_V4.26.12.2.1.bin",
             "sha256": "6f91f2e7328f235edc311cca950cb21cdfa2e90eede9892f7d0a465103d1a34a",
@@ -27,13 +34,6 @@
             "sha256": "df522a95ada8de8502d21ee1383f54bd7ec4177108c1a4470ee0f4139d1234f1",
             "date": "2026-11-29",
             "note": "Fluessigere Anzeige: kein schwarzer Blitz mehr bei jeder Einstellungsaenderung (Web/HA), Laufschrift laeuft im Pixeltakt ohne Stottern, gleichmaessiger Frame-Takt, LED-Ausgabe per DMA im Hintergrund, MQTT-Discovery und Speichern halten die Uhr nicht mehr an, schlankere Statusabfrage, klassische Effekte als Wortwechsel loeschen die Matrix"
-        },
-        {
-            "version": "V4.26.11.26.1",
-            "bin": "word-clock-IV_V4.26.11.26.1.bin",
-            "sha256": "4fae875042c7100708d0bb3cf6f9ccaa2912bda2c9753b2d8393559847ef55bc",
-            "date": "2026-11-26",
-            "note": "Web-UI: Schalter mit Hinweistext (z. B. ES IST anzeigen, Laufschrift ueber den Ambilight-Rand) - Beschriftung und Hinweis ueberlappen auf dem Handy nicht mehr; Hinweis steht jetzt in voller Breite unter der Zeile"
         }
     ]
 }
