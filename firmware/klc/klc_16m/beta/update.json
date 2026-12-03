@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.237.bin.gz",
+  "url": "knx-led-controller-16m_0.1.238.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.237",
-  "bin": "knx-led-controller-16m_0.1.237.bin.gz",
-  "file": "knx-led-controller-16m_0.1.237.bin.gz",
-  "sha256": "f88c1c5c3e90373c924d042f9a0d27dcc4f76d67d3ea2f45b906ed6f554d443b",
-  "message": "Zufallsaufbau/-abbau, Zufallsfuellen, Funkeln und Feuerwerk bei jedem Start neu gewuerfelt",
+  "version": "0.1.238",
+  "bin": "knx-led-controller-16m_0.1.238.bin.gz",
+  "file": "knx-led-controller-16m_0.1.238.bin.gz",
+  "sha256": "9fd7b8f445ed37c655b65a03fede7a7084dbbab4634a86afcda92bd74f2d9d72",
+  "message": "Webseite ueber VPN, Browserabbruch kein Geraetefehler mehr, Langzeit-Ueberlaeufe behoben",
   "http_code": 200
 }

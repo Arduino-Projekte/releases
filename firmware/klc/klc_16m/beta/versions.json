@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.238",
+      "bin": "knx-led-controller-16m_0.1.238.bin.gz",
+      "sha256": "9fd7b8f445ed37c655b65a03fede7a7084dbbab4634a86afcda92bd74f2d9d72",
+      "date": "2026-12-03",
+      "note": "Webseite ueber VPN, Browserabbruch kein Geraetefehler mehr, Langzeit-Ueberlaeufe behoben"
+    },
+    {
       "version": "0.1.237",
       "bin": "knx-led-controller-16m_0.1.237.bin.gz",
       "sha256": "f88c1c5c3e90373c924d042f9a0d27dcc4f76d67d3ea2f45b906ed6f554d443b",
@@ -27,13 +34,6 @@
       "sha256": "00801dc2b21d163aec8e208af69f8143110da0a1ea41f4f62f80311dde751b05",
       "date": "2026-11-29",
       "note": "Lauflicht bewegt sich unterpixelgenau statt in Pixelspruengen (inkl. 0.1.233, WebUI-Assets neu erzeugt)"
-    },
-    {
-      "version": "0.1.232",
-      "bin": "knx-led-controller-16m_0.1.232.bin.gz",
-      "sha256": "8dbc48a1e1364d5e4b1c7b0d1d3923e0e3345976c5562c87dcaf807687631e59",
-      "date": "2026-11-29",
-      "note": "KNX-Dimmkurve umschaltbar (Wahrnehmung/Linear), KNX-Rampen im gemeinsamen Bildtakt"
     }
   ]
 }
