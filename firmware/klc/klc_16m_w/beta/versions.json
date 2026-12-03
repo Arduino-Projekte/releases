@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.242",
+      "bin": "knx-led-controller-16m-w_0.1.242.bin.gz",
+      "sha256": "c988685ea6c56d50b7035b60f611c9664ee29e36753bb28221411bc8dabdc7ac",
+      "date": "2026-12-03",
+      "note": "Sprachpaket packen ohne Rendersperre (keine Bildluecke)"
+    },
+    {
       "version": "0.1.241",
       "bin": "knx-led-controller-16m-w_0.1.241.bin.gz",
       "sha256": "95499f29d3fa2e72729702c0e3b88c55709c229ebecebe578528758080f9276c",
@@ -27,13 +34,6 @@
       "sha256": "36cd85c102dfbc80e576cd49edfc2ab69536d1710aed18d6e266e860ad6fb88a",
       "date": "2026-12-03",
       "note": "Webseite ueber VPN, Browserabbruch kein Geraetefehler mehr, Langzeit-Ueberlaeufe behoben"
-    },
-    {
-      "version": "0.1.237",
-      "bin": "knx-led-controller-16m-w_0.1.237.bin.gz",
-      "sha256": "592ebf5ce7c46c7c15a48606e13b29ab8ddda273b4f36c4e2ebb9e40ff9cb8c8",
-      "date": "2026-11-29",
-      "note": "Zufallsaufbau/-abbau, Zufallsfuellen, Funkeln und Feuerwerk bei jedem Start neu gewuerfelt"
     }
   ]
 }

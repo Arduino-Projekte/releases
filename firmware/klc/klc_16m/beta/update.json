@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.241.bin.gz",
+  "url": "knx-led-controller-16m_0.1.242.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.241",
-  "bin": "knx-led-controller-16m_0.1.241.bin.gz",
-  "file": "knx-led-controller-16m_0.1.241.bin.gz",
-  "sha256": "6668a54fa645e44b10bcaa36e8d66c0f23edb969f3363c4a7b6d353a68091ff7",
-  "message": "Seiten und Sprachpaket gezippt, KNX waehrend Webantworten, Licht bei Auto-Update",
+  "version": "0.1.242",
+  "bin": "knx-led-controller-16m_0.1.242.bin.gz",
+  "file": "knx-led-controller-16m_0.1.242.bin.gz",
+  "sha256": "cc30d5d2aa9ce4af2ae8641b6d316af2ab353dbe2c4d04b79a598e565de16ca0",
+  "message": "Sprachpaket packen ohne Rendersperre (keine Bildluecke)",
   "http_code": 200
 }
