@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.239.bin.gz",
+  "url": "knx-led-controller-16m_0.1.240.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.239",
-  "bin": "knx-led-controller-16m_0.1.239.bin.gz",
-  "file": "knx-led-controller-16m_0.1.239.bin.gz",
-  "sha256": "d017fc01f84e5b629439434d4ccde3f02d8e7676e08bb86fe7045deddaba6eca",
-  "message": "Schnellere Webseite (Nagle aus, gzip), Rendercode im RAM",
+  "version": "0.1.240",
+  "bin": "knx-led-controller-16m_0.1.240.bin.gz",
+  "file": "knx-led-controller-16m_0.1.240.bin.gz",
+  "sha256": "0cac3eb402b14b236e298566590675bed78e9cada753589354afe69636ac77d3",
+  "message": "Dauerlog ohne Animationsluecke, Startseite ohne lange Rendersperre",
   "http_code": 200
 }

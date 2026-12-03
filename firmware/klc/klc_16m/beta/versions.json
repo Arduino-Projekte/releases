@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.240",
+      "bin": "knx-led-controller-16m_0.1.240.bin.gz",
+      "sha256": "0cac3eb402b14b236e298566590675bed78e9cada753589354afe69636ac77d3",
+      "date": "2026-12-03",
+      "note": "Dauerlog ohne Animationsluecke, Startseite ohne lange Rendersperre"
+    },
+    {
       "version": "0.1.239",
       "bin": "knx-led-controller-16m_0.1.239.bin.gz",
       "sha256": "d017fc01f84e5b629439434d4ccde3f02d8e7676e08bb86fe7045deddaba6eca",
@@ -27,13 +34,6 @@
       "sha256": "8345eb6283ac1be02e289563149e4a666ce431acdf8b768b3cb26e0ece99fd8d",
       "date": "2026-11-29",
       "note": "Zufaellige Farbe fuer alle Effekte, Farbkreis sofort ausgeblendet"
-    },
-    {
-      "version": "0.1.235",
-      "bin": "knx-led-controller-16m_0.1.235.bin.gz",
-      "sha256": "e7f95cc1a7a644413a57fb5bc4d4aa382e736f00fb09edaba2d256f7f6bf1c8a",
-      "date": "2026-11-29",
-      "note": "Szenenfarbe Zufaellig: Funkeln mit zufaelligen Farben je Funke"
     }
   ]
 }
