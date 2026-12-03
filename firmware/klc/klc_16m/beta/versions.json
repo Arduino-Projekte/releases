@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.239",
+      "bin": "knx-led-controller-16m_0.1.239.bin.gz",
+      "sha256": "d017fc01f84e5b629439434d4ccde3f02d8e7676e08bb86fe7045deddaba6eca",
+      "date": "2026-12-03",
+      "note": "Schnellere Webseite (Nagle aus, gzip), Rendercode im RAM"
+    },
+    {
       "version": "0.1.238",
       "bin": "knx-led-controller-16m_0.1.238.bin.gz",
       "sha256": "9fd7b8f445ed37c655b65a03fede7a7084dbbab4634a86afcda92bd74f2d9d72",
@@ -27,13 +34,6 @@
       "sha256": "e7f95cc1a7a644413a57fb5bc4d4aa382e736f00fb09edaba2d256f7f6bf1c8a",
       "date": "2026-11-29",
       "note": "Szenenfarbe Zufaellig: Funkeln mit zufaelligen Farben je Funke"
-    },
-    {
-      "version": "0.1.234",
-      "bin": "knx-led-controller-16m_0.1.234.bin.gz",
-      "sha256": "00801dc2b21d163aec8e208af69f8143110da0a1ea41f4f62f80311dde751b05",
-      "date": "2026-11-29",
-      "note": "Lauflicht bewegt sich unterpixelgenau statt in Pixelspruengen (inkl. 0.1.233, WebUI-Assets neu erzeugt)"
     }
   ]
 }
