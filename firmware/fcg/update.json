@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.79",
-  "file": "fcg_main_V0.21.79.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.79.bin",
+  "version": "V0.21.82",
+  "file": "fcg_main_V0.21.82.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.82.bin",
   "min_version": "V0.21.45",
-  "sha256": "423d7d82b708bef0c7d7d24a4cb62bb968a2248b43f656237efb57197786b40d",
+  "sha256": "eb095a2523241ca6c003f62fa2504b99d10dde38e238d5776fbd708afb6d3977",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEUCIEDu/07odYEwLtcodPQDUS7TAM2od9S47z9mZkEXbD/YAiEAj6pIA5LBOdN1TC98fMas6/9udU1WvuIJMymIfTvWgK8=",
-  "notes": "# FCG V0.21.79\n\n- Sicherheit: Der Webschutz bleibt auch ohne g\u00fcltige Lizenz aktiv. Bisher war ein unlizenziertes Ger\u00e4t im LAN ohne Anmeldung bedienbar. Ohne Lizenz ist weiter nur der Collector-Zugriff aus.\n- Firmware per Datei: \u00c4ltere Versionen werden abgelehnt (Downgrade gesperrt), dieselbe Version darf erneut installiert werden.\n- Eventlog und SD-Protokolle (/api/log, /api/sd/eventlog, /api/sd/history, /api/sd/state-compare) brauchen bei aktivem Webschutz eine Anmeldung. Der Collector-Login der Zentrale reicht.\n- /api/collector meldet, ob der Webschutz aus ist oder noch der Werks-Login User/PW gilt. Die Zentrale warnt dann.\n- Webschutz- und Collector-Passwort liegen gehasht im Ger\u00e4tespeicher (einmalige Umstellung beim Start), Vergleich zeitkonstant."
+  "signature": "MEQCICXDtuHEAK0GUkfw530N+gIHMwkLufNSpk3BVUZ1SvEVAiAHyUQYfG8DjGqE14uV9TRka+JfG3jg+HHwxFnpYXtYIg==",
+  "notes": "# FCG V0.21.82\n\n- Z\u00e4hlart ISR: Ein Impuls z\u00e4hlt nur noch, wenn der Eingang kurz nach der Flanke wirklich am aktiven Pegel liegt. Zittern beim R\u00fccksprung des Optokopplers z\u00e4hlte bisher doppelt.\n- ISR wird mit dem Hardwarez\u00e4hler verglichen; \u00fcber 10 % Abweichung steht eine Warnung im Eventlog.\n- Z\u00e4hler-Seite: Hinweis, wenn eine Z\u00e4hlart erst nach dem Neustart aktiv wird. \"Prellimpulse verworfen\" zeigt den echten Wert.\n- Eing\u00e4nge-Seite: Der Z\u00e4hlerkanal zeigt gez\u00e4hlte Impulse und den letzten Impuls.\n- Hilfe: \"?\" auch an wichtigen Aktionskn\u00f6pfen, \"Zur Funktion\" markiert die Stelle, neue Themen Lizenz und Messdaten zur\u00fccksetzen."
 }
