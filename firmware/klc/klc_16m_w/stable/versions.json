@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.242",
+      "bin": "knx-led-controller-16m-w_0.1.242.bin.gz",
+      "sha256": "c988685ea6c56d50b7035b60f611c9664ee29e36753bb28221411bc8dabdc7ac",
+      "date": "2026-12-03",
+      "note": "Sprachpaket packen ohne Rendersperre (keine Bildluecke)"
+    },
+    {
       "version": "0.1.225",
       "bin": "knx-led-controller-16m-w_0.1.225.bin.gz",
       "sha256": "be74d753e2ce31e24eae0ed6fe0216aa95701306e4bcbeed47e4f64cb162d4c1",
@@ -27,13 +34,6 @@
       "sha256": "27698bf77818073260afd01c9f7972d12cee299d59af8b7010a72a0e63cd2aed",
       "date": "2026-10-04",
       "note": "KNX-Farbe Schwarz schaltet nur aus und speichert die Szene nicht mehr schwarz"
-    },
-    {
-      "version": "0.1.160",
-      "bin": "knx-led-controller-16m-w_0.1.160.bin",
-      "sha256": "ad535e8b15761808ca16b83df5d7cebf66b23eeffdde5a4860d9963953d8818b",
-      "date": "2026-09-28",
-      "note": "Speicher: Konfiguration mit Schema 85 aus Fremdbuild wird wieder geladen statt sichere Defaults"
     }
   ]
 }
