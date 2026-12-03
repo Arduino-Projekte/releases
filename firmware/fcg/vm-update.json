@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.26.0",
+  "version": "0.26.1",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.26.0-debian13-amd64-python313.tar.gz",
-  "sha256": "2ce00ca4e92a96528128238a37bee04c1c68fd7192b1b6d0f8ced2dd03b84ec6",
+  "file": "FCG-Zentrale-0.26.1-debian13-amd64-python313.tar.gz",
+  "sha256": "8be47440070cb164a4b4dc6e770af0b680bd6aa9c12fa9a295f16236d4a50116",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Sicherheit: Fehlversuche beim Anmelden sperren nur noch die Adresse, von der sie kommen, nicht das ganze Konto. Ein Admin im LAN l\u00e4sst sich so nicht mehr von anderswo aussperren (Grenze gegen verteiltes Raten bleibt). Neue Warnung \u201eGateway ungesch\u00fctzt\u201c, wenn ein Gateway ohne Webschutz l\u00e4uft oder noch den Werks-Collector-Login User/PW nutzt (ab Firmware V0.21.79). Ereignislog und SD-Ereignislog holt die Zentrale jetzt mit dem Collector-Login, passend zu Firmware V0.21.79. Erstanmeldung mit dem Startpasswort nur noch aus dem LAN. Optional ohne root (FCG_DROP_ROOT=1).",
-    "en": "Security: failed logins now lock only the address they come from, not the whole account. An admin on the LAN can no longer be locked out from elsewhere (a limit against distributed guessing stays). New alert \u201cGateway unprotected\u201d when a gateway runs without web protection or still uses the factory collector login User/PW (firmware V0.21.79 or later). The event log and SD event log are now fetched with the collector login, matching firmware V0.21.79. First sign-in with the initial password only from the LAN. Optionally without root (FCG_DROP_ROOT=1)."
+    "de": "Firmware-Seite: Eine wartende Firmware, die \u00e4lter ist als die freigegebene, gilt jetzt als \u201e\u00fcbersprungen\u201c. Sie l\u00f6st keine Warnung (rotes ! am Reiter Firmware) mehr aus und wird von \u201eBereinigen\u201c gel\u00f6scht. Testdaten zur\u00fccksetzen: Gateways und \u201eAuch Messstellen ohne Gateway l\u00f6schen\u201c sind standardm\u00e4\u00dfig nicht mehr angehakt.",
+    "en": "Firmware page: a waiting firmware that is older than the approved one now counts as \u201cskipped\u201d. It no longer raises an alert (red ! on the Firmware tab) and \u201cClean up\u201d deletes it. Reset test data: gateways and \u201cAlso delete sites without a gateway\u201d are no longer ticked by default."
   },
-  "signature": "MEQCIBued/obb0YaHDciYcYCrIbI0wqaRgQCt/L6GpapGAUMAiAXkhYJ4emLqed0rDoNacrZ+9xenifqnCAPbFnvUo9LkA=="
+  "signature": "MEQCIEbhZ9G/ZEiVSE73o2Zkc8ioFJeyu/rVuZwR641VwVALAiA1IdRieimVA042NF0r5Pk/5KGHiIn0xU+PN7d+OBc00Q=="
 }

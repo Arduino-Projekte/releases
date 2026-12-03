@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.26.0",
+  "version": "0.26.1",
   "notes": {
-    "de": "Sicherheit: Fehlversuche beim Anmelden sperren nur noch die Adresse, von der sie kommen, nicht das ganze Konto. Ein Admin im LAN lässt sich so nicht mehr von anderswo aussperren (Grenze gegen verteiltes Raten bleibt). Neue Warnung „Gateway ungeschützt“, wenn ein Gateway ohne Webschutz läuft oder noch den Werks-Collector-Login User/PW nutzt (ab Firmware V0.21.79). Ereignislog und SD-Ereignislog holt die Zentrale jetzt mit dem Collector-Login, passend zu Firmware V0.21.79. Erstanmeldung mit dem Startpasswort nur noch aus dem LAN. Optional ohne root (FCG_DROP_ROOT=1).",
-    "en": "Security: failed logins now lock only the address they come from, not the whole account. An admin on the LAN can no longer be locked out from elsewhere (a limit against distributed guessing stays). New alert “Gateway unprotected” when a gateway runs without web protection or still uses the factory collector login User/PW (firmware V0.21.79 or later). The event log and SD event log are now fetched with the collector login, matching firmware V0.21.79. First sign-in with the initial password only from the LAN. Optionally without root (FCG_DROP_ROOT=1)."
+    "de": "Firmware-Seite: Eine wartende Firmware, die älter ist als die freigegebene, gilt jetzt als „übersprungen“. Sie löst keine Warnung (rotes ! am Reiter Firmware) mehr aus und wird von „Bereinigen“ gelöscht. Testdaten zurücksetzen: Gateways und „Auch Messstellen ohne Gateway löschen“ sind standardmäßig nicht mehr angehakt.",
+    "en": "Firmware page: a waiting firmware that is older than the approved one now counts as “skipped”. It no longer raises an alert (red ! on the Firmware tab) and “Clean up” deletes it. Reset test data: gateways and “Also delete sites without a gateway” are no longer ticked by default."
   }
 }
