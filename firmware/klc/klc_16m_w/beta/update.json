@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.240.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.241.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.240",
-  "bin": "knx-led-controller-16m-w_0.1.240.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.240.bin.gz",
-  "sha256": "93e262499e5f380490d4b423805f08c187ddd3d79b274cc3a7ba765bb89b0673",
-  "message": "Dauerlog ohne Animationsluecke, Startseite ohne lange Rendersperre",
+  "version": "0.1.241",
+  "bin": "knx-led-controller-16m-w_0.1.241.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.241.bin.gz",
+  "sha256": "95499f29d3fa2e72729702c0e3b88c55709c229ebecebe578528758080f9276c",
+  "message": "Seiten und Sprachpaket gezippt, KNX waehrend Webantworten, Licht bei Auto-Update",
   "http_code": 200
 }

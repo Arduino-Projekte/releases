@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.241",
+      "bin": "knx-led-controller-16m_0.1.241.bin.gz",
+      "sha256": "6668a54fa645e44b10bcaa36e8d66c0f23edb969f3363c4a7b6d353a68091ff7",
+      "date": "2026-12-03",
+      "note": "Seiten und Sprachpaket gezippt, KNX waehrend Webantworten, Licht bei Auto-Update"
+    },
+    {
       "version": "0.1.240",
       "bin": "knx-led-controller-16m_0.1.240.bin.gz",
       "sha256": "0cac3eb402b14b236e298566590675bed78e9cada753589354afe69636ac77d3",
@@ -27,13 +34,6 @@
       "sha256": "f88c1c5c3e90373c924d042f9a0d27dcc4f76d67d3ea2f45b906ed6f554d443b",
       "date": "2026-11-29",
       "note": "Zufallsaufbau/-abbau, Zufallsfuellen, Funkeln und Feuerwerk bei jedem Start neu gewuerfelt"
-    },
-    {
-      "version": "0.1.236",
-      "bin": "knx-led-controller-16m_0.1.236.bin.gz",
-      "sha256": "8345eb6283ac1be02e289563149e4a666ce431acdf8b768b3cb26e0ece99fd8d",
-      "date": "2026-11-29",
-      "note": "Zufaellige Farbe fuer alle Effekte, Farbkreis sofort ausgeblendet"
     }
   ]
 }
