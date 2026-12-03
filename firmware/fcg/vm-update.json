@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.25.1",
+  "version": "0.26.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.25.1-debian13-amd64-python313.tar.gz",
-  "sha256": "1312beb6abe766636c4a3815fc1b8d3bf45a2a0d58bcd890478171917c01d683",
+  "file": "FCG-Zentrale-0.26.0-debian13-amd64-python313.tar.gz",
+  "sha256": "2ce00ca4e92a96528128238a37bee04c1c68fd7192b1b6d0f8ced2dd03b84ec6",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Ger\u00e4te > Aktivierung: \u201eohne Lizenz\u201c z\u00e4hlt nur noch Ger\u00e4te ohne Lizenz. Direkt am Gateway aktivierte Ger\u00e4te mit g\u00fcltiger Lizenz standen dort bisher trotzdem und fehlen jetzt auch in der Anfragedatei. Passend zu Firmware V0.21.78: nach einem Testdaten-Reset keine Log-Fehler-Warnung mehr.",
-    "en": "Devices > Activation: \u201cwithout licence\u201d now only counts devices without a licence. Gateways activated directly on the device with a valid licence were listed there before and are now also left out of the request file. Together with firmware V0.21.78: no more log error alert after a test data reset."
+    "de": "Sicherheit: Fehlversuche beim Anmelden sperren nur noch die Adresse, von der sie kommen, nicht das ganze Konto. Ein Admin im LAN l\u00e4sst sich so nicht mehr von anderswo aussperren (Grenze gegen verteiltes Raten bleibt). Neue Warnung \u201eGateway ungesch\u00fctzt\u201c, wenn ein Gateway ohne Webschutz l\u00e4uft oder noch den Werks-Collector-Login User/PW nutzt (ab Firmware V0.21.79). Ereignislog und SD-Ereignislog holt die Zentrale jetzt mit dem Collector-Login, passend zu Firmware V0.21.79. Erstanmeldung mit dem Startpasswort nur noch aus dem LAN. Optional ohne root (FCG_DROP_ROOT=1).",
+    "en": "Security: failed logins now lock only the address they come from, not the whole account. An admin on the LAN can no longer be locked out from elsewhere (a limit against distributed guessing stays). New alert \u201cGateway unprotected\u201d when a gateway runs without web protection or still uses the factory collector login User/PW (firmware V0.21.79 or later). The event log and SD event log are now fetched with the collector login, matching firmware V0.21.79. First sign-in with the initial password only from the LAN. Optionally without root (FCG_DROP_ROOT=1)."
   },
-  "signature": "MEYCIQCPaChJaD2UPAX/iPJtbWridCVSTVJVBJPPBLVKk0L+kAIhAJmjNEA+w6/Hoe62qCCb6ZolQUrvoTvJ3a7vGbPH+rF9"
+  "signature": "MEQCIBued/obb0YaHDciYcYCrIbI0wqaRgQCt/L6GpapGAUMAiAXkhYJ4emLqed0rDoNacrZ+9xenifqnCAPbFnvUo9LkA=="
 }

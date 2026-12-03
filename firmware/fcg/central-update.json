@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.25.1",
+  "version": "0.26.0",
   "notes": {
-    "de": "Geräte > Aktivierung: „ohne Lizenz“ zählt nur noch Geräte ohne Lizenz. Direkt am Gateway aktivierte Geräte mit gültiger Lizenz standen dort bisher trotzdem und fehlen jetzt auch in der Anfragedatei. Passend zu Firmware V0.21.78: nach einem Testdaten-Reset keine Log-Fehler-Warnung mehr.",
-    "en": "Devices > Activation: “without licence” now only counts devices without a licence. Gateways activated directly on the device with a valid licence were listed there before and are now also left out of the request file. Together with firmware V0.21.78: no more log error alert after a test data reset."
+    "de": "Sicherheit: Fehlversuche beim Anmelden sperren nur noch die Adresse, von der sie kommen, nicht das ganze Konto. Ein Admin im LAN lässt sich so nicht mehr von anderswo aussperren (Grenze gegen verteiltes Raten bleibt). Neue Warnung „Gateway ungeschützt“, wenn ein Gateway ohne Webschutz läuft oder noch den Werks-Collector-Login User/PW nutzt (ab Firmware V0.21.79). Ereignislog und SD-Ereignislog holt die Zentrale jetzt mit dem Collector-Login, passend zu Firmware V0.21.79. Erstanmeldung mit dem Startpasswort nur noch aus dem LAN. Optional ohne root (FCG_DROP_ROOT=1).",
+    "en": "Security: failed logins now lock only the address they come from, not the whole account. An admin on the LAN can no longer be locked out from elsewhere (a limit against distributed guessing stays). New alert “Gateway unprotected” when a gateway runs without web protection or still uses the factory collector login User/PW (firmware V0.21.79 or later). The event log and SD event log are now fetched with the collector login, matching firmware V0.21.79. First sign-in with the initial password only from the LAN. Optionally without root (FCG_DROP_ROOT=1)."
   }
 }
