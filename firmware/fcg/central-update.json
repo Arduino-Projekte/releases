@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.26.1",
+  "version": "0.28.0",
   "notes": {
-    "de": "Firmware-Seite: Eine wartende Firmware, die älter ist als die freigegebene, gilt jetzt als „übersprungen“. Sie löst keine Warnung (rotes ! am Reiter Firmware) mehr aus und wird von „Bereinigen“ gelöscht. Testdaten zurücksetzen: Gateways und „Auch Messstellen ohne Gateway löschen“ sind standardmäßig nicht mehr angehakt.",
-    "en": "Firmware page: a waiting firmware that is older than the approved one now counts as “skipped”. It no longer raises an alert (red ! on the Firmware tab) and “Clean up” deletes it. Reset test data: gateways and “Also delete sites without a gateway” are no longer ticked by default."
+    "de": "Hilfe überarbeitet: Neben jeder Funktion steht ein „?“, das direkt zum passenden Hilfethema springt, und die Hilfe springt mit „Zurück zur Funktion“ genau an die Stelle zurück. Jedes Hilfethema hat Knöpfe „Direkt zur Funktion“; die Zielstelle wird aufgeklappt und kurz markiert. 13 neue Themen, unter anderem Warnungen, Warnarten und Mail, Seq-Lücken und Handsetzungen, Zähler deaktivieren, Messstelle neu beginnen, Rechte der Leser, Gateway-Logs, Export, Protokoll und Gateways aktualisieren. Schneller bei mehreren gleichzeitigen Benutzern: Datenprüfung, Statistik und Auswertung halten die übrigen Seiten, die Hallenanzeige und die Abholung nicht mehr an. Ihre Ergebnisse werden bis zur nächsten Datenänderung zwischengespeichert. Zählerstand-Verlauf und Warnungsprüfung lesen nur noch die nötigen Einträge.",
+    "en": "Help reworked: every function has a “?” that jumps straight to the matching help topic, and the help returns to exactly that place with “Back to the function”. Every help topic has “Go straight to” buttons; the target is expanded and briefly highlighted. 13 new topics, among them alerts, alert types and mail, seq gaps and manual settings, deactivating counters, restarting a measuring point, reader permissions, gateway logs, export, audit log and updating gateways. Faster with several users at once: data check, statistics and analysis no longer stall the other pages, the hall display and collection. Their results are cached until the data changes. Counter history and alert checks now read only the entries they need."
   }
 }

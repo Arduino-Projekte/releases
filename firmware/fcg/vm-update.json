@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.26.1",
+  "version": "0.28.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.26.1-debian13-amd64-python313.tar.gz",
-  "sha256": "8be47440070cb164a4b4dc6e770af0b680bd6aa9c12fa9a295f16236d4a50116",
+  "file": "FCG-Zentrale-0.28.0-debian13-amd64-python313.tar.gz",
+  "sha256": "5121d397553cbe83c7be7858aeb905b6af11ffb01f347dcd4b2e4ba16218000b",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Firmware-Seite: Eine wartende Firmware, die \u00e4lter ist als die freigegebene, gilt jetzt als \u201e\u00fcbersprungen\u201c. Sie l\u00f6st keine Warnung (rotes ! am Reiter Firmware) mehr aus und wird von \u201eBereinigen\u201c gel\u00f6scht. Testdaten zur\u00fccksetzen: Gateways und \u201eAuch Messstellen ohne Gateway l\u00f6schen\u201c sind standardm\u00e4\u00dfig nicht mehr angehakt.",
-    "en": "Firmware page: a waiting firmware that is older than the approved one now counts as \u201cskipped\u201d. It no longer raises an alert (red ! on the Firmware tab) and \u201cClean up\u201d deletes it. Reset test data: gateways and \u201cAlso delete sites without a gateway\u201d are no longer ticked by default."
+    "de": "Hilfe \u00fcberarbeitet: Neben jeder Funktion steht ein \u201e?\u201c, das direkt zum passenden Hilfethema springt, und die Hilfe springt mit \u201eZur\u00fcck zur Funktion\u201c genau an die Stelle zur\u00fcck. Jedes Hilfethema hat Kn\u00f6pfe \u201eDirekt zur Funktion\u201c; die Zielstelle wird aufgeklappt und kurz markiert. 13 neue Themen, unter anderem Warnungen, Warnarten und Mail, Seq-L\u00fccken und Handsetzungen, Z\u00e4hler deaktivieren, Messstelle neu beginnen, Rechte der Leser, Gateway-Logs, Export, Protokoll und Gateways aktualisieren. Schneller bei mehreren gleichzeitigen Benutzern: Datenpr\u00fcfung, Statistik und Auswertung halten die \u00fcbrigen Seiten, die Hallenanzeige und die Abholung nicht mehr an. Ihre Ergebnisse werden bis zur n\u00e4chsten Daten\u00e4nderung zwischengespeichert. Z\u00e4hlerstand-Verlauf und Warnungspr\u00fcfung lesen nur noch die n\u00f6tigen Eintr\u00e4ge.",
+    "en": "Help reworked: every function has a \u201c?\u201d that jumps straight to the matching help topic, and the help returns to exactly that place with \u201cBack to the function\u201d. Every help topic has \u201cGo straight to\u201d buttons; the target is expanded and briefly highlighted. 13 new topics, among them alerts, alert types and mail, seq gaps and manual settings, deactivating counters, restarting a measuring point, reader permissions, gateway logs, export, audit log and updating gateways. Faster with several users at once: data check, statistics and analysis no longer stall the other pages, the hall display and collection. Their results are cached until the data changes. Counter history and alert checks now read only the entries they need."
   },
-  "signature": "MEQCIEbhZ9G/ZEiVSE73o2Zkc8ioFJeyu/rVuZwR641VwVALAiA1IdRieimVA042NF0r5Pk/5KGHiIn0xU+PN7d+OBc00Q=="
+  "signature": "MEQCIFCdiQGO5mVEasoXPwOLLu3V2YHr75LxL5U9XzfDTnwFAiAv+BSPaXi0a+RCVoa40Ta5uzHw2j2yd1TlZJrbeCTmYA=="
 }
