@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.82",
-  "file": "fcg_main_V0.21.82.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.82.bin",
+  "version": "V0.21.83",
+  "file": "fcg_main_V0.21.83.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.83.bin",
   "min_version": "V0.21.45",
-  "sha256": "eb095a2523241ca6c003f62fa2504b99d10dde38e238d5776fbd708afb6d3977",
+  "sha256": "5f3ba97a57a21d20a0c28dfc92ba755931addf302fd97a1336b5f65a98663f78",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEQCICXDtuHEAK0GUkfw530N+gIHMwkLufNSpk3BVUZ1SvEVAiAHyUQYfG8DjGqE14uV9TRka+JfG3jg+HHwxFnpYXtYIg==",
-  "notes": "# FCG V0.21.82\n\n- Z\u00e4hlart ISR: Ein Impuls z\u00e4hlt nur noch, wenn der Eingang kurz nach der Flanke wirklich am aktiven Pegel liegt. Zittern beim R\u00fccksprung des Optokopplers z\u00e4hlte bisher doppelt.\n- ISR wird mit dem Hardwarez\u00e4hler verglichen; \u00fcber 10 % Abweichung steht eine Warnung im Eventlog.\n- Z\u00e4hler-Seite: Hinweis, wenn eine Z\u00e4hlart erst nach dem Neustart aktiv wird. \"Prellimpulse verworfen\" zeigt den echten Wert.\n- Eing\u00e4nge-Seite: Der Z\u00e4hlerkanal zeigt gez\u00e4hlte Impulse und den letzten Impuls.\n- Hilfe: \"?\" auch an wichtigen Aktionskn\u00f6pfen, \"Zur Funktion\" markiert die Stelle, neue Themen Lizenz und Messdaten zur\u00fccksetzen."
+  "signature": "MEUCIC9C0FAQ61q95/0IjdTZT6fmm3e/Xqu4Db9o+c2YmFmyAiEA0HANZqYc5uOlkfy0aw6oMqXNrNTRu4Kc0Cpn1hNU2IU=",
+  "notes": "# FCG V0.21.83\n\n- Vorgaben der FCG Zentrale: Die Zentrale kann Zeitserver und Zeitzone vorgeben. Die neuen Werte gelten sofort, ohne Neustart.\n- Firmenname und Support-Kontakt aus der Zentrale erscheinen unter der Kopfzeile, auch auf Login- und Hilfeseite.\n- Bereiche, die die Zentrale verwaltet (Logo, Kraftstoffliste, Update-Einstellungen, SD-Aufbewahrung und Servicebericht, DI-/CAN-Protokolle), sind am Gateway gesperrt und zeigen einen Hinweis.\n- Ohne Vorgaben der Zentrale \u00e4ndert sich nichts."
 }
