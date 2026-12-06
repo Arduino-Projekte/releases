@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.83",
-  "file": "fcg_main_V0.21.83.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.83.bin",
+  "version": "V0.21.84",
+  "file": "fcg_main_V0.21.84.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.84.bin",
   "min_version": "V0.21.45",
-  "sha256": "5f3ba97a57a21d20a0c28dfc92ba755931addf302fd97a1336b5f65a98663f78",
+  "sha256": "5010f72e151231e0bdcf7fb502981ccf0723d62bee7466d0584f288f45c1765b",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEUCIC9C0FAQ61q95/0IjdTZT6fmm3e/Xqu4Db9o+c2YmFmyAiEA0HANZqYc5uOlkfy0aw6oMqXNrNTRu4Kc0Cpn1hNU2IU=",
-  "notes": "# FCG V0.21.83\n\n- Vorgaben der FCG Zentrale: Die Zentrale kann Zeitserver und Zeitzone vorgeben. Die neuen Werte gelten sofort, ohne Neustart.\n- Firmenname und Support-Kontakt aus der Zentrale erscheinen unter der Kopfzeile, auch auf Login- und Hilfeseite.\n- Bereiche, die die Zentrale verwaltet (Logo, Kraftstoffliste, Update-Einstellungen, SD-Aufbewahrung und Servicebericht, DI-/CAN-Protokolle), sind am Gateway gesperrt und zeigen einen Hinweis.\n- Ohne Vorgaben der Zentrale \u00e4ndert sich nichts."
+  "signature": "MEQCIBmoQ89sOrxXk9EHa7ZaD4iBDkCoxP74rtjtalBpku8bAiBHdUQ/PIbcL8qyXTMDbkvpWbzzEt0IDN8tptIgGhOdqg==",
+  "notes": "# FCG V0.21.84\n\n- Z\u00e4hlt der Interrupt mehr als 10 % anders als der Hardwarez\u00e4hler (doppelte Z\u00e4hlung), zeigen das jetzt die Seite Z\u00e4hler, der Selbsttest und die FCG Zentrale an. Bisher stand es nur im Eventlog.\n- Selbsttest: \u201eInterrupt-Z\u00e4hlung aktiv\u201c statt des missverst\u00e4ndlichen \u201eInterrupt h\u00e4ngt\u201c.\n- Z\u00e4hler 2: \u201eStand setzen\u201c braucht wie bei Z\u00e4hler 1 das Wort SETZEN.\n- Aufger\u00e4umt: Z\u00e4hlername, Einheit, Impulse pro Einheit, Sicherungsintervall und Anzahl der Kraftstoffe stehen unter Z\u00e4hler \u203a Einstellungen. LAN/WLAN steht unter System / Netzwerk. Alle Protokollschalter stehen unter Eventlog \u203a Protokollierung. Diagnose-Downloads stehen unter Service \u203a Diagnosepaket. Ein Hilfekasten je Seite."
 }
