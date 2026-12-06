@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.28.0",
+  "version": "0.29.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.28.0-debian13-amd64-python313.tar.gz",
-  "sha256": "5121d397553cbe83c7be7858aeb905b6af11ffb01f347dcd4b2e4ba16218000b",
+  "file": "FCG-Zentrale-0.29.0-debian13-amd64-python313.tar.gz",
+  "sha256": "1b84e5df11f76b4c38754a75901444018eb09c280b76501ab8f5920de0c156ce",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Hilfe \u00fcberarbeitet: Neben jeder Funktion steht ein \u201e?\u201c, das direkt zum passenden Hilfethema springt, und die Hilfe springt mit \u201eZur\u00fcck zur Funktion\u201c genau an die Stelle zur\u00fcck. Jedes Hilfethema hat Kn\u00f6pfe \u201eDirekt zur Funktion\u201c; die Zielstelle wird aufgeklappt und kurz markiert. 13 neue Themen, unter anderem Warnungen, Warnarten und Mail, Seq-L\u00fccken und Handsetzungen, Z\u00e4hler deaktivieren, Messstelle neu beginnen, Rechte der Leser, Gateway-Logs, Export, Protokoll und Gateways aktualisieren. Schneller bei mehreren gleichzeitigen Benutzern: Datenpr\u00fcfung, Statistik und Auswertung halten die \u00fcbrigen Seiten, die Hallenanzeige und die Abholung nicht mehr an. Ihre Ergebnisse werden bis zur n\u00e4chsten Daten\u00e4nderung zwischengespeichert. Z\u00e4hlerstand-Verlauf und Warnungspr\u00fcfung lesen nur noch die n\u00f6tigen Eintr\u00e4ge.",
-    "en": "Help reworked: every function has a \u201c?\u201d that jumps straight to the matching help topic, and the help returns to exactly that place with \u201cBack to the function\u201d. Every help topic has \u201cGo straight to\u201d buttons; the target is expanded and briefly highlighted. 13 new topics, among them alerts, alert types and mail, seq gaps and manual settings, deactivating counters, restarting a measuring point, reader permissions, gateway logs, export, audit log and updating gateways. Faster with several users at once: data check, statistics and analysis no longer stall the other pages, the hall display and collection. Their results are cached until the data changes. Counter history and alert checks now read only the entries they need."
+    "de": "Neue Seite Vorgaben: Einstellungen, die auf allen oder ausgew\u00e4hlten Gateways gleich sein sollen. Die Zentrale pr\u00fcft die Gateways, zeigt Abweichungen und stellt den Wert wieder her: Logo (wird automatisch f\u00fcr das Gateway verkleinert), Kraftstoffliste, Update-Einstellungen mit gestaffelter Pr\u00fcfzeit, SD-Aufbewahrung und Servicebericht sowie DI-/CAN-Protokolle. Mit Gateway-Firmware ab V0.21.83 zus\u00e4tzlich Zeitserver und Zeitzone, Firmenname und Support-Kontakt sowie die Sperre der verwalteten Bereiche im Gateway. Pr\u00fcfen per Klick mit dem Gateway-Admin oder automatisch mit dem unter Konten gespeicherten Konto.",
+    "en": "New Policies page: settings that should be the same on all or selected gateways. The central server checks the gateways, shows deviations and restores the value: logo (automatically reduced for the gateway), fuel list, update settings with staggered check times, SD retention and service report, and DI/CAN logs. With gateway firmware V0.21.83 or later also time servers and time zone, company name and support contact, and locking the managed areas in the gateway. Check by click with the gateway admin or automatically with the account stored under Accounts."
   },
-  "signature": "MEQCIFCdiQGO5mVEasoXPwOLLu3V2YHr75LxL5U9XzfDTnwFAiAv+BSPaXi0a+RCVoa40Ta5uzHw2j2yd1TlZJrbeCTmYA=="
+  "signature": "MEUCIQCwdJ70nwPsRQmSKAOQepUjPWkFbw9bthzCGEiH/hOniwIgAaPujO3soD0N7POOFmxD9N8l5Nk2CDB4ShUBFAiuLc8="
 }
