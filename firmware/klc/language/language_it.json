@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.24",
+  "package_version": "2.7.25",
   "translations": {
     "Steuerung": "Controllo",
     "Abläufe": "Sequenze",
@@ -2616,6 +2616,12 @@
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Andamento della rampa con accensione, spegnimento o regolazione KNX.",
     "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Percezione appare uniforme. Lineare appare più veloce in basso.",
     "Zufällige Farbe": "Colore casuale",
-    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Ogni LED o scintilla riceve un colore casuale. La luminosità resta."
+    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Ogni LED o scintilla riceve un colore casuale. La luminosità resta.",
+    "Gerät": "Dispositivo",
+    "Update": "Aggiornamento",
+    "Sicherung": "Backup",
+    "Zurücksetzen": "Ripristino",
+    "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Accensione, rampe, blocco e forzatura si impostano nella scheda KNX di ogni uscita.",
+    "Ausgang nicht gefunden.": "Uscita non trovata."
   }
 }

@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.24",
+  "package_version": "2.7.25",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Sequences",
@@ -2616,6 +2616,12 @@
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Ramp shape when switching or dimming via KNX.",
     "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Perceptual looks even. Linear looks faster at the low end.",
     "Zufällige Farbe": "Random color",
-    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Each LED or sparkle gets a random color. Brightness stays."
+    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Each LED or sparkle gets a random color. Brightness stays.",
+    "Gerät": "Device",
+    "Update": "Update",
+    "Sicherung": "Backup",
+    "Zurücksetzen": "Reset",
+    "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Set switch-on, ramps, lock and force per output in its KNX tab.",
+    "Ausgang nicht gefunden.": "Output not found."
   }
 }

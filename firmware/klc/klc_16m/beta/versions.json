@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.244",
+      "bin": "knx-led-controller-16m_0.1.244.bin.gz",
+      "sha256": "1d9aad82926c13ad064147d9d6498b6468bd7c2c7342b33e298680b444450ead",
+      "date": "2026-12-06",
+      "note": "Aufgeraeumte Oberflaeche: KNX-Verhalten beim Ausgang, Geraete-Unterleiste, Sicherung und Zuruecksetzen auf einer Seite"
+    },
+    {
       "version": "0.1.242",
       "bin": "knx-led-controller-16m_0.1.242.bin.gz",
       "sha256": "cc30d5d2aa9ce4af2ae8641b6d316af2ab353dbe2c4d04b79a598e565de16ca0",
@@ -27,13 +34,6 @@
       "sha256": "d017fc01f84e5b629439434d4ccde3f02d8e7676e08bb86fe7045deddaba6eca",
       "date": "2026-12-03",
       "note": "Schnellere Webseite (Nagle aus, gzip), Rendercode im RAM"
-    },
-    {
-      "version": "0.1.238",
-      "bin": "knx-led-controller-16m_0.1.238.bin.gz",
-      "sha256": "9fd7b8f445ed37c655b65a03fede7a7084dbbab4634a86afcda92bd74f2d9d72",
-      "date": "2026-12-03",
-      "note": "Webseite ueber VPN, Browserabbruch kein Geraetefehler mehr, Langzeit-Ueberlaeufe behoben"
     }
   ]
 }

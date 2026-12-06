@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.242.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.244.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.242",
-  "bin": "knx-led-controller-16m-w_0.1.242.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.242.bin.gz",
-  "sha256": "c988685ea6c56d50b7035b60f611c9664ee29e36753bb28221411bc8dabdc7ac",
-  "message": "Sprachpaket packen ohne Rendersperre (keine Bildluecke)",
+  "version": "0.1.244",
+  "bin": "knx-led-controller-16m-w_0.1.244.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.244.bin.gz",
+  "sha256": "011ac863f0523e13fe4c059a0fd199b7a66422cb30380a088478191b704701e7",
+  "message": "Aufgeraeumte Oberflaeche: KNX-Verhalten beim Ausgang, Geraete-Unterleiste, Sicherung und Zuruecksetzen auf einer Seite",
   "http_code": 200
 }

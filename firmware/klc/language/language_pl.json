@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.24",
+  "package_version": "2.7.25",
   "translations": {
     "Steuerung": "Sterowanie",
     "Abläufe": "Sekwencje",
@@ -2616,6 +2616,12 @@
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Przebieg rampy przy włączaniu, wyłączaniu i ściemnianiu przez KNX.",
     "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Percepcyjna wygląda równomiernie. Liniowa u dołu wydaje się szybsza.",
     "Zufällige Farbe": "Losowy kolor",
-    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Każda dioda lub iskra dostaje losowy kolor. Jasność pozostaje."
+    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Każda dioda lub iskra dostaje losowy kolor. Jasność pozostaje.",
+    "Gerät": "Urządzenie",
+    "Update": "Aktualizacja",
+    "Sicherung": "Kopia zapasowa",
+    "Zurücksetzen": "Resetowanie",
+    "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Włączanie, rampy, blokadę i wymuszenie ustawisz w zakładce KNX danego wyjścia.",
+    "Ausgang nicht gefunden.": "Nie znaleziono wyjścia."
   }
 }

@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.24",
+  "package_version": "2.7.25",
   "translations": {
     "Steuerung": "Commande",
     "Abläufe": "Séquences",
@@ -2616,6 +2616,12 @@
     "Verlauf beim Ein-, Aus- und Dimmen über KNX.": "Forme de la rampe KNX.",
     "Wahrnehmung wirkt gleichmäßig. Linear wirkt unten schneller.": "Perçue : régulier. Linéaire : rapide en bas.",
     "Zufällige Farbe": "Couleur aléatoire",
-    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Couleur aléatoire par LED ou étincelle."
+    "Jede LED bzw. jeder Funke bekommt eine zufällige Farbe. Die Helligkeit bleibt.": "Couleur aléatoire par LED ou étincelle.",
+    "Gerät": "Appareil",
+    "Update": "MàJ",
+    "Sicherung": "Sauvegarde",
+    "Zurücksetzen": "Réinit.",
+    "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Réglages par sortie: onglet KNX.",
+    "Ausgang nicht gefunden.": "Sortie introuvable."
   }
 }
