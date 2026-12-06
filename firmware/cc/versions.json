@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "V2.26.12.6.1",
+      "bin": "clock-clock24_V2.26.12.6.1.bin",
+      "sha256": "11d068cc37ae0b90016c527a606415a2daceeaed505502ceb60c55a71b12a280",
+      "date": "2026-12-06",
+      "note": "Neu: **System › Kalibrieren** (Master). Hier lässt sich jeder Zeiger einzeln in Schritten von 1°, 5° oder 30° nachstellen, ohne ihn von Hand zu drehen. Die Position, die sich der Slave merkt, bleibt dabei gleich. Am einfachsten geht das im Modus „Zeiger auf 6“, dann muss jeder Zeiger senkrecht nach unten zeigen. Neuer RS485-Befehl `c<slave>,<zeiger>,<schritte>`, API `/api/calib?s=1..8&h=0..5&d=±Grad`."
+    },
+    {
       "version": "V2.26.12.5.1",
       "bin": "clock-clock24_V2.26.12.5.1.bin",
       "sha256": "c47ed26fdd7d5d7ed46dddc22bf2ebe201a8c367d5c6dc5e9f3743aa4d421b8a",
@@ -27,13 +34,6 @@
       "sha256": "1c84763ff297550f2d7964579e48597c4e86f32dfeacf73d69b29b3b87489e6b",
       "date": "2026-11-28",
       "note": "Fehler behoben: Mit „Vorlauf“ über 0 schickte der Master beim Minutenwechsel noch die alte Minute, die Uhr lief fast eine Minute hinterher. Die angezeigte Uhrzeit (auch Motiv „Zeit Gesamtbild“/„Zeit Einzeluhren“ und Datum) wird jetzt um den Vorlauf vorgezogen."
-    },
-    {
-      "version": "V2.26.11.28.2",
-      "bin": "clock-clock24_V2.26.11.28.2.bin",
-      "sha256": "4b2bb725af7eb06416326d4da02896c1af0f37062aa7a56ffc706e20862ac842",
-      "date": "2026-11-28",
-      "note": "Fehler behoben: Eine Zeitplan-Zeile „Animation alle X Minuten“ mit fester Animationsnummer wurde seit V2.26.11.11.1 ignoriert. Der Animationsabstand lief stattdessen alle Zeilen der Animationstabelle der Reihe nach (oder zufällig) durch. Jetzt übernimmt der Animationsabstand die feste Nummer aus dem Zeitplan. Steht dort „Zufällig“ oder „Aufsteigend“, gilt weiter die Reihenfolge-Einstellung bei den Animationen."
     }
   ]
 }
