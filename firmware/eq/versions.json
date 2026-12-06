@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V2.26.12.6.1",
+            "bin": "equinox-clock_V2.26.12.6.1.bin",
+            "sha256": "15991f20580202e4d1bbba3fb14058438574bb18125bbb2f135b74028a7046b6",
+            "date": "2026-12-06",
+            "note": "Weboberflaeche aufgeraeumt: Helligkeit Tag/Nacht jetzt im Web einstellbar, alle Zeiger auf einer Karte, Einstellungen in System zusammengefuehrt, Update-Seite und Datenquelle uebersichtlicher; Fehler behoben: Marker Aus wurde zu 12, Anzeigemodus aus dem Web ging nach Neustart verloren, Uhr-Einstellungen brachen mit Skriptfehler ab (Vorschau/Farbtexte/Gespeichert-Meldung), NaN-Eingaben werden abgewiesen"
+        },
+        {
             "version": "V2.26.12.2.1",
             "bin": "equinox-clock_V2.26.12.2.1.bin",
             "sha256": "01b9db4cb46290f9d81d26afe2473febe2eef0a4e976ba5c006486fbbd2ab626",
@@ -27,13 +34,6 @@
             "sha256": "45a4ceda3d4fd0e3c44f375078a658a5919f53940c7b0b4c6b0da13fc5ae7d75",
             "date": "2026-11-11",
             "note": "Erster Release ueber GitHub Actions (automatischer Firmware-Build und Versionspruefung); Firmware-Funktionen unveraendert gegenueber V2.26.4.3.33"
-        },
-        {
-            "version": "V2.26.8.15.5",
-            "bin": "equinox-clock_V2.26.8.15.5.bin",
-            "sha256": "ed721fe7f9f854eb8eb867573ab475fc310a0023b4e93be6cc46745147ce0ca1",
-            "date": "2026-08-15",
-            "note": "Automatisch nach erfolgreichem Arduino-CLI-Build"
         }
     ]
 }
