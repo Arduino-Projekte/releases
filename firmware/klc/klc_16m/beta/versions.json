@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.245",
+      "bin": "knx-led-controller-16m_0.1.245.bin.gz",
+      "sha256": "15042e32459ff6b55ed16d2406ab07ed55c4daa944e20aafe9b266468aeaaee2",
+      "date": "2026-12-06",
+      "note": "Netzwerk bleibt erreichbar: haengende Webverbindungen werden hart getrennt, Waechter fuer volle Netzwerkpuffer, neue Netzdiagnose"
+    },
+    {
       "version": "0.1.244",
       "bin": "knx-led-controller-16m_0.1.244.bin.gz",
       "sha256": "1d9aad82926c13ad064147d9d6498b6468bd7c2c7342b33e298680b444450ead",
@@ -27,13 +34,6 @@
       "sha256": "0cac3eb402b14b236e298566590675bed78e9cada753589354afe69636ac77d3",
       "date": "2026-12-03",
       "note": "Dauerlog ohne Animationsluecke, Startseite ohne lange Rendersperre"
-    },
-    {
-      "version": "0.1.239",
-      "bin": "knx-led-controller-16m_0.1.239.bin.gz",
-      "sha256": "d017fc01f84e5b629439434d4ccde3f02d8e7676e08bb86fe7045deddaba6eca",
-      "date": "2026-12-03",
-      "note": "Schnellere Webseite (Nagle aus, gzip), Rendercode im RAM"
     }
   ]
 }

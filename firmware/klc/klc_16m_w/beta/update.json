@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.244.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.245.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.244",
-  "bin": "knx-led-controller-16m-w_0.1.244.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.244.bin.gz",
-  "sha256": "011ac863f0523e13fe4c059a0fd199b7a66422cb30380a088478191b704701e7",
-  "message": "Aufgeraeumte Oberflaeche: KNX-Verhalten beim Ausgang, Geraete-Unterleiste, Sicherung und Zuruecksetzen auf einer Seite",
+  "version": "0.1.245",
+  "bin": "knx-led-controller-16m-w_0.1.245.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.245.bin.gz",
+  "sha256": "27e633efd5456337cd17b210451d31334e65adeee523995ed4d2e7d613d74f68",
+  "message": "Netzwerk bleibt erreichbar: haengende Webverbindungen werden hart getrennt, Waechter fuer volle Netzwerkpuffer, neue Netzdiagnose",
   "http_code": 200
 }
