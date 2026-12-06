@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "V2.26.12.5.1",
+      "bin": "clock-clock24_V2.26.12.5.1.bin",
+      "sha256": "c47ed26fdd7d5d7ed46dddc22bf2ebe201a8c367d5c6dc5e9f3743aa4d421b8a",
+      "date": "2026-12-06",
+      "note": "Fehler behoben: „Zahl anzeigen“ zeigte auf den rechten zwei Stellen die alte Minute. Ab 100 (Home Assistant erlaubt bis 255) lasen die Slaves ungültige Ziffern, und die Zeiger fuhren auf zufällige Winkel. Jetzt steht die Zahl rechtsbündig auf allen vier Stellen, führende Stellen bleiben leer (Schrägstrich wie bei der Temperatur)."
+    },
+    {
       "version": "V2.26.12.3.1",
       "bin": "clock-clock24_V2.26.12.3.1.bin",
       "sha256": "50c1dbc7ac1b69f8ca6391c6e5651e340c71fe490afbeedcdb12ae538882c899",
@@ -27,13 +34,6 @@
       "sha256": "4b2bb725af7eb06416326d4da02896c1af0f37062aa7a56ffc706e20862ac842",
       "date": "2026-11-28",
       "note": "Fehler behoben: Eine Zeitplan-Zeile „Animation alle X Minuten“ mit fester Animationsnummer wurde seit V2.26.11.11.1 ignoriert. Der Animationsabstand lief stattdessen alle Zeilen der Animationstabelle der Reihe nach (oder zufällig) durch. Jetzt übernimmt der Animationsabstand die feste Nummer aus dem Zeitplan. Steht dort „Zufällig“ oder „Aufsteigend“, gilt weiter die Reihenfolge-Einstellung bei den Animationen."
-    },
-    {
-      "version": "V2.26.11.28.1",
-      "bin": "clock-clock24_V2.26.11.28.1.bin",
-      "sha256": "0ccdcc42811ca1d920c0b8420e320a939ae4d5f5362099c2745fe7b6cb383cb6",
-      "date": "2026-11-28",
-      "note": "Fehler behoben: Die Animationsauswahl „Zufall“ und „Aufsteigend“ nahm auch Zeilen, die nie eingestellt wurden. Diese Zeilen stehen auf Tempo 1 / Beschleunigung 1, und die Zeiger krochen fast 5 Minuten lang ins Motiv, sodass es aussah, als blieben sie stehen."
     }
   ]
 }
