@@ -1,39 +1,18 @@
 {
     "items": [
         {
+            "version": "V4.26.12.6.1",
+            "bin": "word-clock-IV_V4.26.12.6.1.bin",
+            "sha256": "4ae67bc1f2026dec7fb6d76dde0b6577bdc006dddda302dc5d276c255d30edb7",
+            "date": "2026-12-06",
+            "note": "Oberflaeche aufgeraeumt (LED-Aufbau, Helligkeit, Einstellungen), Matrix-Regen wie im Film, Timer-Seite merkt Scrollposition, Clock-Modus-Schalter wirken"
+        },
+        {
             "version": "V4.26.12.3.5",
             "bin": "word-clock-IV_V4.26.12.3.5.bin",
             "sha256": "3ff8d0f14d8bebd3c4e774e611923e959b147ea13752108ea16f3899c46f8fca",
             "date": "2026-12-03",
             "note": "Online-Update: TLS nutzt jetzt den PSRAM statt des knappen internen RAM (behebt Memory allocation failed / Certificate verification failed)"
-        },
-        {
-            "version": "V4.26.12.3.4",
-            "bin": "word-clock-IV_V4.26.12.3.4.bin",
-            "sha256": "19df520c9f55413026cbcac8fcca922bfea9c6343858769b98edd53d345067dc",
-            "date": "2026-12-03",
-            "note": "Online-Update: TLS nutzt jetzt den PSRAM statt des knappen internen RAM (behebt Memory allocation failed / Certificate verification failed)"
-        },
-        {
-            "version": "V4.26.12.3.3",
-            "bin": "word-clock-IV_V4.26.12.3.3.bin",
-            "sha256": "80bb35ba9357badb8f6e88248f6319c6a0c95a8583f470a225bb9d8e71b614de",
-            "date": "2026-12-03",
-            "note": "Online-Update: TLS nutzt jetzt den PSRAM statt des knappen internen RAM (behebt Memory allocation failed / Certificate verification failed)"
-        },
-        {
-            "version": "V4.26.12.3.2",
-            "bin": "word-clock-IV_V4.26.12.3.2.bin",
-            "sha256": "1e51f98e03b92489d3e9cde550801f698d7e3694b5966b625425d7f35fc5fb5b",
-            "date": "2026-12-03",
-            "note": "Online-Update: neue Root-Zertifikate (Let's Encrypt Generation Y, Sectigo, DigiCert), bis zu 3 Versuche je Verbindung und genauere Fehlermeldung bei Zertifikatsfehlern"
-        },
-        {
-            "version": "V4.26.12.3.1",
-            "bin": "word-clock-IV_V4.26.12.3.1.bin",
-            "sha256": "6eb5b1835f617c11314f61fdea9db3a11342753fc186a0786dfd1f9c28402e51",
-            "date": "2026-12-03",
-            "note": "Online-Update: neue Root-Zertifikate (Let's Encrypt Generation Y, Sectigo, DigiCert), bis zu 3 Versuche je Verbindung und genauere Fehlermeldung bei Zertifikatsfehlern"
         },
         {
             "version": "V4.26.12.2.1",
@@ -55,13 +34,6 @@
             "sha256": "7cdc606c04d1da64a8fe236e38240464d69e5f0fc5cb6bb1b15f1e13058ef4f2",
             "date": "2026-11-30",
             "note": "Bilder: Nach Play, Stop oder Sequenz bleibt die Bilderliste auf derselben Seite und beim angeklickten Icon; in Dateien verwalten und im Editor bleibt man ebenfalls auf der Seite"
-        },
-        {
-            "version": "V4.26.11.29.1",
-            "bin": "word-clock-IV_V4.26.11.29.1.bin",
-            "sha256": "df522a95ada8de8502d21ee1383f54bd7ec4177108c1a4470ee0f4139d1234f1",
-            "date": "2026-11-29",
-            "note": "Fluessigere Anzeige: kein schwarzer Blitz mehr bei jeder Einstellungsaenderung (Web/HA), Laufschrift laeuft im Pixeltakt ohne Stottern, gleichmaessiger Frame-Takt, LED-Ausgabe per DMA im Hintergrund, MQTT-Discovery und Speichern halten die Uhr nicht mehr an, schlankere Statusabfrage, klassische Effekte als Wortwechsel loeschen die Matrix"
         }
     ]
 }
