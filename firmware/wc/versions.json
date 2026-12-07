@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V4.26.12.7.1",
+            "bin": "word-clock-IV_V4.26.12.7.1.bin",
+            "sha256": "7e49dc31a50801d2a8b7b52ca942016793f796a15f5f70a79404a5df9c88af9f",
+            "date": "2026-12-07",
+            "note": "Oberflaeche aufgeraeumt (LED-Aufbau, Helligkeit, Einstellungen), Matrix-Regen wie im Film, Timer-Seite merkt Scrollposition, Clock-Modus-Schalter wirken"
+        },
+        {
             "version": "V4.26.12.6.1",
             "bin": "word-clock-IV_V4.26.12.6.1.bin",
             "sha256": "4ae67bc1f2026dec7fb6d76dde0b6577bdc006dddda302dc5d276c255d30edb7",
@@ -26,13 +33,6 @@
             "bin": "word-clock-IV_V4.26.12.1.5.bin",
             "sha256": "5c71f7f6a797133dc3ebdddf8f1b2b3e9f1ff92b76f886efce030157fdc9d521",
             "date": "2026-12-01",
-            "note": "Bilder: Nach Play, Stop oder Sequenz bleibt die Bilderliste auf derselben Seite und beim angeklickten Icon; in Dateien verwalten und im Editor bleibt man ebenfalls auf der Seite"
-        },
-        {
-            "version": "V4.26.11.30.1",
-            "bin": "word-clock-IV_V4.26.11.30.1.bin",
-            "sha256": "7cdc606c04d1da64a8fe236e38240464d69e5f0fc5cb6bb1b15f1e13058ef4f2",
-            "date": "2026-11-30",
             "note": "Bilder: Nach Play, Stop oder Sequenz bleibt die Bilderliste auf derselben Seite und beim angeklickten Icon; in Dateien verwalten und im Editor bleibt man ebenfalls auf der Seite"
         }
     ]
