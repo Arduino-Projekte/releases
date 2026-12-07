@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V2.26.12.7.1",
+            "bin": "equinox-clock_V2.26.12.7.1.bin",
+            "sha256": "5f26761b3612ae547b5087aa55e4d42d34ad94784180e76e64c0d77341f44dec",
+            "date": "2026-12-07",
+            "note": "Ringe und Marker: Helligkeit der Ringfarbe je Ring einstellbar (25 Prozent wie bisher bis 100 Prozent, z. B. Ring richtig weiss); Knopf Wie Ring setzt die Markerfarbe auf die Ringhelligkeit; nach dem Speichern springt die Uhr-Seite nicht mehr kurz auf alte Werte zurueck; ein nach einem Update noch offener Browser-Tab laedt sich selbst neu, damit keine alten Skriptfehler (Marker Aus wurde zu 12) mehr wirken"
+        },
+        {
             "version": "V2.26.12.6.1",
             "bin": "equinox-clock_V2.26.12.6.1.bin",
             "sha256": "15991f20580202e4d1bbba3fb14058438574bb18125bbb2f135b74028a7046b6",
@@ -27,13 +34,6 @@
             "sha256": "82b4026de4342cef687123187155df828791ea58afc0d9e201dfa9fd96420659",
             "date": "2026-11-22",
             "note": "WLAN verbindet nach Abbruch neu; Uhr bleibt nach Online-Update an; Online-Update prueft Zertifikat und SHA-256; Neustart, Speichern und Update nur per POST; WLAN-Passwort nicht mehr im Export; Release-BIN per lokalem Upload moeglich; neuer Setup-AP-Schluessel equinoxclock bzw. liquidclock; Einstellungen in neuem Speicherformat (werden einmalig uebernommen); LED-Anzeige laeuft in eigenem Task ohne Ruckler durch Weboberflaeche; Helligkeit verlustfrei und mit weichem Uebergang; NTP-Abgleich ohne Zeitsprung; neu: MQTT-Anbindung fuer Home Assistant mit automatischer Erkennung (Uhr an/aus, Helligkeit, Nachtmodus, Modus, Sekundenzeiger, Animationen, Verbrauchswert, Status); ohne NTP nach Kaltstart zeigt die Uhr \"keine Zeit\" statt 1970; Zeitplan fuehrt alle Regeln einer Minute aus und holt Nachtmodus/Uhr-an/aus nach Neustart nach; Speichern der Zeitplan-Aktivierung loescht keine Regeln mehr; kurzzeitige Verbrauchsanzeige und Online-Update werden nicht mehr dauerhaft gespeichert; innerer Minutenzeiger im Verbrauchsmodus korrigiert; ungenutzter Code und alte WLAN-Speicher-API entfernt"
-        },
-        {
-            "version": "V2.26.9.29.1",
-            "bin": "equinox-clock_V2.26.9.29.1.bin",
-            "sha256": "45a4ceda3d4fd0e3c44f375078a658a5919f53940c7b0b4c6b0da13fc5ae7d75",
-            "date": "2026-11-11",
-            "note": "Erster Release ueber GitHub Actions (automatischer Firmware-Build und Versionspruefung); Firmware-Funktionen unveraendert gegenueber V2.26.4.3.33"
         }
     ]
 }
