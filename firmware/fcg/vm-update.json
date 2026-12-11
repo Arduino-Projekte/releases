@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.30.0",
+  "version": "0.31.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.30.0-debian13-amd64-python313.tar.gz",
-  "sha256": "550a7bd7f22c4d9f26fbaf95f7ba551187b8f1db0c27bb83db469d72aeea7c01",
+  "file": "FCG-Zentrale-0.31.0-debian13-amd64-python313.tar.gz",
+  "sha256": "c4fc7aef6c11bf4570fec94cad4de0cfd7fd6e073b9d643df7be711ee884b377",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "\u00dcbersichtlicheres Men\u00fc: Statt 17 Eintr\u00e4gen gibt es Bereiche mit Reitern. Auswertung (Auswertung, Statistik, Z\u00e4hlerstand am Datum, Datenpr\u00fcfung, Export), Protokolle (Abholl\u00e4ufe, Gateway-Logs, \u00c4nderungsprotokoll), Gateways (Gateways, Ger\u00e4teregister und Lizenzen, Vorgaben), Updates (Gateway-Firmware, Zentrale, Offline-Pakete) und Verwaltung (Einstellungen, Konten, Sicherung, Speicher, Info). Die Gateway-Liste und die Gateway-Seite zeigen Seriennummer und Lizenz aus dem Ger\u00e4teregister. Der automatische Export wird auf der Export-Seite geschaltet, \u201eAdmin-Konto nur im LAN\u201c unter Konten. Neue Warnung, wenn ein Gateway per Interrupt deutlich anders z\u00e4hlt als sein Hardwarez\u00e4hler (Firmware ab V0.21.84). Einige Texte erscheinen jetzt auch auf Englisch.",
-    "en": "Clearer menu: instead of 17 entries there are sections with tabs. Analysis (analysis, statistics, meter reading on a date, data check, export), Logs (collection runs, gateway logs, change log), Gateways (gateways, device register and licences, policies), Updates (gateway firmware, central server, offline packages) and Administration (settings, accounts, backup, storage, info). The gateway list and gateway page show serial number and licence from the device register. Automatic export is switched on the Export page, \u201cAdmin account LAN only\u201d under Accounts. New alert when a gateway counts clearly differently by interrupt than by its hardware counter (firmware V0.21.84 or later). Some texts are now translated to English as well."
+    "de": "Gateways im Netz suchen wie mit dem Synology-Finder: Unter Gateways \u203a Im Netz suchen findet die Zentrale Gateways ab Firmware V0.21.86, auch nach einer Adress\u00e4nderung oder auf der Notadresse. Neue Gateways mit einem Klick \u00fcbernehmen, bei ge\u00e4nderter Adresse die neue Adresse \u00fcbernehmen. F\u00fcr den Broadcast braucht der Container network_mode: host; gezielte Adressbereiche gehen auch ohne.",
+    "en": "Search the network for gateways like the Synology finder: Gateways \u203a Search network finds gateways with firmware V0.21.86 or later, even after an address change or on the emergency address. Add new gateways in one click or take over a changed address. The broadcast needs network_mode: host for the container; address ranges also work without it."
   },
-  "signature": "MEQCIG8KmZHKauQYsbt8ChJebXPPJcNOPoRXh/vijhoiYjdlAiAyYJs8KukhM0QGZ/IC6Gsu3UocOjljiI99YZQsJxYHtA=="
+  "signature": "MEUCIQDr5fDNpaEgiZwklx1tJoaGe7rXGrtOUuwFoMjQ7PZhSQIgTOlXGuLVhSBW1LP7GnKz9D4/HpitKh9KoHQT7N/qU3w="
 }
