@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.84",
-  "file": "fcg_main_V0.21.84.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.84.bin",
+  "version": "V0.21.86",
+  "file": "fcg_main_V0.21.86.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.86.bin",
   "min_version": "V0.21.45",
-  "sha256": "5010f72e151231e0bdcf7fb502981ccf0723d62bee7466d0584f288f45c1765b",
+  "sha256": "f4eee9ad721d4f4f66336d9b80145bf0240afd4df1adc7cd931445a13a05cefb",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEQCIBmoQ89sOrxXk9EHa7ZaD4iBDkCoxP74rtjtalBpku8bAiBHdUQ/PIbcL8qyXTMDbkvpWbzzEt0IDN8tptIgGhOdqg==",
-  "notes": "# FCG V0.21.84\n\n- Z\u00e4hlt der Interrupt mehr als 10 % anders als der Hardwarez\u00e4hler (doppelte Z\u00e4hlung), zeigen das jetzt die Seite Z\u00e4hler, der Selbsttest und die FCG Zentrale an. Bisher stand es nur im Eventlog.\n- Selbsttest: \u201eInterrupt-Z\u00e4hlung aktiv\u201c statt des missverst\u00e4ndlichen \u201eInterrupt h\u00e4ngt\u201c.\n- Z\u00e4hler 2: \u201eStand setzen\u201c braucht wie bei Z\u00e4hler 1 das Wort SETZEN.\n- Aufger\u00e4umt: Z\u00e4hlername, Einheit, Impulse pro Einheit, Sicherungsintervall und Anzahl der Kraftstoffe stehen unter Z\u00e4hler \u203a Einstellungen. LAN/WLAN steht unter System / Netzwerk. Alle Protokollschalter stehen unter Eventlog \u203a Protokollierung. Diagnose-Downloads stehen unter Service \u203a Diagnosepaket. Ein Hilfekasten je Seite."
+  "signature": "MEQCICzBF4DTcUR40Vg+1UncUbdFDoX1C5Evc2HBKaV6jvoMAiATHAl+r7D8Nciqr8xknvkTJgjXrF4lSmQ3U6jTP2hnIw==",
+  "notes": "# FCG V0.21.86\n\n- Ger\u00e4tesuche im Netz (wie der Synology-Finder): Das Gateway antwortet auf \u201eIm Netz suchen\u201c der FCG Zentrale mit Name, MAC, Adressen, Firmware und Lizenzzustand. Keine Zugangsdaten, keine Messwerte.\n- Funktioniert \u00fcber LAN und WLAN, auch wenn das Gateway auf seiner Notadresse in einem fremden Adressbereich sitzt.\n- Im WLAN zus\u00e4tzlich per mDNS erreichbar als fcg-xxxxxx.local (Ende der MAC).\n- System \u203a Netzwerk zeigt, ob das Gateway auffindbar ist und wer zuletzt gesucht hat.\n- UDP-Port 47810; NTP belegt seinen LAN-Socket nur noch w\u00e4hrend der Zeitabfrage."
 }
