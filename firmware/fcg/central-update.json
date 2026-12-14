@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.32.0",
+  "version": "0.32.1",
   "notes": {
-    "de": "Abgleich mit einem Referenzzähler (z. B. MFE) je Messstelle: Ablesungen eintragen oder am Gateway den Stand mit Notiz setzen, Abweichung je Intervall und gesamt in Prozent, gemessener Impulswert, Verlauf als Diagramm, Export als Excel und CSV. Rechnet exakt mit den Rohimpulsen ab Gateway-Firmware V0.21.87. Impulswert-Änderungen erscheinen in Historie und Datenprüfung.",
-    "en": "Comparison with a reference meter (e.g. MFE) per measuring point: enter readings or set the total with a note on the gateway, deviation per interval and in total in percent, measured pulses per unit, chart, export as Excel and CSV. Calculates exactly with the raw pulses from gateway firmware V0.21.87. Changes of the pulses per unit appear in history and data check."
+    "de": "Pilotgerät bei der Firmwareverteilung: Ist das vorgesehene Pilotgerät gerade nicht in Ruhe, wird automatisch das nächste freie Gateway Pilotgerät. Übersprungene Geräte kommen nach dem Pilotgerät noch einmal dran. Ein echter Fehler beim Pilotgerät stoppt die Verteilung weiterhin.",
+    "en": "Pilot device during firmware rollout: if the intended pilot is busy (not idle), the next free gateway automatically becomes the pilot. Skipped devices are retried after the pilot. A real failure of the pilot still stops the rollout."
   }
 }

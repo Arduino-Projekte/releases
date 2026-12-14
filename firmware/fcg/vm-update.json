@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.32.0",
+  "version": "0.32.1",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.32.0-debian13-amd64-python313.tar.gz",
-  "sha256": "42271eaa513ec04451a7f49c6e268439b2dc54c5ae092edc332918508cbb3155",
+  "file": "FCG-Zentrale-0.32.1-debian13-amd64-python313.tar.gz",
+  "sha256": "9f369f0cb3c2c9365b169b1f7781bd89a1e83d32431957599c4931acb2ff0bd6",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Abgleich mit einem Referenzz\u00e4hler (z. B. MFE) je Messstelle: Ablesungen eintragen oder am Gateway den Stand mit Notiz setzen, Abweichung je Intervall und gesamt in Prozent, gemessener Impulswert, Verlauf als Diagramm, Export als Excel und CSV. Rechnet exakt mit den Rohimpulsen ab Gateway-Firmware V0.21.87. Impulswert-\u00c4nderungen erscheinen in Historie und Datenpr\u00fcfung.",
-    "en": "Comparison with a reference meter (e.g. MFE) per measuring point: enter readings or set the total with a note on the gateway, deviation per interval and in total in percent, measured pulses per unit, chart, export as Excel and CSV. Calculates exactly with the raw pulses from gateway firmware V0.21.87. Changes of the pulses per unit appear in history and data check."
+    "de": "Pilotger\u00e4t bei der Firmwareverteilung: Ist das vorgesehene Pilotger\u00e4t gerade nicht in Ruhe, wird automatisch das n\u00e4chste freie Gateway Pilotger\u00e4t. \u00dcbersprungene Ger\u00e4te kommen nach dem Pilotger\u00e4t noch einmal dran. Ein echter Fehler beim Pilotger\u00e4t stoppt die Verteilung weiterhin.",
+    "en": "Pilot device during firmware rollout: if the intended pilot is busy (not idle), the next free gateway automatically becomes the pilot. Skipped devices are retried after the pilot. A real failure of the pilot still stops the rollout."
   },
-  "signature": "MEQCIHyE3rfMLW6aZF4By5pMlIXqhEiGI8wG9gLBb4b9NI6+AiA3PoG5eNg0iFVBFdeWd0FkF8436EKvXTQK73kyQZdPgA=="
+  "signature": "MEUCIF/6bVOarHY8+woX0ZF58asUpM9mEc3X4fzRUvnNm2iMAiEAzmdh7U1ge/hJk0rkeuncxda2lP6/AG60ry/525DPx6Y="
 }
