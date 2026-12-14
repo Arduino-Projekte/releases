@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.86",
-  "file": "fcg_main_V0.21.86.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.86.bin",
+  "version": "V0.21.87",
+  "file": "fcg_main_V0.21.87.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.87.bin",
   "min_version": "V0.21.45",
-  "sha256": "f4eee9ad721d4f4f66336d9b80145bf0240afd4df1adc7cd931445a13a05cefb",
+  "sha256": "d0ba39b30ae6f247a2b5199568eda35257d343919e420ac7d1c1562e661a67f5",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEQCICzBF4DTcUR40Vg+1UncUbdFDoX1C5Evc2HBKaV6jvoMAiATHAl+r7D8Nciqr8xknvkTJgjXrF4lSmQ3U6jTP2hnIw==",
-  "notes": "# FCG V0.21.86\n\n- Ger\u00e4tesuche im Netz (wie der Synology-Finder): Das Gateway antwortet auf \u201eIm Netz suchen\u201c der FCG Zentrale mit Name, MAC, Adressen, Firmware und Lizenzzustand. Keine Zugangsdaten, keine Messwerte.\n- Funktioniert \u00fcber LAN und WLAN, auch wenn das Gateway auf seiner Notadresse in einem fremden Adressbereich sitzt.\n- Im WLAN zus\u00e4tzlich per mDNS erreichbar als fcg-xxxxxx.local (Ende der MAC).\n- System \u203a Netzwerk zeigt, ob das Gateway auffindbar ist und wer zuletzt gesucht hat.\n- UDP-Port 47810; NTP belegt seinen LAN-Socket nur noch w\u00e4hrend der Zeitabfrage."
+  "signature": "MEUCIHLMvg0VSdDXuFu8V3x0q3fL8eYE+zVb/taev9aQ2WhUAiEAwKtacpTkAKiQaQ+cf86OrMDBMbyudN6lUko84AlzlOM=",
+  "notes": "# FCG V0.21.87\n\n- Abgleich-Diagnose: Jeder Historieneintrag enth\u00e4lt jetzt die Rohimpulse und den g\u00fcltigen Impulswert. Die FCG Zentrale (ab 0.32.0) rechnet Abweichungen damit exakt.\n- Impulswert \u00e4ndern: Vorher wird der Stand mit dem alten Wert gesichert, danach entsteht ein Eintrag \u201eImpulswert ge\u00e4ndert\u201c. Mit \u201eZ\u00e4hlerstand beibehalten\u201c (Standard) bleibt der angezeigte Stand gleich.\n- Stand setzen: optionale Notiz, z. B. \u201eMFE-Abgleich\u201c.\n- Behoben: Die Markierung \u201evon Hand gesetzt\u201c kam bei Z\u00e4hler 1 nicht in der Zentrale an. Z\u00e4hler 2 verbucht beim Setzen den Verbrauch bis zur Korrektur."
 }
