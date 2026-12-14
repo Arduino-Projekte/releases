@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.31.0",
+  "version": "0.32.0",
   "notes": {
-    "de": "Gateways im Netz suchen wie mit dem Synology-Finder: Unter Gateways › Im Netz suchen findet die Zentrale Gateways ab Firmware V0.21.86, auch nach einer Adressänderung oder auf der Notadresse. Neue Gateways mit einem Klick übernehmen, bei geänderter Adresse die neue Adresse übernehmen. Für den Broadcast braucht der Container network_mode: host; gezielte Adressbereiche gehen auch ohne.",
-    "en": "Search the network for gateways like the Synology finder: Gateways › Search network finds gateways with firmware V0.21.86 or later, even after an address change or on the emergency address. Add new gateways in one click or take over a changed address. The broadcast needs network_mode: host for the container; address ranges also work without it."
+    "de": "Abgleich mit einem Referenzzähler (z. B. MFE) je Messstelle: Ablesungen eintragen oder am Gateway den Stand mit Notiz setzen, Abweichung je Intervall und gesamt in Prozent, gemessener Impulswert, Verlauf als Diagramm, Export als Excel und CSV. Rechnet exakt mit den Rohimpulsen ab Gateway-Firmware V0.21.87. Impulswert-Änderungen erscheinen in Historie und Datenprüfung.",
+    "en": "Comparison with a reference meter (e.g. MFE) per measuring point: enter readings or set the total with a note on the gateway, deviation per interval and in total in percent, measured pulses per unit, chart, export as Excel and CSV. Calculates exactly with the raw pulses from gateway firmware V0.21.87. Changes of the pulses per unit appear in history and data check."
   }
 }
