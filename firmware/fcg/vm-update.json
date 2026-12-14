@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.33.0",
+  "version": "0.33.1",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.33.0-debian13-amd64-python313.tar.gz",
-  "sha256": "733e33a45743b1f520d045b29f2c8e545af6920ed831f618e9104307cb972c88",
+  "file": "FCG-Zentrale-0.33.1-debian13-amd64-python313.tar.gz",
+  "sha256": "1581824229e7210fc568cf3cf7b856af5640137409402d0286783c29053d0f97",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Lernlauf und Pr\u00fcflauf im Abgleich: Start- und End-Ablesung im Stillstand, die Zentrale nennt die n\u00f6tige Menge f\u00fcr die gew\u00fcnschte Genauigkeit, rechnet den Impulswert und \u00fcbernimmt ihn auf Knopfdruck am Gateway (Firmware ab V0.21.88, Z\u00e4hlerstand bleibt gleich). Der Pr\u00fcflauf vergleicht den eingestellten Impulswert mit einer Toleranz. L\u00e4ufe stehen auch im CSV- und Excel-Export.",
-    "en": "Learning run and verification run in calibration: start and end reading at standstill, the Zentrale shows the quantity needed for the chosen accuracy, computes the pulse value and applies it on the gateway at the click of a button (firmware V0.21.88 or later, the counter total stays the same). The verification run checks the configured pulse value against a tolerance. Runs are included in the CSV and Excel export."
+    "de": "Pr\u00fcflauf: F\u00e4llt er durch und ist er genau genug, schl\u00e4gt die Zentrale den gemessenen Impulswert vor und bietet \u201e\u00dcbernehmen\u201c an. Ein extra Lernlauf ist dann nicht n\u00f6tig.",
+    "en": "Verification run: if it fails and is accurate enough, the Zentrale suggests the measured pulse value and offers \u201cApply\u201d. No extra learning run is needed."
   },
-  "signature": "MEYCIQCZ6cnTNvB1Ql1qTXH/kF6ug7S/YHCGiWGPS26MVCwBmwIhAIJSJ5iugurttmyGnEMQcCyu+ILS6/Xj+P169ugCX64K"
+  "signature": "MEUCIA8oGHaYTaCwC1lDQUWHsuEUADRynKfaxsVufrEB8WnaAiEA8qBPC8Pf+2SfjIFmjH96jJ91X0wdlSi58CdWghtPkQo="
 }
