@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.32.1",
+  "version": "0.33.0",
   "notes": {
-    "de": "Pilotgerät bei der Firmwareverteilung: Ist das vorgesehene Pilotgerät gerade nicht in Ruhe, wird automatisch das nächste freie Gateway Pilotgerät. Übersprungene Geräte kommen nach dem Pilotgerät noch einmal dran. Ein echter Fehler beim Pilotgerät stoppt die Verteilung weiterhin.",
-    "en": "Pilot device during firmware rollout: if the intended pilot is busy (not idle), the next free gateway automatically becomes the pilot. Skipped devices are retried after the pilot. A real failure of the pilot still stops the rollout."
+    "de": "Lernlauf und Prüflauf im Abgleich: Start- und End-Ablesung im Stillstand, die Zentrale nennt die nötige Menge für die gewünschte Genauigkeit, rechnet den Impulswert und übernimmt ihn auf Knopfdruck am Gateway (Firmware ab V0.21.88, Zählerstand bleibt gleich). Der Prüflauf vergleicht den eingestellten Impulswert mit einer Toleranz. Läufe stehen auch im CSV- und Excel-Export.",
+    "en": "Learning run and verification run in calibration: start and end reading at standstill, the Zentrale shows the quantity needed for the chosen accuracy, computes the pulse value and applies it on the gateway at the click of a button (firmware V0.21.88 or later, the counter total stays the same). The verification run checks the configured pulse value against a tolerance. Runs are included in the CSV and Excel export."
   }
 }

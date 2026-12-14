@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.32.1",
+  "version": "0.33.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.32.1-debian13-amd64-python313.tar.gz",
-  "sha256": "9f369f0cb3c2c9365b169b1f7781bd89a1e83d32431957599c4931acb2ff0bd6",
+  "file": "FCG-Zentrale-0.33.0-debian13-amd64-python313.tar.gz",
+  "sha256": "733e33a45743b1f520d045b29f2c8e545af6920ed831f618e9104307cb972c88",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Pilotger\u00e4t bei der Firmwareverteilung: Ist das vorgesehene Pilotger\u00e4t gerade nicht in Ruhe, wird automatisch das n\u00e4chste freie Gateway Pilotger\u00e4t. \u00dcbersprungene Ger\u00e4te kommen nach dem Pilotger\u00e4t noch einmal dran. Ein echter Fehler beim Pilotger\u00e4t stoppt die Verteilung weiterhin.",
-    "en": "Pilot device during firmware rollout: if the intended pilot is busy (not idle), the next free gateway automatically becomes the pilot. Skipped devices are retried after the pilot. A real failure of the pilot still stops the rollout."
+    "de": "Lernlauf und Pr\u00fcflauf im Abgleich: Start- und End-Ablesung im Stillstand, die Zentrale nennt die n\u00f6tige Menge f\u00fcr die gew\u00fcnschte Genauigkeit, rechnet den Impulswert und \u00fcbernimmt ihn auf Knopfdruck am Gateway (Firmware ab V0.21.88, Z\u00e4hlerstand bleibt gleich). Der Pr\u00fcflauf vergleicht den eingestellten Impulswert mit einer Toleranz. L\u00e4ufe stehen auch im CSV- und Excel-Export.",
+    "en": "Learning run and verification run in calibration: start and end reading at standstill, the Zentrale shows the quantity needed for the chosen accuracy, computes the pulse value and applies it on the gateway at the click of a button (firmware V0.21.88 or later, the counter total stays the same). The verification run checks the configured pulse value against a tolerance. Runs are included in the CSV and Excel export."
   },
-  "signature": "MEUCIF/6bVOarHY8+woX0ZF58asUpM9mEc3X4fzRUvnNm2iMAiEAzmdh7U1ge/hJk0rkeuncxda2lP6/AG60ry/525DPx6Y="
+  "signature": "MEYCIQCZ6cnTNvB1Ql1qTXH/kF6ug7S/YHCGiWGPS26MVCwBmwIhAIJSJ5iugurttmyGnEMQcCyu+ILS6/Xj+P169ugCX64K"
 }
