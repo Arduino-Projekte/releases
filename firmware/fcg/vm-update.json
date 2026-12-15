@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.33.1",
+  "version": "0.34.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.33.1-debian13-amd64-python313.tar.gz",
-  "sha256": "1581824229e7210fc568cf3cf7b856af5640137409402d0286783c29053d0f97",
+  "file": "FCG-Zentrale-0.34.0-debian13-amd64-python313.tar.gz",
+  "sha256": "02419170a88277346b10841a39660ce125ca848d27b80db9a1b49339f8c9522d",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Pr\u00fcflauf: F\u00e4llt er durch und ist er genau genug, schl\u00e4gt die Zentrale den gemessenen Impulswert vor und bietet \u201e\u00dcbernehmen\u201c an. Ein extra Lernlauf ist dann nicht n\u00f6tig.",
-    "en": "Verification run: if it fails and is accurate enough, the Zentrale suggests the measured pulse value and offers \u201cApply\u201d. No extra learning run is needed."
+    "de": "Abgleich: Ablesungen, Start und Ende eines Lern- oder Pr\u00fcflaufs und \u201e\u00dcbernehmen\u201c werden nur noch im Stillstand gespeichert. Die Zentrale fragt beim Speichern das Gateway: mindestens 1 Minute kein Impuls und keiner seit dem Eintippen, sonst Ablehnung mit \u201eletzter Impuls vor \u2026\u201c. Neu: Seite \u201eAblesung\u201c mit allen Z\u00e4hlern zum Eintragen nacheinander, und Vorheriger/N\u00e4chster Z\u00e4hler auf der Abgleich-Seite.",
+    "en": "Comparison: readings, start and end of a learning or verification run, and \u201cApply\u201d are only saved at standstill. When saving, the Zentrale asks the gateway: no pulse for at least 1 minute and none since typing, otherwise it refuses with \u201clast pulse \u2026 ago\u201d. New: \u201cReading\u201d page with all counters to enter one after another, and previous/next counter on the comparison page."
   },
-  "signature": "MEUCIA8oGHaYTaCwC1lDQUWHsuEUADRynKfaxsVufrEB8WnaAiEA8qBPC8Pf+2SfjIFmjH96jJ91X0wdlSi58CdWghtPkQo="
+  "signature": "MEUCIQDKUB2xy+/o3VnhXM/X+VmkTMFFHMezAqqc1htvY3xsqgIgL864IpJ0rJEWWo63YL4uFuutE+yNeXEIQnO7vKVvHEg="
 }
