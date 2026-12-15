@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.34.0",
+  "version": "0.35.0",
   "notes": {
-    "de": "Abgleich: Ablesungen, Start und Ende eines Lern- oder Prüflaufs und „Übernehmen“ werden nur noch im Stillstand gespeichert. Die Zentrale fragt beim Speichern das Gateway: mindestens 1 Minute kein Impuls und keiner seit dem Eintippen, sonst Ablehnung mit „letzter Impuls vor …“. Neu: Seite „Ablesung“ mit allen Zählern zum Eintragen nacheinander, und Vorheriger/Nächster Zähler auf der Abgleich-Seite.",
-    "en": "Comparison: readings, start and end of a learning or verification run, and “Apply” are only saved at standstill. When saving, the Zentrale asks the gateway: no pulse for at least 1 minute and none since typing, otherwise it refuses with “last pulse … ago”. New: “Reading” page with all counters to enter one after another, and previous/next counter on the comparison page."
+    "de": "Abgleich ohne Auswahl: nur Referenzstand eintragen, die Zentrale prüft automatisch (Ampel: noch zu wenig Menge, bestanden oder neuen Impulswert übernehmen). Zielgenauigkeit und Toleranz einmal für alle Zähler, Ablesegenauigkeit aus den Nachkommastellen.",
+    "en": "Comparison without choosing a run: just enter the reference reading and the Zentrale checks automatically (traffic light: not enough quantity yet, passed, or apply new pulses per unit). Target accuracy and tolerance once for all counters, reading resolution from the decimal places."
   }
 }
