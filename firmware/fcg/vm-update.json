@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.35.0",
+  "version": "0.36.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.35.0-debian13-amd64-python313.tar.gz",
-  "sha256": "e1b0bb1c7624c1cc012c360b1b59358c9cadfe56690748975eaeb4b0aeeae42a",
+  "file": "FCG-Zentrale-0.36.0-debian13-amd64-python313.tar.gz",
+  "sha256": "eb95f59c82b0b5c93cf9a351e4c03ad7086499a210c559c1b3a922f9391d246f",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Abgleich ohne Auswahl: nur Referenzstand eintragen, die Zentrale pr\u00fcft automatisch (Ampel: noch zu wenig Menge, bestanden oder neuen Impulswert \u00fcbernehmen). Zielgenauigkeit und Toleranz einmal f\u00fcr alle Z\u00e4hler, Ablesegenauigkeit aus den Nachkommastellen.",
-    "en": "Comparison without choosing a run: just enter the reference reading and the Zentrale checks automatically (traffic light: not enough quantity yet, passed, or apply new pulses per unit). Target accuracy and tolerance once for all counters, reading resolution from the decimal places."
+    "de": "Fl\u00fcssiger bei mehreren Nutzern: Seiten warten nicht mehr aufeinander, leichtere Statuszeile (Pause in Hintergrund-Tabs), Datenbank-Statistik, Admin-Aktionen und Sicherung halten den Server nicht mehr an.",
+    "en": "Smoother with several users: pages no longer wait for each other, lighter status bar (paused in background tabs), database statistics, admin actions and backups no longer stall the server."
   },
-  "signature": "MEUCIQCdxJEnDhAUvnSscQBRc3EKevMd5xU9Q5d8crjHHy17FgIgN5YwWZYgl3c6UAXMvR6AbkvVNXRLzInqt+UiLmYdpxA="
+  "signature": "MEQCIADjV/Wijv6iQuCnfTeXc467DUVH6lQkI8vNEX797v+iAiBLAL1bMsofaWYMb1tfthELvpuYaPBbZ/l8OheNC/06gQ=="
 }

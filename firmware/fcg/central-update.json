@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.35.0",
+  "version": "0.36.0",
   "notes": {
-    "de": "Abgleich ohne Auswahl: nur Referenzstand eintragen, die Zentrale prüft automatisch (Ampel: noch zu wenig Menge, bestanden oder neuen Impulswert übernehmen). Zielgenauigkeit und Toleranz einmal für alle Zähler, Ablesegenauigkeit aus den Nachkommastellen.",
-    "en": "Comparison without choosing a run: just enter the reference reading and the Zentrale checks automatically (traffic light: not enough quantity yet, passed, or apply new pulses per unit). Target accuracy and tolerance once for all counters, reading resolution from the decimal places."
+    "de": "Flüssiger bei mehreren Nutzern: Seiten warten nicht mehr aufeinander, leichtere Statuszeile (Pause in Hintergrund-Tabs), Datenbank-Statistik, Admin-Aktionen und Sicherung halten den Server nicht mehr an.",
+    "en": "Smoother with several users: pages no longer wait for each other, lighter status bar (paused in background tabs), database statistics, admin actions and backups no longer stall the server."
   }
 }
