@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V4.26.12.15.2",
+            "bin": "word-clock-IV_V4.26.12.15.2.bin",
+            "sha256": "7a2e09a7d26f49a9909b23a0c84304ab4e243d5901165e6726b7cebf3a18ec37",
+            "date": "2026-12-15",
+            "note": "Oberflaeche aufgeraeumt (LED-Aufbau, Helligkeit, Einstellungen), Matrix-Regen wie im Film, Timer-Seite merkt Scrollposition, Clock-Modus-Schalter wirken"
+        },
+        {
             "version": "V4.26.12.15.1",
             "bin": "word-clock-IV_V4.26.12.15.1.bin",
             "sha256": "1f0dca04d8a84428b521146230d10045cfb098fe646b79cbe450bc02b62981c0",
