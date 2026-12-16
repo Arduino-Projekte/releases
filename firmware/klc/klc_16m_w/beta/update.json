@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.245.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.246.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.245",
-  "bin": "knx-led-controller-16m-w_0.1.245.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.245.bin.gz",
-  "sha256": "27e633efd5456337cd17b210451d31334e65adeee523995ed4d2e7d613d74f68",
-  "message": "Netzwerk bleibt erreichbar: haengende Webverbindungen werden hart getrennt, Waechter fuer volle Netzwerkpuffer, neue Netzdiagnose",
+  "version": "0.1.246",
+  "bin": "knx-led-controller-16m-w_0.1.246.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.246.bin.gz",
+  "sha256": "7a18a17cab5fa5a240424918c5a976c2c6fe012aa459245924df08382b822dcd",
+  "message": "Welle ueberrollt Funkeln ohne Abdunkeln: Ueberrollen vom sichtbaren Bild, Zweitbefehle brechen es nicht ab, Uebernahme erst bei hellerer Welle",
   "http_code": 200
 }

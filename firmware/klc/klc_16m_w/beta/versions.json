@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.246",
+      "bin": "knx-led-controller-16m-w_0.1.246.bin.gz",
+      "sha256": "7a18a17cab5fa5a240424918c5a976c2c6fe012aa459245924df08382b822dcd",
+      "date": "2026-12-16",
+      "note": "Welle ueberrollt Funkeln ohne Abdunkeln: Ueberrollen vom sichtbaren Bild, Zweitbefehle brechen es nicht ab, Uebernahme erst bei hellerer Welle"
+    },
+    {
       "version": "0.1.245",
       "bin": "knx-led-controller-16m-w_0.1.245.bin.gz",
       "sha256": "27e633efd5456337cd17b210451d31334e65adeee523995ed4d2e7d613d74f68",
@@ -27,13 +34,6 @@
       "sha256": "95499f29d3fa2e72729702c0e3b88c55709c229ebecebe578528758080f9276c",
       "date": "2026-12-03",
       "note": "Seiten und Sprachpaket gezippt, KNX waehrend Webantworten, Licht bei Auto-Update"
-    },
-    {
-      "version": "0.1.240",
-      "bin": "knx-led-controller-16m-w_0.1.240.bin.gz",
-      "sha256": "93e262499e5f380490d4b423805f08c187ddd3d79b274cc3a7ba765bb89b0673",
-      "date": "2026-12-03",
-      "note": "Dauerlog ohne Animationsluecke, Startseite ohne lange Rendersperre"
     }
   ]
 }
