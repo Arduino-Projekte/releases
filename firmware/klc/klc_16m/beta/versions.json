@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.248",
+      "bin": "knx-led-controller-16m_0.1.248.bin.gz",
+      "sha256": "d4f4e775c044908d3d0e170007a06466ec5e18d5ffd4cc0364c8e11b096c057c",
+      "date": "2026-12-17",
+      "note": "Treppe: Welle stockt nicht mehr, wenn die naechste Leiste startet (Ausgangsfolge zieht gleiche Szene nicht mehr nach), dazu 0.1.247: Funkeln vor der Welle nur bei Bedarf, KNX-LAST und Dauerlog warten den Szenenwechsel ab"
+    },
+    {
       "version": "0.1.246",
       "bin": "knx-led-controller-16m_0.1.246.bin.gz",
       "sha256": "7e4b1a96db6a6c2637681d10bfc8f1fef318204b0f65ff403570c01c47cdafd5",
@@ -27,13 +34,6 @@
       "sha256": "cc30d5d2aa9ce4af2ae8641b6d316af2ab353dbe2c4d04b79a598e565de16ca0",
       "date": "2026-12-03",
       "note": "Sprachpaket packen ohne Rendersperre (keine Bildluecke)"
-    },
-    {
-      "version": "0.1.241",
-      "bin": "knx-led-controller-16m_0.1.241.bin.gz",
-      "sha256": "6668a54fa645e44b10bcaa36e8d66c0f23edb969f3363c4a7b6d353a68091ff7",
-      "date": "2026-12-03",
-      "note": "Seiten und Sprachpaket gezippt, KNX waehrend Webantworten, Licht bei Auto-Update"
     }
   ]
 }

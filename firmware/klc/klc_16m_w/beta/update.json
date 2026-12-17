@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.246.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.248.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.246",
-  "bin": "knx-led-controller-16m-w_0.1.246.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.246.bin.gz",
-  "sha256": "7a18a17cab5fa5a240424918c5a976c2c6fe012aa459245924df08382b822dcd",
-  "message": "Welle ueberrollt Funkeln ohne Abdunkeln: Ueberrollen vom sichtbaren Bild, Zweitbefehle brechen es nicht ab, Uebernahme erst bei hellerer Welle",
+  "version": "0.1.248",
+  "bin": "knx-led-controller-16m-w_0.1.248.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.248.bin.gz",
+  "sha256": "c612b459af375ba1339e9eb5c98fdbb4de2bca3f80410e3e8fc942039a263acf",
+  "message": "Treppe: Welle stockt nicht mehr, wenn die naechste Leiste startet (Ausgangsfolge zieht gleiche Szene nicht mehr nach), dazu 0.1.247: Funkeln vor der Welle nur bei Bedarf, KNX-LAST und Dauerlog warten den Szenenwechsel ab",
   "http_code": 200
 }
