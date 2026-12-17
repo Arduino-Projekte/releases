@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.248.bin.gz",
+  "url": "knx-led-controller-16m_0.1.249.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.248",
-  "bin": "knx-led-controller-16m_0.1.248.bin.gz",
-  "file": "knx-led-controller-16m_0.1.248.bin.gz",
-  "sha256": "d4f4e775c044908d3d0e170007a06466ec5e18d5ffd4cc0364c8e11b096c057c",
-  "message": "Treppe: Welle stockt nicht mehr, wenn die naechste Leiste startet (Ausgangsfolge zieht gleiche Szene nicht mehr nach), dazu 0.1.247: Funkeln vor der Welle nur bei Bedarf, KNX-LAST und Dauerlog warten den Szenenwechsel ab",
+  "version": "0.1.249",
+  "bin": "knx-led-controller-16m_0.1.249.bin.gz",
+  "file": "knx-led-controller-16m_0.1.249.bin.gz",
+  "sha256": "f0d377934e7ac97f708058dd39884de5c1005e8c5c494efdef172527f3bb873a",
+  "message": "Zufallsfarbe bei Welle und Lauflicht: jede LED wuerfelt bei jedem Durchlauf neu, statt an jeder Stelle immer dieselbe Farbe zu zeigen",
   "http_code": 200
 }

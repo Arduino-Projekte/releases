@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.249",
+      "bin": "knx-led-controller-16m-w_0.1.249.bin.gz",
+      "sha256": "80201092a6ec220de37d27e18145200a19a307b25005871246216a8e104840ee",
+      "date": "2026-12-17",
+      "note": "Zufallsfarbe bei Welle und Lauflicht: jede LED wuerfelt bei jedem Durchlauf neu, statt an jeder Stelle immer dieselbe Farbe zu zeigen"
+    },
+    {
       "version": "0.1.248",
       "bin": "knx-led-controller-16m-w_0.1.248.bin.gz",
       "sha256": "c612b459af375ba1339e9eb5c98fdbb4de2bca3f80410e3e8fc942039a263acf",
@@ -27,13 +34,6 @@
       "sha256": "011ac863f0523e13fe4c059a0fd199b7a66422cb30380a088478191b704701e7",
       "date": "2026-12-06",
       "note": "Aufgeraeumte Oberflaeche: KNX-Verhalten beim Ausgang, Geraete-Unterleiste, Sicherung und Zuruecksetzen auf einer Seite"
-    },
-    {
-      "version": "0.1.242",
-      "bin": "knx-led-controller-16m-w_0.1.242.bin.gz",
-      "sha256": "c988685ea6c56d50b7035b60f611c9664ee29e36753bb28221411bc8dabdc7ac",
-      "date": "2026-12-03",
-      "note": "Sprachpaket packen ohne Rendersperre (keine Bildluecke)"
     }
   ]
 }
