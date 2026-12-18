@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.249.bin.gz",
+  "url": "knx-led-controller-16m_0.1.250.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.249",
-  "bin": "knx-led-controller-16m_0.1.249.bin.gz",
-  "file": "knx-led-controller-16m_0.1.249.bin.gz",
-  "sha256": "f0d377934e7ac97f708058dd39884de5c1005e8c5c494efdef172527f3bb873a",
-  "message": "Zufallsfarbe bei Welle und Lauflicht: jede LED wuerfelt bei jedem Durchlauf neu, statt an jeder Stelle immer dieselbe Farbe zu zeigen",
+  "version": "0.1.250",
+  "bin": "knx-led-controller-16m_0.1.250.bin.gz",
+  "file": "knx-led-controller-16m_0.1.250.bin.gz",
+  "sha256": "4bcfdb4335655209e2c3a2755a5033620de8afe04760efcde79abf4c98bb8088",
+  "message": "Wellenszene direkt nach Funkeln ohne Dunkelphase: Aufbau rollt auch ueber eine noch abschaltende Szene und ueber ein laufendes Ueberblenden, statt schlagartig schwarz zu werden",
   "http_code": 200
 }
