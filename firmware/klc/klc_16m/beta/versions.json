@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.253",
+      "bin": "knx-led-controller-16m_0.1.253.bin.gz",
+      "sha256": "29a3b31907900de1fbb21aa130ae5204e63de9a0e0f2d7dbc1cc318c87ab1868",
+      "date": "2026-12-19",
+      "note": "Animationen ruckeln nicht mehr: Core 1 rechnet jedes Bild am Stueck statt die Rendersperre mitten im Bild an Core 0 abzugeben (Treppe wartete 15 ms je Bild). Dazu BAOS-Diagnose fuer Warnung 1410 (Fehlerweg und Leitungszaehler im Dauerlog, Fehlerframes in /api/knx) und 50 ms Zeitgrenze im BAOS-Empfaenger"
+    },
+    {
       "version": "0.1.251",
       "bin": "knx-led-controller-16m_0.1.251.bin.gz",
       "sha256": "74429715fd03a644dffdc12637f90f2cd784844a4c0c08dc86a7e0f9b6792e66",
@@ -27,13 +34,6 @@
       "sha256": "d4f4e775c044908d3d0e170007a06466ec5e18d5ffd4cc0364c8e11b096c057c",
       "date": "2026-12-17",
       "note": "Treppe: Welle stockt nicht mehr, wenn die naechste Leiste startet (Ausgangsfolge zieht gleiche Szene nicht mehr nach), dazu 0.1.247: Funkeln vor der Welle nur bei Bedarf, KNX-LAST und Dauerlog warten den Szenenwechsel ab"
-    },
-    {
-      "version": "0.1.246",
-      "bin": "knx-led-controller-16m_0.1.246.bin.gz",
-      "sha256": "7e4b1a96db6a6c2637681d10bfc8f1fef318204b0f65ff403570c01c47cdafd5",
-      "date": "2026-12-16",
-      "note": "Welle ueberrollt Funkeln ohne Abdunkeln: Ueberrollen vom sichtbaren Bild, Zweitbefehle brechen es nicht ab, Uebernahme erst bei hellerer Welle"
     }
   ]
 }
