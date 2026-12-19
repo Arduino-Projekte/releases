@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.251",
+      "bin": "knx-led-controller-16m_0.1.251.bin.gz",
+      "sha256": "74429715fd03a644dffdc12637f90f2cd784844a4c0c08dc86a7e0f9b6792e66",
+      "date": "2026-12-19",
+      "note": "Treppe ruckelt nicht mehr: Core 1 rechnet ein Bild zu Ende statt in der zweiten Takthaelfte auf Core 0 zu warten, Dauerlog schreibt ohne Rendersperre (ein Satz hielt alle Animationen 6,6 s an)"
+    },
+    {
       "version": "0.1.250",
       "bin": "knx-led-controller-16m_0.1.250.bin.gz",
       "sha256": "4bcfdb4335655209e2c3a2755a5033620de8afe04760efcde79abf4c98bb8088",
@@ -27,13 +34,6 @@
       "sha256": "7e4b1a96db6a6c2637681d10bfc8f1fef318204b0f65ff403570c01c47cdafd5",
       "date": "2026-12-16",
       "note": "Welle ueberrollt Funkeln ohne Abdunkeln: Ueberrollen vom sichtbaren Bild, Zweitbefehle brechen es nicht ab, Uebernahme erst bei hellerer Welle"
-    },
-    {
-      "version": "0.1.245",
-      "bin": "knx-led-controller-16m_0.1.245.bin.gz",
-      "sha256": "15042e32459ff6b55ed16d2406ab07ed55c4daa944e20aafe9b266468aeaaee2",
-      "date": "2026-12-06",
-      "note": "Netzwerk bleibt erreichbar: haengende Webverbindungen werden hart getrennt, Waechter fuer volle Netzwerkpuffer, neue Netzdiagnose"
     }
   ]
 }
