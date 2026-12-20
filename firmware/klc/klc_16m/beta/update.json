@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.253.bin.gz",
+  "url": "knx-led-controller-16m_0.1.254.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.253",
-  "bin": "knx-led-controller-16m_0.1.253.bin.gz",
-  "file": "knx-led-controller-16m_0.1.253.bin.gz",
-  "sha256": "29a3b31907900de1fbb21aa130ae5204e63de9a0e0f2d7dbc1cc318c87ab1868",
-  "message": "Animationen ruckeln nicht mehr: Core 1 rechnet jedes Bild am Stueck statt die Rendersperre mitten im Bild an Core 0 abzugeben (Treppe wartete 15 ms je Bild). Dazu BAOS-Diagnose fuer Warnung 1410 (Fehlerweg und Leitungszaehler im Dauerlog, Fehlerframes in /api/knx) und 50 ms Zeitgrenze im BAOS-Empfaenger",
+  "version": "0.1.254",
+  "bin": "knx-led-controller-16m_0.1.254.bin.gz",
+  "file": "knx-led-controller-16m_0.1.254.bin.gz",
+  "sha256": "acb79ae7a88cc662f4d0cb73f17fd95e88693fcdfcfdbf564e923aca09ef0b63",
+  "message": "Dauerlog im eigenen Flashring statt im Dateisystem: ein Eintrag ist eine Flashseite (unter 1 ms statt bis 227 ms), geloescht wird vorausschauend nur bei ruhigen LEDs. Alte Eintraege werden beim ersten Start uebernommen",
   "http_code": 200
 }

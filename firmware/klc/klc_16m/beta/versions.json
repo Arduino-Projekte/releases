@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.254",
+      "bin": "knx-led-controller-16m_0.1.254.bin.gz",
+      "sha256": "acb79ae7a88cc662f4d0cb73f17fd95e88693fcdfcfdbf564e923aca09ef0b63",
+      "date": "2026-12-20",
+      "note": "Dauerlog im eigenen Flashring statt im Dateisystem: ein Eintrag ist eine Flashseite (unter 1 ms statt bis 227 ms), geloescht wird vorausschauend nur bei ruhigen LEDs. Alte Eintraege werden beim ersten Start uebernommen"
+    },
+    {
       "version": "0.1.253",
       "bin": "knx-led-controller-16m_0.1.253.bin.gz",
       "sha256": "29a3b31907900de1fbb21aa130ae5204e63de9a0e0f2d7dbc1cc318c87ab1868",
@@ -27,13 +34,6 @@
       "sha256": "f0d377934e7ac97f708058dd39884de5c1005e8c5c494efdef172527f3bb873a",
       "date": "2026-12-17",
       "note": "Zufallsfarbe bei Welle und Lauflicht: jede LED wuerfelt bei jedem Durchlauf neu, statt an jeder Stelle immer dieselbe Farbe zu zeigen"
-    },
-    {
-      "version": "0.1.248",
-      "bin": "knx-led-controller-16m_0.1.248.bin.gz",
-      "sha256": "d4f4e775c044908d3d0e170007a06466ec5e18d5ffd4cc0364c8e11b096c057c",
-      "date": "2026-12-17",
-      "note": "Treppe: Welle stockt nicht mehr, wenn die naechste Leiste startet (Ausgangsfolge zieht gleiche Szene nicht mehr nach), dazu 0.1.247: Funkeln vor der Welle nur bei Bedarf, KNX-LAST und Dauerlog warten den Szenenwechsel ab"
     }
   ]
 }
