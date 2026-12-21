@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "version": "V2026.12.21.2",
+      "bin": "tresenwerk_V2026.12.21.2.bin",
+      "sha256": "781c4599785878aae285c1bb8fab96def0b39953b9a91f104ae0f04872296766",
+      "size": 2949776,
+      "fs": "tresenwerk_V2026.12.21.2.littlefs.bin",
+      "fs_sha256": "00a2f67a9d62286ea2283f5508474d97383cedae87d6f67dd8bfbf183c01a8f7",
+      "date": "2026-12-21",
+      "note": "Kartenplaner: Alkoholfreie Pumpenbelegung mit Vorschau, Zutaten nach Alkohol und Pumpen sortiert, Herkunft im Hinweis. Feste Scrolltasten und korrigierte Freigabeansicht."
+    },
+    {
       "version": "V2026.12.21.1",
       "bin": "tresenwerk_V2026.12.21.1.bin",
       "sha256": "0f59f36a7e383d0e9a4d612453f180d165dac62f33efc5f1a8a159c2f0f7e7da",
