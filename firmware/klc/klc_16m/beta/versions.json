@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.255",
+      "bin": "knx-led-controller-16m_0.1.255.bin.gz",
+      "sha256": "409bd28fe799b0a6dbeee32b5b13032fbc8b8e39024acda1c79052a84beab86a",
+      "date": "2026-12-22",
+      "note": "Letzter KNX-Zustand im eigenen Flashring statt als Datei: ein Satz unter 1 ms statt rund 360 ms Stillstand. W5500 filtert fremde Pakete, Diagnose benennt jeden Schreiber und misst die Netzwerkzeit"
+    },
+    {
       "version": "0.1.254",
       "bin": "knx-led-controller-16m_0.1.254.bin.gz",
       "sha256": "acb79ae7a88cc662f4d0cb73f17fd95e88693fcdfcfdbf564e923aca09ef0b63",
@@ -27,13 +34,6 @@
       "sha256": "4bcfdb4335655209e2c3a2755a5033620de8afe04760efcde79abf4c98bb8088",
       "date": "2026-12-18",
       "note": "Wellenszene direkt nach Funkeln ohne Dunkelphase: Aufbau rollt auch ueber eine noch abschaltende Szene und ueber ein laufendes Ueberblenden, statt schlagartig schwarz zu werden"
-    },
-    {
-      "version": "0.1.249",
-      "bin": "knx-led-controller-16m_0.1.249.bin.gz",
-      "sha256": "f0d377934e7ac97f708058dd39884de5c1005e8c5c494efdef172527f3bb873a",
-      "date": "2026-12-17",
-      "note": "Zufallsfarbe bei Welle und Lauflicht: jede LED wuerfelt bei jedem Durchlauf neu, statt an jeder Stelle immer dieselbe Farbe zu zeigen"
     }
   ]
 }

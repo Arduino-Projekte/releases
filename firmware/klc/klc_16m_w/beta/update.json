@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.254.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.255.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.254",
-  "bin": "knx-led-controller-16m-w_0.1.254.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.254.bin.gz",
-  "sha256": "f470fb67aee2fa7e1aafdf1d2d291f39eed6dceeeb359988e3d77979f70c36f6",
-  "message": "Dauerlog im eigenen Flashring statt im Dateisystem: ein Eintrag ist eine Flashseite (unter 1 ms statt bis 227 ms), geloescht wird vorausschauend nur bei ruhigen LEDs. Alte Eintraege werden beim ersten Start uebernommen",
+  "version": "0.1.255",
+  "bin": "knx-led-controller-16m-w_0.1.255.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.255.bin.gz",
+  "sha256": "88f52202bfb69e1f6d09970966081ab037ccb6095e0b02598fa71ff24665d61a",
+  "message": "Letzter KNX-Zustand im eigenen Flashring statt als Datei: ein Satz unter 1 ms statt rund 360 ms Stillstand. W5500 filtert fremde Pakete, Diagnose benennt jeden Schreiber und misst die Netzwerkzeit",
   "http_code": 200
 }
