@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.26",
+  "package_version": "2.7.27",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Sequences",
@@ -2644,6 +2644,28 @@
     "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "In lists only the number tells them apart. Distinct names help.",
     "DP %u = %u · %s": "DP %u = %u · %s",
     "Szene vorgemerkt: Einschaltfreigabe aus": "Scene queued: switch-on not allowed",
-    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Starts only at the next switch-on. Open setting"
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Starts only at the next switch-on. Open setting",
+    "Nächste Szene wechselt durch": "Next scene cycles through",
+    "Gemeinsamer Szenen-Pool": "Shared scene pool",
+    "Eigene Auswahl für diesen Ausgang": "Own selection for this output",
+    "ausgeschaltet, wird übersprungen": "disabled, will be skipped",
+    "Objekt %u schaltet mit 1 zur nächsten und mit 0 zur vorherigen Szene dieser Auswahl.": "Object %u switches to the next scene of this selection with 1 and to the previous one with 0.",
+    "Eigene Auswahl: mindestens eine Szene ankreuzen": "Own selection: tick at least one scene",
+    "Für andere Räume übernehmen": "Use for other rooms",
+    "Jeder angekreuzte Raum bekommt eine eigene Szene mit denselben Effekten und Farben. Die Helligkeit ist ein fester Wert je Raum. Die Zielszene wird überschrieben.": "Each ticked room gets its own scene with the same effects and colours. Brightness is a fixed value per room. The target scene is overwritten.",
+    "Helligkeit (1 bis 255)": "Brightness (1 to 255)",
+    "Für Räume übernehmen": "Apply to rooms",
+    "Bitte wählen": "Please select",
+    "Zielszene fehlt.": "Target scene is missing.",
+    "Zielszene ist doppelt gewählt.": "Target scene is selected twice.",
+    "Name fehlt.": "Name is missing.",
+    "Helligkeit muss zwischen 1 und 255 liegen.": "Brightness must be between 1 and 255.",
+    "Bitte mindestens einen Raum ankreuzen.": "Please tick at least one room.",
+    "Übernommen:": "Applied:",
+    "Nicht übernommen:": "Not applied:",
+    "Eingetragen:": "Filled in:",
+    "Bitte mit den Testfarben prüfen.": "Please check with the test colours.",
+    "Ziel": "Target",
+    "Name": "Name"
   }
 }

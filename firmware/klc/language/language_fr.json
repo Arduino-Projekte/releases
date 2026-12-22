@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.26",
+  "package_version": "2.7.27",
   "translations": {
     "Steuerung": "Commande",
     "Abläufe": "Séquences",
@@ -2644,6 +2644,28 @@
     "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "Dans les listes, seul le numéro les distingue. Des noms distincts aident.",
     "DP %u = %u · %s": "DP %u = %u · %s",
     "Szene vorgemerkt: Einschaltfreigabe aus": "Scène mémorisée : allumage non autorisé",
-    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Démarre seulement au prochain allumage. Ouvrir le réglage"
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Démarre seulement au prochain allumage. Ouvrir le réglage",
+    "Nächste Szene wechselt durch": "Scène suivante parcourt",
+    "Gemeinsamer Szenen-Pool": "Groupe de scènes commun",
+    "Eigene Auswahl für diesen Ausgang": "Sélection propre à cette sortie",
+    "ausgeschaltet, wird übersprungen": "désactivée, ignorée",
+    "Objekt %u schaltet mit 1 zur nächsten und mit 0 zur vorherigen Szene dieser Auswahl.": "L'objet %u passe avec 1 à la scène suivante de cette sélection et avec 0 à la précédente.",
+    "Eigene Auswahl: mindestens eine Szene ankreuzen": "Sélection propre : cochez au moins une scène",
+    "Für andere Räume übernehmen": "Reprendre pour d'autres pièces",
+    "Jeder angekreuzte Raum bekommt eine eigene Szene mit denselben Effekten und Farben. Die Helligkeit ist ein fester Wert je Raum. Die Zielszene wird überschrieben.": "Chaque pièce cochée reçoit sa propre scène avec les mêmes effets et couleurs. La luminosité est une valeur fixe par pièce. La scène cible est remplacée.",
+    "Helligkeit (1 bis 255)": "Luminosité (1 à 255)",
+    "Für Räume übernehmen": "Appliquer aux pièces",
+    "Bitte wählen": "Veuillez choisir",
+    "Zielszene fehlt.": "La scène cible manque.",
+    "Zielszene ist doppelt gewählt.": "La scène cible est choisie deux fois.",
+    "Name fehlt.": "Le nom manque.",
+    "Helligkeit muss zwischen 1 und 255 liegen.": "La luminosité doit être comprise entre 1 et 255.",
+    "Bitte mindestens einen Raum ankreuzen.": "Veuillez cocher au moins une pièce.",
+    "Übernommen:": "Appliqué :",
+    "Nicht übernommen:": "Non appliqué :",
+    "Eingetragen:": "Renseigné :",
+    "Bitte mit den Testfarben prüfen.": "Veuillez vérifier avec les couleurs de test.",
+    "Ziel": "Cible",
+    "Name": "Nom"
   }
 }

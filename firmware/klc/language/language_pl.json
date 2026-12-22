@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.26",
+  "package_version": "2.7.27",
   "translations": {
     "Steuerung": "Sterowanie",
     "Abläufe": "Sekwencje",
@@ -2644,6 +2644,28 @@
     "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "Na listach różni je tylko numer. Pomogą odrębne nazwy.",
     "DP %u = %u · %s": "DP %u = %u · %s",
     "Szene vorgemerkt: Einschaltfreigabe aus": "Scena zapamiętana: włączanie niedozwolone",
-    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Uruchomi się dopiero przy następnym włączeniu. Otwórz ustawienie"
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Uruchomi się dopiero przy następnym włączeniu. Otwórz ustawienie",
+    "Nächste Szene wechselt durch": "Następna scena przełącza",
+    "Gemeinsamer Szenen-Pool": "Wspólna pula scen",
+    "Eigene Auswahl für diesen Ausgang": "Własny wybór dla tego wyjścia",
+    "ausgeschaltet, wird übersprungen": "wyłączona, zostanie pominięta",
+    "Objekt %u schaltet mit 1 zur nächsten und mit 0 zur vorherigen Szene dieser Auswahl.": "Obiekt %u przełącza wartością 1 na następną, a wartością 0 na poprzednią scenę tego wyboru.",
+    "Eigene Auswahl: mindestens eine Szene ankreuzen": "Własny wybór: zaznacz co najmniej jedną scenę",
+    "Für andere Räume übernehmen": "Zastosuj w innych pomieszczeniach",
+    "Jeder angekreuzte Raum bekommt eine eigene Szene mit denselben Effekten und Farben. Die Helligkeit ist ein fester Wert je Raum. Die Zielszene wird überschrieben.": "Każde zaznaczone pomieszczenie otrzymuje własną scenę z tymi samymi efektami i kolorami. Jasność jest stałą wartością dla pomieszczenia. Scena docelowa zostanie nadpisana.",
+    "Helligkeit (1 bis 255)": "Jasność (1 do 255)",
+    "Für Räume übernehmen": "Zastosuj w pomieszczeniach",
+    "Bitte wählen": "Wybierz",
+    "Zielszene fehlt.": "Brak sceny docelowej.",
+    "Zielszene ist doppelt gewählt.": "Scena docelowa jest wybrana dwukrotnie.",
+    "Name fehlt.": "Brak nazwy.",
+    "Helligkeit muss zwischen 1 und 255 liegen.": "Jasność musi mieścić się w zakresie od 1 do 255.",
+    "Bitte mindestens einen Raum ankreuzen.": "Zaznacz co najmniej jedno pomieszczenie.",
+    "Übernommen:": "Zastosowano:",
+    "Nicht übernommen:": "Nie zastosowano:",
+    "Eingetragen:": "Wpisano:",
+    "Bitte mit den Testfarben prüfen.": "Sprawdź za pomocą kolorów testowych.",
+    "Ziel": "Cel",
+    "Name": "Nazwa"
   }
 }

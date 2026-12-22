@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.26",
+  "package_version": "2.7.27",
   "translations": {
     "Steuerung": "Bediening",
     "Abläufe": "Verlopen",
@@ -2644,6 +2644,28 @@
     "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "In lijsten verschillen ze alleen door het nummer. Eigen namen helpen.",
     "DP %u = %u · %s": "DP %u = %u · %s",
     "Szene vorgemerkt: Einschaltfreigabe aus": "Scène onthouden: inschakelen niet toegestaan",
-    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Start pas bij de volgende keer inschakelen. Instelling openen"
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Start pas bij de volgende keer inschakelen. Instelling openen",
+    "Nächste Szene wechselt durch": "Volgende scène doorloopt",
+    "Gemeinsamer Szenen-Pool": "Gemeenschappelijke scènegroep",
+    "Eigene Auswahl für diesen Ausgang": "Eigen selectie voor deze uitgang",
+    "ausgeschaltet, wird übersprungen": "uitgeschakeld, wordt overgeslagen",
+    "Objekt %u schaltet mit 1 zur nächsten und mit 0 zur vorherigen Szene dieser Auswahl.": "Object %u schakelt met 1 naar de volgende en met 0 naar de vorige scène van deze selectie.",
+    "Eigene Auswahl: mindestens eine Szene ankreuzen": "Eigen selectie: vink minstens één scène aan",
+    "Für andere Räume übernehmen": "Voor andere ruimtes overnemen",
+    "Jeder angekreuzte Raum bekommt eine eigene Szene mit denselben Effekten und Farben. Die Helligkeit ist ein fester Wert je Raum. Die Zielszene wird überschrieben.": "Elke aangevinkte ruimte krijgt een eigen scène met dezelfde effecten en kleuren. De helderheid is een vaste waarde per ruimte. De doelscène wordt overschreven.",
+    "Helligkeit (1 bis 255)": "Helderheid (1 tot 255)",
+    "Für Räume übernehmen": "Op ruimtes toepassen",
+    "Bitte wählen": "Kies een optie",
+    "Zielszene fehlt.": "Doelscène ontbreekt.",
+    "Zielszene ist doppelt gewählt.": "Doelscène is dubbel gekozen.",
+    "Name fehlt.": "Naam ontbreekt.",
+    "Helligkeit muss zwischen 1 und 255 liegen.": "Helderheid moet tussen 1 en 255 liggen.",
+    "Bitte mindestens einen Raum ankreuzen.": "Vink minstens één ruimte aan.",
+    "Übernommen:": "Overgenomen:",
+    "Nicht übernommen:": "Niet overgenomen:",
+    "Eingetragen:": "Ingevuld:",
+    "Bitte mit den Testfarben prüfen.": "Controleer dit met de testkleuren.",
+    "Ziel": "Doel",
+    "Name": "Naam"
   }
 }

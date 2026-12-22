@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.26",
+  "package_version": "2.7.27",
   "translations": {
     "Steuerung": "Steuerung",
     "Abläufe": "Abläufe",
@@ -2644,6 +2644,28 @@
     "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.",
     "DP %u = %u · %s": "DP %u = %u · %s",
     "Szene vorgemerkt: Einschaltfreigabe aus": "Szene vorgemerkt: Einschaltfreigabe aus",
-    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Startet erst beim nächsten Einschalten. Einstellung öffnen"
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Startet erst beim nächsten Einschalten. Einstellung öffnen",
+    "Nächste Szene wechselt durch": "Nächste Szene wechselt durch",
+    "Gemeinsamer Szenen-Pool": "Gemeinsamer Szenen-Pool",
+    "Eigene Auswahl für diesen Ausgang": "Eigene Auswahl für diesen Ausgang",
+    "ausgeschaltet, wird übersprungen": "ausgeschaltet, wird übersprungen",
+    "Objekt %u schaltet mit 1 zur nächsten und mit 0 zur vorherigen Szene dieser Auswahl.": "Objekt %u schaltet mit 1 zur nächsten und mit 0 zur vorherigen Szene dieser Auswahl.",
+    "Eigene Auswahl: mindestens eine Szene ankreuzen": "Eigene Auswahl: mindestens eine Szene ankreuzen",
+    "Für andere Räume übernehmen": "Für andere Räume übernehmen",
+    "Jeder angekreuzte Raum bekommt eine eigene Szene mit denselben Effekten und Farben. Die Helligkeit ist ein fester Wert je Raum. Die Zielszene wird überschrieben.": "Jeder angekreuzte Raum bekommt eine eigene Szene mit denselben Effekten und Farben. Die Helligkeit ist ein fester Wert je Raum. Die Zielszene wird überschrieben.",
+    "Helligkeit (1 bis 255)": "Helligkeit (1 bis 255)",
+    "Für Räume übernehmen": "Für Räume übernehmen",
+    "Bitte wählen": "Bitte wählen",
+    "Zielszene fehlt.": "Zielszene fehlt.",
+    "Zielszene ist doppelt gewählt.": "Zielszene ist doppelt gewählt.",
+    "Name fehlt.": "Name fehlt.",
+    "Helligkeit muss zwischen 1 und 255 liegen.": "Helligkeit muss zwischen 1 und 255 liegen.",
+    "Bitte mindestens einen Raum ankreuzen.": "Bitte mindestens einen Raum ankreuzen.",
+    "Übernommen:": "Übernommen:",
+    "Nicht übernommen:": "Nicht übernommen:",
+    "Eingetragen:": "Eingetragen:",
+    "Bitte mit den Testfarben prüfen.": "Bitte mit den Testfarben prüfen.",
+    "Ziel": "Ziel",
+    "Name": "Name"
   }
 }

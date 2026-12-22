@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.257",
+      "bin": "knx-led-controller-16m_0.1.257.bin.gz",
+      "sha256": "299b6f30ee5b07e055689abac0050b05e5843e5373754aa160a0c83aee32e22c",
+      "date": "2026-12-22",
+      "note": "Eigene Auswahl fuer Naechste Szene je Ausgang, Szenen fuer andere Raeume mit fester Helligkeit uebernehmen, LED-Chip traegt passende Farbreihenfolge ein"
+    },
+    {
       "version": "0.1.256",
       "bin": "knx-led-controller-16m_0.1.256.bin.gz",
       "sha256": "0d11282632ba0030d860f9bc5e89b9a1970787d8a1b98f5af4401be67daabdb3",
@@ -27,13 +34,6 @@
       "sha256": "29a3b31907900de1fbb21aa130ae5204e63de9a0e0f2d7dbc1cc318c87ab1868",
       "date": "2026-12-19",
       "note": "Animationen ruckeln nicht mehr: Core 1 rechnet jedes Bild am Stueck statt die Rendersperre mitten im Bild an Core 0 abzugeben (Treppe wartete 15 ms je Bild). Dazu BAOS-Diagnose fuer Warnung 1410 (Fehlerweg und Leitungszaehler im Dauerlog, Fehlerframes in /api/knx) und 50 ms Zeitgrenze im BAOS-Empfaenger"
-    },
-    {
-      "version": "0.1.251",
-      "bin": "knx-led-controller-16m_0.1.251.bin.gz",
-      "sha256": "74429715fd03a644dffdc12637f90f2cd784844a4c0c08dc86a7e0f9b6792e66",
-      "date": "2026-12-19",
-      "note": "Treppe ruckelt nicht mehr: Core 1 rechnet ein Bild zu Ende statt in der zweiten Takthaelfte auf Core 0 zu warten, Dauerlog schreibt ohne Rendersperre (ein Satz hielt alle Animationen 6,6 s an)"
     }
   ]
 }

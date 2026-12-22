@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.256.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.257.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.256",
-  "bin": "knx-led-controller-16m-w_0.1.256.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.256.bin.gz",
-  "sha256": "5da0169fb44b173188b5e706437fae3d38b8aec655c12f382b3a6edfc8458017",
-  "message": "Hinweise zur Konfiguration auf der Startseite und der betroffenen Seite, mit Grund und Link. Abgelehnte Einstellungen nennen jetzt Ausgang oder Szene und den Grund",
+  "version": "0.1.257",
+  "bin": "knx-led-controller-16m-w_0.1.257.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.257.bin.gz",
+  "sha256": "0e8b7ca570c1cee8578efaa41c62076b4b744f8dd6bfce300716284da8be382e",
+  "message": "Eigene Auswahl fuer Naechste Szene je Ausgang, Szenen fuer andere Raeume mit fester Helligkeit uebernehmen, LED-Chip traegt passende Farbreihenfolge ein",
   "http_code": 200
 }

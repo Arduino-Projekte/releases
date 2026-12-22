@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.26",
+  "package_version": "2.7.27",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Secuencias",
@@ -2644,6 +2644,28 @@
     "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "En las listas solo se distinguen por el número. Conviene usar nombres propios.",
     "DP %u = %u · %s": "DP %u = %u · %s",
     "Szene vorgemerkt: Einschaltfreigabe aus": "Escena reservada: encendido no permitido",
-    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Se inicia en el próximo encendido. Abrir ajuste"
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Se inicia en el próximo encendido. Abrir ajuste",
+    "Nächste Szene wechselt durch": "Escena siguiente recorre",
+    "Gemeinsamer Szenen-Pool": "Grupo de escenas común",
+    "Eigene Auswahl für diesen Ausgang": "Selección propia para esta salida",
+    "ausgeschaltet, wird übersprungen": "desactivada, se omite",
+    "Objekt %u schaltet mit 1 zur nächsten und mit 0 zur vorherigen Szene dieser Auswahl.": "El objeto %u cambia con 1 a la escena siguiente de esta selección y con 0 a la anterior.",
+    "Eigene Auswahl: mindestens eine Szene ankreuzen": "Selección propia: marque al menos una escena",
+    "Für andere Räume übernehmen": "Aplicar a otras habitaciones",
+    "Jeder angekreuzte Raum bekommt eine eigene Szene mit denselben Effekten und Farben. Die Helligkeit ist ein fester Wert je Raum. Die Zielszene wird überschrieben.": "Cada habitación marcada recibe su propia escena con los mismos efectos y colores. El brillo es un valor fijo por habitación. La escena de destino se sobrescribe.",
+    "Helligkeit (1 bis 255)": "Brillo (1 a 255)",
+    "Für Räume übernehmen": "Aplicar a habitaciones",
+    "Bitte wählen": "Seleccione",
+    "Zielszene fehlt.": "Falta la escena de destino.",
+    "Zielszene ist doppelt gewählt.": "La escena de destino está seleccionada dos veces.",
+    "Name fehlt.": "Falta el nombre.",
+    "Helligkeit muss zwischen 1 und 255 liegen.": "El brillo debe estar entre 1 y 255.",
+    "Bitte mindestens einen Raum ankreuzen.": "Marque al menos una habitación.",
+    "Übernommen:": "Aplicado:",
+    "Nicht übernommen:": "No aplicado:",
+    "Eingetragen:": "Introducido:",
+    "Bitte mit den Testfarben prüfen.": "Compruébelo con los colores de prueba.",
+    "Ziel": "Destino",
+    "Name": "Nombre"
   }
 }

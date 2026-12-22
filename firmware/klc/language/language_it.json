@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.26",
+  "package_version": "2.7.27",
   "translations": {
     "Steuerung": "Controllo",
     "Abläufe": "Sequenze",
@@ -2644,6 +2644,28 @@
     "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "Negli elenchi si distinguono solo dal numero. Nomi diversi aiutano.",
     "DP %u = %u · %s": "DP %u = %u · %s",
     "Szene vorgemerkt: Einschaltfreigabe aus": "Scena in attesa: accensione non consentita",
-    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Si avvia solo alla prossima accensione. Apri impostazione"
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Si avvia solo alla prossima accensione. Apri impostazione",
+    "Nächste Szene wechselt durch": "Scena successiva scorre",
+    "Gemeinsamer Szenen-Pool": "Gruppo di scene comune",
+    "Eigene Auswahl für diesen Ausgang": "Selezione propria per questa uscita",
+    "ausgeschaltet, wird übersprungen": "disattivata, viene saltata",
+    "Objekt %u schaltet mit 1 zur nächsten und mit 0 zur vorherigen Szene dieser Auswahl.": "L'oggetto %u passa con 1 alla scena successiva di questa selezione e con 0 alla precedente.",
+    "Eigene Auswahl: mindestens eine Szene ankreuzen": "Selezione propria: spuntare almeno una scena",
+    "Für andere Räume übernehmen": "Applica ad altre stanze",
+    "Jeder angekreuzte Raum bekommt eine eigene Szene mit denselben Effekten und Farben. Die Helligkeit ist ein fester Wert je Raum. Die Zielszene wird überschrieben.": "Ogni stanza spuntata riceve una scena propria con gli stessi effetti e colori. La luminosità è un valore fisso per stanza. La scena di destinazione viene sovrascritta.",
+    "Helligkeit (1 bis 255)": "Luminosità (da 1 a 255)",
+    "Für Räume übernehmen": "Applica alle stanze",
+    "Bitte wählen": "Selezionare",
+    "Zielszene fehlt.": "Manca la scena di destinazione.",
+    "Zielszene ist doppelt gewählt.": "La scena di destinazione è selezionata due volte.",
+    "Name fehlt.": "Manca il nome.",
+    "Helligkeit muss zwischen 1 und 255 liegen.": "La luminosità deve essere compresa tra 1 e 255.",
+    "Bitte mindestens einen Raum ankreuzen.": "Spuntare almeno una stanza.",
+    "Übernommen:": "Applicato:",
+    "Nicht übernommen:": "Non applicato:",
+    "Eingetragen:": "Inserito:",
+    "Bitte mit den Testfarben prüfen.": "Verificare con i colori di prova.",
+    "Ziel": "Destinazione",
+    "Name": "Nome"
   }
 }
