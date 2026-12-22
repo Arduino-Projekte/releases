@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.258",
+      "bin": "knx-led-controller-16m-w_0.1.258.bin.gz",
+      "sha256": "5c85c73621135e82be0626fa86e4b0df6015241e28272f5592b05e53e485bb00",
+      "date": "2026-12-22",
+      "note": "Code vereinfacht: Szenenwerte je Phase stehen in einer Tabelle, Formular, Backup und Pruefung nutzen dieselben Regeln"
+    },
+    {
       "version": "0.1.257",
       "bin": "knx-led-controller-16m-w_0.1.257.bin.gz",
       "sha256": "0e8b7ca570c1cee8578efaa41c62076b4b744f8dd6bfce300716284da8be382e",
@@ -27,13 +34,6 @@
       "sha256": "f470fb67aee2fa7e1aafdf1d2d291f39eed6dceeeb359988e3d77979f70c36f6",
       "date": "2026-12-20",
       "note": "Dauerlog im eigenen Flashring statt im Dateisystem: ein Eintrag ist eine Flashseite (unter 1 ms statt bis 227 ms), geloescht wird vorausschauend nur bei ruhigen LEDs. Alte Eintraege werden beim ersten Start uebernommen"
-    },
-    {
-      "version": "0.1.253",
-      "bin": "knx-led-controller-16m-w_0.1.253.bin.gz",
-      "sha256": "509ea19e11b8b075ea93d646da6a75679d2f1435b8d8c5a8d89bd2e5206a6158",
-      "date": "2026-12-19",
-      "note": "Animationen ruckeln nicht mehr: Core 1 rechnet jedes Bild am Stueck statt die Rendersperre mitten im Bild an Core 0 abzugeben (Treppe wartete 15 ms je Bild). Dazu BAOS-Diagnose fuer Warnung 1410 (Fehlerweg und Leitungszaehler im Dauerlog, Fehlerframes in /api/knx) und 50 ms Zeitgrenze im BAOS-Empfaenger"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.257.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.258.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.257",
-  "bin": "knx-led-controller-16m-w_0.1.257.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.257.bin.gz",
-  "sha256": "0e8b7ca570c1cee8578efaa41c62076b4b744f8dd6bfce300716284da8be382e",
-  "message": "Eigene Auswahl fuer Naechste Szene je Ausgang, Szenen fuer andere Raeume mit fester Helligkeit uebernehmen, LED-Chip traegt passende Farbreihenfolge ein",
+  "version": "0.1.258",
+  "bin": "knx-led-controller-16m-w_0.1.258.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.258.bin.gz",
+  "sha256": "5c85c73621135e82be0626fa86e4b0df6015241e28272f5592b05e53e485bb00",
+  "message": "Code vereinfacht: Szenenwerte je Phase stehen in einer Tabelle, Formular, Backup und Pruefung nutzen dieselben Regeln",
   "http_code": 200
 }
