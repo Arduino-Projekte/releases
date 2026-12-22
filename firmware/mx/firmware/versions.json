@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "version": "V2026.12.22.12",
+      "bin": "tresenwerk_V2026.12.22.12.bin",
+      "sha256": "1f1caf1e544f21e56f523428f4713b9bae373c772016774aa7671812e5a11c41",
+      "size": 2968912,
+      "fs": "tresenwerk_V2026.12.22.12.littlefs.bin",
+      "fs_sha256": "3093c339a4aec45e5ff6ba5886a0c69f332795d974a034cd9ea0a58deecbd77e",
+      "date": "2026-12-22",
+      "note": "Neu: Schläuche entlüften auf der Seite Pumpen, am Display und im Web. Alle Pumpen laufen nacheinander, die Waage stoppt jede, sobald etwas im Glas ankommt; die Höchstzeit je Pumpe ist einstellbar, die gemessene Füllzeit merkt sich der Mixer. Pumpenseite: klarere Texte in der Auswahl, Flasche neu heißt am Display wie im Web, doppelte Reinigungsknöpfe entfernt. Der Not-Aus im Web verdeckt keine Knöpfe mehr. Server: neue Seite Wer ist online für Admin und Besitzer, mit Party und Abgleich je Mixer; Admin kann alle Eingeloggten vor einem Update vorwarnen. Weboberfläche: Abschnitte lassen sich auf allen Seiten einklappen, einzeln oder alle auf einmal; der Browser merkt es sich je Seite. Kartenplaner: Partykarte bei Auswahl nach Cocktails und nach Zutaten gleich, mit Zahlen zu mixbar und alkoholfrei; gewählte und weitere mixbare Cocktails getrennt. Trinkspruch und Lebensweisheit stehen nach dem Mixen jetzt gut sichtbar oben, nach jedem Cocktail andere, ohne Wiederholung hintereinander. Garnitur mit Bildern in Kartenplaner, Rezepten und nach dem Mixen am Display, eigene Bilder möglich; Salz- und Zuckerrand kommt vor dem Mixen dran. Server-Umzug: ganzen Server mit einem Klick sichern und auf einem neuen Server einspielen, der Mixer übernimmt eine neue Server-Adresse von selbst. Kartenplaner: Abschnitte einklappen, Assistent für neue Karten. Mein Barschrank am Smartphone übersichtlicher. Flaschen-Scanner: größeres Kamerabild, ein Tipp weniger, kein Anmelde-Passwort mehr als API-Schlüssel. Online-Bewertungen auch bei Rezepten ohne Schrittfolge und bei ausgeblendeter Garnitur."
+    },
+    {
       "version": "V2026.12.22.11",
       "bin": "tresenwerk_V2026.12.22.11.bin",
       "sha256": "8ea23d8aa82777b4e46911a6bfc5d5dda685a1f84de0cb5afb84007d3ce7f224",
