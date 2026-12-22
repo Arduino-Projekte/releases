@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.25",
+  "package_version": "2.7.26",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Sequences",
@@ -2622,6 +2622,28 @@
     "Sicherung": "Backup",
     "Zurücksetzen": "Reset",
     "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Set switch-on, ramps, lock and force per output in its KNX tab.",
-    "Ausgang nicht gefunden.": "Output not found."
+    "Ausgang nicht gefunden.": "Output not found.",
+    "Hinweise zur Konfiguration: %u": "Configuration hints: %u",
+    "Weitere Hinweise: %u": "More hints: %u",
+    "Weiß ohne Stromwert": "White has no current value",
+    "Für Weiß sind 0 mA je LED eingetragen. Strombegrenzung und KNX-Stromwert zählen Weiß deshalb nicht mit. Der Wert steht im Datenblatt des LED-Streifens oder lässt sich mit dem Stromprofil messen.": "White is set to 0 mA per LED. The current limiter and the KNX current value therefore ignore white. The value is in the LED strip data sheet, or measure it with the current profile.",
+    "Stromwerte öffnen": "Open current values",
+    "Ausgang %u: Startszene %u ist ausgeschaltet": "Output %u: start scene %u is disabled",
+    "Ausgang %u: KNX-Einschaltszene %u ist ausgeschaltet": "Output %u: KNX switch-on scene %u is disabled",
+    "Eine ausgeschaltete Szene lässt sich nicht starten. Die Szene einschalten oder eine andere wählen.": "A disabled scene cannot be started. Enable the scene or choose another one.",
+    "Ausgang öffnen": "Open output",
+    "Szene %u: Sanft Ein dauert 0 s": "Scene %u: soft on lasts 0 s",
+    "Szene %u: Sanft Aus dauert 0 s": "Scene %u: soft off lasts 0 s",
+    "So hat die Einstellung keine Wirkung. Eine Dauer eintragen oder den Haken entfernen.": "The setting has no effect like this. Enter a duration or clear the check box.",
+    "Szene öffnen": "Open scene",
+    "Automatische Installation ohne automatische Prüfung": "Automatic installation without automatic check",
+    "Ohne automatische Prüfung findet der Controller keine neue Version und installiert deshalb nichts.": "Without the automatic check the controller finds no new version and therefore installs nothing.",
+    "Updates öffnen": "Open updates",
+    "Szene %u und Szene %u heißen gleich": "Scene %u and scene %u have the same name",
+    "Ausgang %u und Ausgang %u heißen gleich": "Output %u and output %u have the same name",
+    "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "In lists only the number tells them apart. Distinct names help.",
+    "DP %u = %u · %s": "DP %u = %u · %s",
+    "Szene vorgemerkt: Einschaltfreigabe aus": "Scene queued: switch-on not allowed",
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Starts only at the next switch-on. Open setting"
   }
 }

@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.25",
+  "package_version": "2.7.26",
   "translations": {
     "Steuerung": "Bediening",
     "Abläufe": "Verlopen",
@@ -2622,6 +2622,28 @@
     "Sicherung": "Back-up",
     "Zurücksetzen": "Resetten",
     "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Inschakelen, hellingen, blokkering en dwang stel je per uitgang in op het tabblad KNX in.",
-    "Ausgang nicht gefunden.": "Uitgang niet gevonden."
+    "Ausgang nicht gefunden.": "Uitgang niet gevonden.",
+    "Hinweise zur Konfiguration: %u": "Configuratietips: %u",
+    "Weitere Hinweise: %u": "Meer tips: %u",
+    "Weiß ohne Stromwert": "Wit zonder stroomwaarde",
+    "Für Weiß sind 0 mA je LED eingetragen. Strombegrenzung und KNX-Stromwert zählen Weiß deshalb nicht mit. Der Wert steht im Datenblatt des LED-Streifens oder lässt sich mit dem Stromprofil messen.": "Wit staat op 0 mA per LED. De stroombegrenzing en de KNX-stroomwaarde tellen wit daarom niet mee. De waarde staat in het gegevensblad van de ledstrip of is te meten met het stroomprofiel.",
+    "Stromwerte öffnen": "Stroomwaarden openen",
+    "Ausgang %u: Startszene %u ist ausgeschaltet": "Uitgang %u: startscène %u is uitgeschakeld",
+    "Ausgang %u: KNX-Einschaltszene %u ist ausgeschaltet": "Uitgang %u: KNX-inschakelscène %u is uitgeschakeld",
+    "Eine ausgeschaltete Szene lässt sich nicht starten. Die Szene einschalten oder eine andere wählen.": "Een uitgeschakelde scène kan niet starten. Schakel de scène in of kies een andere.",
+    "Ausgang öffnen": "Uitgang openen",
+    "Szene %u: Sanft Ein dauert 0 s": "Scène %u: zacht aan duurt 0 s",
+    "Szene %u: Sanft Aus dauert 0 s": "Scène %u: zacht uit duurt 0 s",
+    "So hat die Einstellung keine Wirkung. Eine Dauer eintragen oder den Haken entfernen.": "Zo heeft de instelling geen effect. Vul een duur in of haal het vinkje weg.",
+    "Szene öffnen": "Scène openen",
+    "Automatische Installation ohne automatische Prüfung": "Automatische installatie zonder automatische controle",
+    "Ohne automatische Prüfung findet der Controller keine neue Version und installiert deshalb nichts.": "Zonder automatische controle vindt de controller geen nieuwe versie en installeert dus niets.",
+    "Updates öffnen": "Updates openen",
+    "Szene %u und Szene %u heißen gleich": "Scène %u en scène %u hebben dezelfde naam",
+    "Ausgang %u und Ausgang %u heißen gleich": "Uitgang %u en uitgang %u hebben dezelfde naam",
+    "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "In lijsten verschillen ze alleen door het nummer. Eigen namen helpen.",
+    "DP %u = %u · %s": "DP %u = %u · %s",
+    "Szene vorgemerkt: Einschaltfreigabe aus": "Scène onthouden: inschakelen niet toegestaan",
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Start pas bij de volgende keer inschakelen. Instelling openen"
   }
 }

@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.256",
+      "bin": "knx-led-controller-16m-w_0.1.256.bin.gz",
+      "sha256": "5da0169fb44b173188b5e706437fae3d38b8aec655c12f382b3a6edfc8458017",
+      "date": "2026-12-22",
+      "note": "Hinweise zur Konfiguration auf der Startseite und der betroffenen Seite, mit Grund und Link. Abgelehnte Einstellungen nennen jetzt Ausgang oder Szene und den Grund"
+    },
+    {
       "version": "0.1.255",
       "bin": "knx-led-controller-16m-w_0.1.255.bin.gz",
       "sha256": "88f52202bfb69e1f6d09970966081ab037ccb6095e0b02598fa71ff24665d61a",
@@ -27,13 +34,6 @@
       "sha256": "5a91dfebf56ff47a0a09abf1276d2061be6ff40b00d1294932287ac27e8cc7d5",
       "date": "2026-12-19",
       "note": "Treppe ruckelt nicht mehr: Core 1 rechnet ein Bild zu Ende statt in der zweiten Takthaelfte auf Core 0 zu warten, Dauerlog schreibt ohne Rendersperre (ein Satz hielt alle Animationen 6,6 s an)"
-    },
-    {
-      "version": "0.1.250",
-      "bin": "knx-led-controller-16m-w_0.1.250.bin.gz",
-      "sha256": "0c90fe58b2560a94329522c4f323acc718c3ba50d44c658b42caec7027140bbf",
-      "date": "2026-12-18",
-      "note": "Wellenszene direkt nach Funkeln ohne Dunkelphase: Aufbau rollt auch ueber eine noch abschaltende Szene und ueber ein laufendes Ueberblenden, statt schlagartig schwarz zu werden"
     }
   ]
 }

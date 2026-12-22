@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.25",
+  "package_version": "2.7.26",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Secuencias",
@@ -2622,6 +2622,28 @@
     "Sicherung": "Copia de seguridad",
     "Zurücksetzen": "Restablecer",
     "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Encendido, rampas, bloqueo y forzado se ajustan en la pestaña KNX de cada salida.",
-    "Ausgang nicht gefunden.": "Salida no encontrada."
+    "Ausgang nicht gefunden.": "Salida no encontrada.",
+    "Hinweise zur Konfiguration: %u": "Avisos de configuración: %u",
+    "Weitere Hinweise: %u": "Más avisos: %u",
+    "Weiß ohne Stromwert": "Blanco sin valor de corriente",
+    "Für Weiß sind 0 mA je LED eingetragen. Strombegrenzung und KNX-Stromwert zählen Weiß deshalb nicht mit. Der Wert steht im Datenblatt des LED-Streifens oder lässt sich mit dem Stromprofil messen.": "El blanco está en 0 mA por LED. Por eso el límite de corriente y el valor KNX no cuentan el blanco. El valor figura en la ficha técnica de la tira LED o se mide con el perfil de corriente.",
+    "Stromwerte öffnen": "Abrir valores de corriente",
+    "Ausgang %u: Startszene %u ist ausgeschaltet": "Salida %u: la escena de inicio %u está desactivada",
+    "Ausgang %u: KNX-Einschaltszene %u ist ausgeschaltet": "Salida %u: la escena de encendido KNX %u está desactivada",
+    "Eine ausgeschaltete Szene lässt sich nicht starten. Die Szene einschalten oder eine andere wählen.": "Una escena desactivada no se puede iniciar. Active la escena o elija otra.",
+    "Ausgang öffnen": "Abrir salida",
+    "Szene %u: Sanft Ein dauert 0 s": "Escena %u: el encendido suave dura 0 s",
+    "Szene %u: Sanft Aus dauert 0 s": "Escena %u: el apagado suave dura 0 s",
+    "So hat die Einstellung keine Wirkung. Eine Dauer eintragen oder den Haken entfernen.": "Así el ajuste no tiene efecto. Introduzca una duración o quite la marca.",
+    "Szene öffnen": "Abrir escena",
+    "Automatische Installation ohne automatische Prüfung": "Instalación automática sin comprobación automática",
+    "Ohne automatische Prüfung findet der Controller keine neue Version und installiert deshalb nichts.": "Sin la comprobación automática, el controlador no encuentra versiones nuevas y no instala nada.",
+    "Updates öffnen": "Abrir actualizaciones",
+    "Szene %u und Szene %u heißen gleich": "La escena %u y la escena %u se llaman igual",
+    "Ausgang %u und Ausgang %u heißen gleich": "La salida %u y la salida %u se llaman igual",
+    "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "En las listas solo se distinguen por el número. Conviene usar nombres propios.",
+    "DP %u = %u · %s": "DP %u = %u · %s",
+    "Szene vorgemerkt: Einschaltfreigabe aus": "Escena reservada: encendido no permitido",
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Se inicia en el próximo encendido. Abrir ajuste"
   }
 }

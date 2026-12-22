@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.25",
+  "package_version": "2.7.26",
   "translations": {
     "Steuerung": "Controllo",
     "Abläufe": "Sequenze",
@@ -2622,6 +2622,28 @@
     "Sicherung": "Backup",
     "Zurücksetzen": "Ripristino",
     "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Accensione, rampe, blocco e forzatura si impostano nella scheda KNX di ogni uscita.",
-    "Ausgang nicht gefunden.": "Uscita non trovata."
+    "Ausgang nicht gefunden.": "Uscita non trovata.",
+    "Hinweise zur Konfiguration: %u": "Avvisi sulla configurazione: %u",
+    "Weitere Hinweise: %u": "Altri avvisi: %u",
+    "Weiß ohne Stromwert": "Bianco senza valore di corrente",
+    "Für Weiß sind 0 mA je LED eingetragen. Strombegrenzung und KNX-Stromwert zählen Weiß deshalb nicht mit. Der Wert steht im Datenblatt des LED-Streifens oder lässt sich mit dem Stromprofil messen.": "Il bianco è impostato a 0 mA per LED. Il limite di corrente e il valore KNX quindi ignorano il bianco. Il valore è nella scheda tecnica della striscia LED o si misura con il profilo di corrente.",
+    "Stromwerte öffnen": "Apri valori di corrente",
+    "Ausgang %u: Startszene %u ist ausgeschaltet": "Uscita %u: la scena iniziale %u è disattivata",
+    "Ausgang %u: KNX-Einschaltszene %u ist ausgeschaltet": "Uscita %u: la scena di accensione KNX %u è disattivata",
+    "Eine ausgeschaltete Szene lässt sich nicht starten. Die Szene einschalten oder eine andere wählen.": "Una scena disattivata non può essere avviata. Attivare la scena o sceglierne un'altra.",
+    "Ausgang öffnen": "Apri uscita",
+    "Szene %u: Sanft Ein dauert 0 s": "Scena %u: l'accensione graduale dura 0 s",
+    "Szene %u: Sanft Aus dauert 0 s": "Scena %u: lo spegnimento graduale dura 0 s",
+    "So hat die Einstellung keine Wirkung. Eine Dauer eintragen oder den Haken entfernen.": "Così l'impostazione non ha effetto. Inserire una durata o togliere la spunta.",
+    "Szene öffnen": "Apri scena",
+    "Automatische Installation ohne automatische Prüfung": "Installazione automatica senza controllo automatico",
+    "Ohne automatische Prüfung findet der Controller keine neue Version und installiert deshalb nichts.": "Senza controllo automatico il controller non trova nuove versioni e quindi non installa nulla.",
+    "Updates öffnen": "Apri aggiornamenti",
+    "Szene %u und Szene %u heißen gleich": "La scena %u e la scena %u hanno lo stesso nome",
+    "Ausgang %u und Ausgang %u heißen gleich": "L'uscita %u e l'uscita %u hanno lo stesso nome",
+    "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "Negli elenchi si distinguono solo dal numero. Nomi diversi aiutano.",
+    "DP %u = %u · %s": "DP %u = %u · %s",
+    "Szene vorgemerkt: Einschaltfreigabe aus": "Scena in attesa: accensione non consentita",
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Si avvia solo alla prossima accensione. Apri impostazione"
   }
 }

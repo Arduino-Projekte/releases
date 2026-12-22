@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.25",
+  "package_version": "2.7.26",
   "translations": {
     "Steuerung": "Commande",
     "Abläufe": "Séquences",
@@ -2622,6 +2622,28 @@
     "Sicherung": "Sauvegarde",
     "Zurücksetzen": "Réinit.",
     "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Réglages par sortie: onglet KNX.",
-    "Ausgang nicht gefunden.": "Sortie introuvable."
+    "Ausgang nicht gefunden.": "Sortie introuvable.",
+    "Hinweise zur Konfiguration: %u": "Remarques sur la configuration : %u",
+    "Weitere Hinweise: %u": "Autres remarques : %u",
+    "Weiß ohne Stromwert": "Blanc sans valeur de courant",
+    "Für Weiß sind 0 mA je LED eingetragen. Strombegrenzung und KNX-Stromwert zählen Weiß deshalb nicht mit. Der Wert steht im Datenblatt des LED-Streifens oder lässt sich mit dem Stromprofil messen.": "Le blanc est réglé sur 0 mA par LED. La limitation de courant et la valeur KNX ignorent donc le blanc. La valeur figure dans la fiche technique du ruban LED ou se mesure avec le profil de courant.",
+    "Stromwerte öffnen": "Ouvrir les valeurs de courant",
+    "Ausgang %u: Startszene %u ist ausgeschaltet": "Sortie %u : la scène de démarrage %u est désactivée",
+    "Ausgang %u: KNX-Einschaltszene %u ist ausgeschaltet": "Sortie %u : la scène d'allumage KNX %u est désactivée",
+    "Eine ausgeschaltete Szene lässt sich nicht starten. Die Szene einschalten oder eine andere wählen.": "Une scène désactivée ne peut pas démarrer. Activer la scène ou en choisir une autre.",
+    "Ausgang öffnen": "Ouvrir la sortie",
+    "Szene %u: Sanft Ein dauert 0 s": "Scène %u : l'allumage doux dure 0 s",
+    "Szene %u: Sanft Aus dauert 0 s": "Scène %u : l'extinction douce dure 0 s",
+    "So hat die Einstellung keine Wirkung. Eine Dauer eintragen oder den Haken entfernen.": "Ainsi, le réglage n'a aucun effet. Saisir une durée ou décocher la case.",
+    "Szene öffnen": "Ouvrir la scène",
+    "Automatische Installation ohne automatische Prüfung": "Installation automatique sans vérification automatique",
+    "Ohne automatische Prüfung findet der Controller keine neue Version und installiert deshalb nichts.": "Sans vérification automatique, le contrôleur ne trouve aucune nouvelle version et n'installe donc rien.",
+    "Updates öffnen": "Ouvrir les mises à jour",
+    "Szene %u und Szene %u heißen gleich": "La scène %u et la scène %u portent le même nom",
+    "Ausgang %u und Ausgang %u heißen gleich": "La sortie %u et la sortie %u portent le même nom",
+    "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "Dans les listes, seul le numéro les distingue. Des noms distincts aident.",
+    "DP %u = %u · %s": "DP %u = %u · %s",
+    "Szene vorgemerkt: Einschaltfreigabe aus": "Scène mémorisée : allumage non autorisé",
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Démarre seulement au prochain allumage. Ouvrir le réglage"
   }
 }

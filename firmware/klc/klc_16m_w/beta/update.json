@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.255.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.256.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.255",
-  "bin": "knx-led-controller-16m-w_0.1.255.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.255.bin.gz",
-  "sha256": "88f52202bfb69e1f6d09970966081ab037ccb6095e0b02598fa71ff24665d61a",
-  "message": "Letzter KNX-Zustand im eigenen Flashring statt als Datei: ein Satz unter 1 ms statt rund 360 ms Stillstand. W5500 filtert fremde Pakete, Diagnose benennt jeden Schreiber und misst die Netzwerkzeit",
+  "version": "0.1.256",
+  "bin": "knx-led-controller-16m-w_0.1.256.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.256.bin.gz",
+  "sha256": "5da0169fb44b173188b5e706437fae3d38b8aec655c12f382b3a6edfc8458017",
+  "message": "Hinweise zur Konfiguration auf der Startseite und der betroffenen Seite, mit Grund und Link. Abgelehnte Einstellungen nennen jetzt Ausgang oder Szene und den Grund",
   "http_code": 200
 }

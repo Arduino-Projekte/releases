@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.25",
+  "package_version": "2.7.26",
   "translations": {
     "Steuerung": "Sterowanie",
     "Abläufe": "Sekwencje",
@@ -2622,6 +2622,28 @@
     "Sicherung": "Kopia zapasowa",
     "Zurücksetzen": "Resetowanie",
     "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Włączanie, rampy, blokadę i wymuszenie ustawisz w zakładce KNX danego wyjścia.",
-    "Ausgang nicht gefunden.": "Nie znaleziono wyjścia."
+    "Ausgang nicht gefunden.": "Nie znaleziono wyjścia.",
+    "Hinweise zur Konfiguration: %u": "Wskazówki dotyczące konfiguracji: %u",
+    "Weitere Hinweise: %u": "Dalsze wskazówki: %u",
+    "Weiß ohne Stromwert": "Biały bez wartości prądu",
+    "Für Weiß sind 0 mA je LED eingetragen. Strombegrenzung und KNX-Stromwert zählen Weiß deshalb nicht mit. Der Wert steht im Datenblatt des LED-Streifens oder lässt sich mit dem Stromprofil messen.": "Dla bieli ustawiono 0 mA na LED. Ograniczenie prądu i wartość prądu KNX nie uwzględniają więc bieli. Wartość podaje karta katalogowa taśmy LED lub można ją zmierzyć profilem prądu.",
+    "Stromwerte öffnen": "Otwórz wartości prądu",
+    "Ausgang %u: Startszene %u ist ausgeschaltet": "Wyjście %u: scena startowa %u jest wyłączona",
+    "Ausgang %u: KNX-Einschaltszene %u ist ausgeschaltet": "Wyjście %u: scena włączania KNX %u jest wyłączona",
+    "Eine ausgeschaltete Szene lässt sich nicht starten. Die Szene einschalten oder eine andere wählen.": "Wyłączonej sceny nie można uruchomić. Włącz scenę lub wybierz inną.",
+    "Ausgang öffnen": "Otwórz wyjście",
+    "Szene %u: Sanft Ein dauert 0 s": "Scena %u: łagodne włączanie trwa 0 s",
+    "Szene %u: Sanft Aus dauert 0 s": "Scena %u: łagodne wyłączanie trwa 0 s",
+    "So hat die Einstellung keine Wirkung. Eine Dauer eintragen oder den Haken entfernen.": "W ten sposób ustawienie nie działa. Wpisz czas trwania lub usuń zaznaczenie.",
+    "Szene öffnen": "Otwórz scenę",
+    "Automatische Installation ohne automatische Prüfung": "Automatyczna instalacja bez automatycznego sprawdzania",
+    "Ohne automatische Prüfung findet der Controller keine neue Version und installiert deshalb nichts.": "Bez automatycznego sprawdzania sterownik nie znajdzie nowej wersji i niczego nie zainstaluje.",
+    "Updates öffnen": "Otwórz aktualizacje",
+    "Szene %u und Szene %u heißen gleich": "Scena %u i scena %u mają tę samą nazwę",
+    "Ausgang %u und Ausgang %u heißen gleich": "Wyjście %u i wyjście %u mają tę samą nazwę",
+    "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "Na listach różni je tylko numer. Pomogą odrębne nazwy.",
+    "DP %u = %u · %s": "DP %u = %u · %s",
+    "Szene vorgemerkt: Einschaltfreigabe aus": "Scena zapamiętana: włączanie niedozwolone",
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Uruchomi się dopiero przy następnym włączeniu. Otwórz ustawienie"
   }
 }

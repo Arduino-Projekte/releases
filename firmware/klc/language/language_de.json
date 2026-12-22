@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.25",
+  "package_version": "2.7.26",
   "translations": {
     "Steuerung": "Steuerung",
     "Abläufe": "Abläufe",
@@ -2622,6 +2622,28 @@
     "Sicherung": "Sicherung",
     "Zurücksetzen": "Zurücksetzen",
     "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.": "Einschalten, Rampen, Sperre und Zwang stellst du beim jeweiligen Ausgang im Reiter KNX ein.",
-    "Ausgang nicht gefunden.": "Ausgang nicht gefunden."
+    "Ausgang nicht gefunden.": "Ausgang nicht gefunden.",
+    "Hinweise zur Konfiguration: %u": "Hinweise zur Konfiguration: %u",
+    "Weitere Hinweise: %u": "Weitere Hinweise: %u",
+    "Weiß ohne Stromwert": "Weiß ohne Stromwert",
+    "Für Weiß sind 0 mA je LED eingetragen. Strombegrenzung und KNX-Stromwert zählen Weiß deshalb nicht mit. Der Wert steht im Datenblatt des LED-Streifens oder lässt sich mit dem Stromprofil messen.": "Für Weiß sind 0 mA je LED eingetragen. Strombegrenzung und KNX-Stromwert zählen Weiß deshalb nicht mit. Der Wert steht im Datenblatt des LED-Streifens oder lässt sich mit dem Stromprofil messen.",
+    "Stromwerte öffnen": "Stromwerte öffnen",
+    "Ausgang %u: Startszene %u ist ausgeschaltet": "Ausgang %u: Startszene %u ist ausgeschaltet",
+    "Ausgang %u: KNX-Einschaltszene %u ist ausgeschaltet": "Ausgang %u: KNX-Einschaltszene %u ist ausgeschaltet",
+    "Eine ausgeschaltete Szene lässt sich nicht starten. Die Szene einschalten oder eine andere wählen.": "Eine ausgeschaltete Szene lässt sich nicht starten. Die Szene einschalten oder eine andere wählen.",
+    "Ausgang öffnen": "Ausgang öffnen",
+    "Szene %u: Sanft Ein dauert 0 s": "Szene %u: Sanft Ein dauert 0 s",
+    "Szene %u: Sanft Aus dauert 0 s": "Szene %u: Sanft Aus dauert 0 s",
+    "So hat die Einstellung keine Wirkung. Eine Dauer eintragen oder den Haken entfernen.": "So hat die Einstellung keine Wirkung. Eine Dauer eintragen oder den Haken entfernen.",
+    "Szene öffnen": "Szene öffnen",
+    "Automatische Installation ohne automatische Prüfung": "Automatische Installation ohne automatische Prüfung",
+    "Ohne automatische Prüfung findet der Controller keine neue Version und installiert deshalb nichts.": "Ohne automatische Prüfung findet der Controller keine neue Version und installiert deshalb nichts.",
+    "Updates öffnen": "Updates öffnen",
+    "Szene %u und Szene %u heißen gleich": "Szene %u und Szene %u heißen gleich",
+    "Ausgang %u und Ausgang %u heißen gleich": "Ausgang %u und Ausgang %u heißen gleich",
+    "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.": "In Listen sind sie nur an der Nummer zu unterscheiden. Eigene Namen helfen.",
+    "DP %u = %u · %s": "DP %u = %u · %s",
+    "Szene vorgemerkt: Einschaltfreigabe aus": "Szene vorgemerkt: Einschaltfreigabe aus",
+    "Startet erst beim nächsten Einschalten. Einstellung öffnen": "Startet erst beim nächsten Einschalten. Einstellung öffnen"
   }
 }
