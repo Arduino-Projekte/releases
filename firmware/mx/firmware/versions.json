@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "version": "V2026.12.22.7",
+      "bin": "tresenwerk_V2026.12.22.7.bin",
+      "sha256": "240c384aab2005a6ecf53418c547d1eb3226116fdb908f2d6ef96ed0bb1082c5",
+      "size": 2963440,
+      "fs": "tresenwerk_V2026.12.22.7.littlefs.bin",
+      "fs_sha256": "db353a9a5f18cf1a82d3b2e10b034b07e68f3181663041379908cc581f0c4a91",
+      "date": "2026-12-22",
+      "note": "Garnitur mit Bildern in Kartenplaner, Rezepten und nach dem Mixen am Display, eigene Bilder möglich; Salz- und Zuckerrand kommt vor dem Mixen dran. Server-Umzug: ganzen Server mit einem Klick sichern und auf einem neuen Server einspielen, der Mixer übernimmt eine neue Server-Adresse von selbst. Kartenplaner: Abschnitte einklappen, Assistent für neue Karten. Mein Barschrank am Smartphone übersichtlicher. Flaschen-Scanner: größeres Kamerabild, ein Tipp weniger, kein Anmelde-Passwort mehr als API-Schlüssel. Online-Bewertungen auch bei Rezepten ohne Schrittfolge und bei ausgeblendeter Garnitur."
+    },
+    {
       "version": "V2026.12.22.1",
       "bin": "tresenwerk_V2026.12.22.1.bin",
       "sha256": "5c9abb88674a9780ce7cb29d428beb7386463aba782499bbcdc0438a4680d8cc",
