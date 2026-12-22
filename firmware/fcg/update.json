@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.88",
-  "file": "fcg_main_V0.21.88.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.88.bin",
+  "version": "V0.21.89",
+  "file": "fcg_main_V0.21.89.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.89.bin",
   "min_version": "V0.21.45",
-  "sha256": "435abf966b8c8ade57c37af065ed7efeb153063a0e334830c5bd9a1fb954fe76",
+  "sha256": "68efd7b61ecc9d8de19faeddf19324de3eecff0c42c9063f724c61ce4204e973",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEYCIQC+YS/WKISg7FEOIi+FNYI6oK1olDXBBf/4ndZvn9FbnAIhAKoM9nyAuB5msRt9yeg3h8M6IQghbM3tNRSgo90bhUyH",
-  "notes": "# FCG V0.21.88\n\n- Lernlauf: Die FCG Zentrale (ab 0.33.0) kann einen gelernten Impulswert mit dem Gateway-Admin-Login \u00fcbernehmen. Der angezeigte Z\u00e4hlerstand bleibt dabei gleich, kein Impuls geht verloren.\n- Neuer Schreibweg nur f\u00fcr den Impulswert (/api/counters/ppu/save). Er \u00e4ndert nichts, wenn der Impulswert inzwischen ein anderer ist oder gerade bef\u00fcllt wird."
+  "signature": "MEUCIC4/XGQkLRqO6wHR2H4cmyNfJm9c30IOwasdGW5AdEf9AiEA4Jun/7XouS0y+IlehfYekzrHieouBvh5HDFimj1lzKY=",
+  "notes": "# FCG V0.21.89\n\n- Z\u00e4hlung immer per Hardwarez\u00e4hler (PCNT). Die Interrupt-Z\u00e4hlung l\u00e4uft nur noch zum Vergleich mit. Nach dem Update einmal gegen den Referenzz\u00e4hler pr\u00fcfen.\n- Impulswert \u00e4ndern: Kann der Z\u00e4hlerstand nicht beibehalten werden, meldet das Gateway jetzt einen Fehler und stellt den alten Impulswert wieder her.\n- Neues Men\u00fc: Betrieb, Einrichten, Wartung, Diagnose. Neustart, Messdaten zur\u00fccksetzen und Werkseinstellungen stehen gesammelt unter Wartung \u203a Neustart und Zur\u00fccksetzen. Hilfe oben rechts.\n- Schnittstellen-Seite mit Sprungleisten CAN, RS485 und Modbus TCP.\n- F\u00fcr die FCG Zentrale ab 0.37.0: Uhrzeit, Startgrund und belegte Netzwerk-Sockets in /api/health."
 }
