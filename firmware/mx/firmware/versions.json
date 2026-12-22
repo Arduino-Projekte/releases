@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "version": "V2026.12.22.10",
+      "bin": "tresenwerk_V2026.12.22.10.bin",
+      "sha256": "fd31dd3936969e5e5bb8e689992a293042053a686e62f70c6960554ce7eada2d",
+      "size": 2963936,
+      "fs": "tresenwerk_V2026.12.22.10.littlefs.bin",
+      "fs_sha256": "0d9a695eaec74ffc560b3ddd0589538d75e4ae3a176c4ca6f6ab1f82c9456ce1",
+      "date": "2026-12-22",
+      "note": "Weboberfläche: Abschnitte lassen sich auf allen Seiten einklappen, einzeln oder alle auf einmal; der Browser merkt es sich je Seite. Kartenplaner: Partykarte bei Auswahl nach Cocktails und nach Zutaten gleich, mit Zahlen zu mixbar und alkoholfrei; gewählte und weitere mixbare Cocktails getrennt. Trinkspruch und Lebensweisheit stehen nach dem Mixen jetzt gut sichtbar oben, nach jedem Cocktail andere, ohne Wiederholung hintereinander. Garnitur mit Bildern in Kartenplaner, Rezepten und nach dem Mixen am Display, eigene Bilder möglich; Salz- und Zuckerrand kommt vor dem Mixen dran. Server-Umzug: ganzen Server mit einem Klick sichern und auf einem neuen Server einspielen, der Mixer übernimmt eine neue Server-Adresse von selbst. Kartenplaner: Abschnitte einklappen, Assistent für neue Karten. Mein Barschrank am Smartphone übersichtlicher. Flaschen-Scanner: größeres Kamerabild, ein Tipp weniger, kein Anmelde-Passwort mehr als API-Schlüssel. Online-Bewertungen auch bei Rezepten ohne Schrittfolge und bei ausgeblendeter Garnitur."
+    },
+    {
       "version": "V2026.12.22.7",
       "bin": "tresenwerk_V2026.12.22.7.bin",
       "sha256": "240c384aab2005a6ecf53418c547d1eb3226116fdb908f2d6ef96ed0bb1082c5",
