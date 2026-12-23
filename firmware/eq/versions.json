@@ -34,13 +34,6 @@
             "sha256": "01b9db4cb46290f9d81d26afe2473febe2eef0a4e976ba5c006486fbbd2ab626",
             "date": "2026-12-02",
             "note": "Weiche Ueberblendung bei Start und Ende von Animationen, Moduswechsel und Uhr an/aus; Wisch-Animationen blenden jede LED weich ein; letzter Punkt von AnimationX 2/4 wird wieder gezeigt; praeziser Sekundenzeiger und Pendel ohne Helligkeitspulsieren; harter Sekundenzeiger tickt genau zur Sekunde; Minutenzeiger springt nicht mehr 30 s zu frueh; Sekundenzeiger im Verbrauchsmodus mit 50 fps; WLAN-Symbol atmet gleichmaessig; Web-Vorschau laeuft fluessig und ohne Sekundenspruenge; neu: weiche Zwischenstufen (Dithering) bei geringer Helligkeit, schaltbar in der Weboberflaeche und per MQTT"
-        },
-        {
-            "version": "V2.26.11.28.1",
-            "bin": "equinox-clock_V2.26.11.28.1.bin",
-            "sha256": "a140fe27aae6df47bdb9d6fb98900d85439dc96d71bb22e9f5ffef75fc810c95",
-            "date": "2026-11-28",
-            "note": "Weiche Ueberblendung bei Start und Ende von Animationen, Moduswechsel und Uhr an/aus; Wisch-Animationen blenden jede LED weich ein; letzter Punkt von AnimationX 2/4 wird wieder gezeigt; praeziser Sekundenzeiger und Pendel ohne Helligkeitspulsieren; harter Sekundenzeiger tickt genau zur Sekunde; Minutenzeiger springt nicht mehr 30 s zu frueh; Sekundenzeiger im Verbrauchsmodus mit 50 fps; WLAN-Symbol atmet gleichmaessig; Web-Vorschau laeuft fluessig und ohne Sekundenspruenge; neu: weiche Zwischenstufen (Dithering) bei geringer Helligkeit, schaltbar in der Weboberflaeche und per MQTT"
         }
     ]
 }
