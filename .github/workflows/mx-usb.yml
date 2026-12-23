@@ -1,0 +1,48 @@
+name: Cocktailmixer USB-Pakete bereinigen
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'firmware/mx/firmware/tresenwerk_V*_usb.zip'
+      - '.github/workflows/mx-usb.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: firmware/mx/firmware
+      - name: Drei USB-Pakete behalten
+        shell: python
+        run: |
+          import json, re
+          from pathlib import Path
+          
+          root = Path("firmware/mx/firmware")
+          current = json.loads((root / "update.json").read_text())["version"]
+          items = json.loads((root / "versions.json").read_text())["items"]
+          versions = [item["version"] for item in items[:3]]
+          if len(set(versions)) != 3 or versions[0] != current:
+              raise SystemExit("Unvollstaendige oder widerspruechliche Versionsliste")
+          pattern = re.compile(r"tresenwerk_V(\d+\.\d+\.\d+\.\d+)_usb\.zip")
+          keep = {f"tresenwerk_{v}_usb.zip" for v in versions}
+          if not all(pattern.fullmatch(n) and (root / n).is_file() for n in keep):
+              raise SystemExit("Aktuelle USB-Pakete fehlen")
+          for path in root.glob("tresenwerk_V*_usb.zip"):
+              match = pattern.fullmatch(path.name)
+              if match and path.name not in keep:
+                  if tuple(map(int, match[1].split("."))) >= tuple(map(int, current[1:].split("."))):
+                      raise SystemExit("Unerwartete neuere Version")
+                  path.unlink()
+      - name: Bereinigung speichern
+        run: |
+          git add -u -- 'firmware/mx/firmware/tresenwerk_V*_usb.zip'
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Cocktailmixer: alte USB-Pakete entfernen'
+          git push origin HEAD:main
