@@ -1,16 +1,16 @@
 {
     "items": [
         {
+            "version": "V4.26.12.24.1",
+            "bin": "word-clock-IV_V4.26.12.24.1.bin",
+            "sha256": "6194ef80b05b5bf2d7af68b5c9cf1df28a9cf7e0bb9948acf6b8b983bde02043",
+            "date": "2026-12-24",
+            "note": "Optionaler CO2-Sensor SCD41 (I2C D4/D5): eigene Seite, Timer-Aktion CO2, Home-Assistant-Sensoren, Temperatur innen vom Sensor"
+        },
+        {
             "version": "V4.26.12.19.2",
             "bin": "word-clock-IV_V4.26.12.19.2.bin",
             "sha256": "00f300c63b9cda5fc60d6b6d03b7fd1fcc450b4017eb2a41378934c6ed3ef099",
-            "date": "2026-12-19",
-            "note": "Oberflaeche aufgeraeumt (LED-Aufbau, Helligkeit, Einstellungen), Matrix-Regen wie im Film, Timer-Seite merkt Scrollposition, Clock-Modus-Schalter wirken"
-        },
-        {
-            "version": "V4.26.12.19.1",
-            "bin": "word-clock-IV_V4.26.12.19.1.bin",
-            "sha256": "03b49eb6cac0b6661317f242524110d2aec5d4a3a6e56e889aac3cd6682202ee",
             "date": "2026-12-19",
             "note": "Oberflaeche aufgeraeumt (LED-Aufbau, Helligkeit, Einstellungen), Matrix-Regen wie im Film, Timer-Seite merkt Scrollposition, Clock-Modus-Schalter wirken"
         },
