@@ -1,0 +1,58 @@
+name: KNX-LED-Controller Firmware bereinigen
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'firmware/klc/klc_16m*/**'
+      - '.github/workflows/klc-retention.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: firmware/klc
+      - name: Je Variante und Kanal fuenf Versionen behalten
+        shell: python
+        run: |
+          import json, re
+          from pathlib import Path
+          
+          for variant, prefix in [('klc_16m', 'knx-led-controller-16m_'), ('klc_16m_w', 'knx-led-controller-16m-w_')]:
+              for channel in ['stable', 'beta']:
+                  folder = Path('firmware/klc') / variant / channel
+                  manifest = folder / 'versions.json'
+                  data = json.loads(manifest.read_text())
+                  items = data['items']
+                  update = json.loads((folder / 'update.json').read_text())
+                  limit = 5
+                  keep = items[:limit]
+                  names = {item['bin'] for item in keep}
+                  pattern = re.compile(re.escape(prefix) + r'(\d+\.\d+\.\d+)\.bin(?:\.gz)?')
+                  def key(version):
+                      return tuple(map(int, version.split('.')))
+                  if not keep or keep[0]['bin'] != update['bin'] or keep[0]['version'] != update['version']:
+                      raise SystemExit('Update und Versionsliste widersprechen sich')
+                  for item in keep:
+                      match = pattern.fullmatch(item['bin'])
+                      if not match or match[1] != item['version'] or not (folder / item['bin']).is_file():
+                          raise SystemExit('Ungueltige Firmwareliste')
+                  if len(items) > limit:
+                      data['items'] = keep
+                      manifest.write_text(json.dumps(data, ensure_ascii=False, indent=2) + '\n')
+                  for path in folder.iterdir():
+                      match = pattern.fullmatch(path.name)
+                      if match and path.name not in names and key(match[1]) < key(update['version']):
+                          path.unlink()
+      - name: Bereinigung speichern
+        run: |
+          git add -u -- firmware/klc/klc_16m firmware/klc/klc_16m_w
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'KNX-LED-Controller: alte Firmware entfernen'
+          git push origin HEAD:main
