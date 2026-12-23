@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.259.bin.gz",
+  "url": "knx-led-controller-16m_0.1.260.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.259",
-  "bin": "knx-led-controller-16m_0.1.259.bin.gz",
-  "file": "knx-led-controller-16m_0.1.259.bin.gz",
-  "sha256": "7331a407e88313b6314a15c2eea4df75f992b775533e50d9db6559bc68e7e243",
-  "message": "Szene speichern haelt laufende Animationen nicht mehr an: Sie gilt sofort und wird dauerhaft gesichert, sobald die LEDs ruhig sind",
+  "version": "0.1.260",
+  "bin": "knx-led-controller-16m_0.1.260.bin.gz",
+  "file": "knx-led-controller-16m_0.1.260.bin.gz",
+  "sha256": "d9350f22ee04f1a6ddbe9c7631b961598805bd4bf84ecaccf64a9afd28ca116f",
+  "message": "Szeneneditor nennt den Grund, warum ein Feld fehlt, und meldet Farben fuer Aufbau oder Abschalten, die nie gezeigt werden",
   "http_code": 200
 }

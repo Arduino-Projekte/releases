@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.260",
+      "bin": "knx-led-controller-16m_0.1.260.bin.gz",
+      "sha256": "d9350f22ee04f1a6ddbe9c7631b961598805bd4bf84ecaccf64a9afd28ca116f",
+      "date": "2026-12-23",
+      "note": "Szeneneditor nennt den Grund, warum ein Feld fehlt, und meldet Farben fuer Aufbau oder Abschalten, die nie gezeigt werden"
+    },
+    {
       "version": "0.1.259",
       "bin": "knx-led-controller-16m_0.1.259.bin.gz",
       "sha256": "7331a407e88313b6314a15c2eea4df75f992b775533e50d9db6559bc68e7e243",
@@ -27,13 +34,6 @@
       "sha256": "0d11282632ba0030d860f9bc5e89b9a1970787d8a1b98f5af4401be67daabdb3",
       "date": "2026-12-22",
       "note": "Hinweise zur Konfiguration auf der Startseite und der betroffenen Seite, mit Grund und Link. Abgelehnte Einstellungen nennen jetzt Ausgang oder Szene und den Grund"
-    },
-    {
-      "version": "0.1.255",
-      "bin": "knx-led-controller-16m_0.1.255.bin.gz",
-      "sha256": "409bd28fe799b0a6dbeee32b5b13032fbc8b8e39024acda1c79052a84beab86a",
-      "date": "2026-12-22",
-      "note": "Letzter KNX-Zustand im eigenen Flashring statt als Datei: ein Satz unter 1 ms statt rund 360 ms Stillstand. W5500 filtert fremde Pakete, Diagnose benennt jeden Schreiber und misst die Netzwerkzeit"
     }
   ]
 }
