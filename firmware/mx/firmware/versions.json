@@ -1,6 +1,16 @@
 {
   "items": [
     {
+      "version": "V2026.12.23.3",
+      "bin": "tresenwerk_V2026.12.23.3.bin",
+      "sha256": "111e025d125b028fb508e959574249f0ef9ec308aed0e066990044ef5eb62ce4",
+      "size": 2992400,
+      "fs": "tresenwerk_V2026.12.23.3.littlefs.bin",
+      "fs_sha256": "10a52b887a5b3ca27e95447a4cf2b95c840bf99a6d02d20f8b186279aaeb626a",
+      "date": "2026-12-23",
+      "note": "Neu: Ist beim Mixen eine Flasche leer, lässt sich der Drink ohne diese Zutat fertig mixen. Er ist dann deutlich gekennzeichnet, auch beim Gast. Rezepte mit der leeren Flasche sind gesperrt, bis der Tausch am Warndreieck oben bestätigt ist. Neu: Ein Bestand statt zwei. Am Host legt der Knopf Zusammenlegen den Barschrank eines Mixers mit Mein Barschrank zusammen: Flaschen, Füllstände und Preise ziehen um, die Pumpen bleiben belegt, Party und Einkaufslisten bleiben. Danach zeigen beide Seiten dieselben Flaschen. Fehlendes aus dem Einkauf kommt mit einem Tipp auf die eigene Einkaufsliste. Neu: Pumpenseite am Display und im Web sammelt Entlüften, Selbsttest, Reinigen und die Bestückungsliste vom Kartenplaner; System ist in Reiter gegliedert, das Menü ist kürzer und am Handy hinter einem Knopf. Am Host: Flasche prüfen (Code scannen, richtige Pumpe oder nicht), QR-Aufkleber je Schlauch, beim Wählen eines erreichbaren Mixers gleich live, Synchronisieren hat eindeutige Änderungen vorausgewählt. Partyseite: Vorab-Check, ob Waage, Flaschen, Schläuche, Menükarte und Host bereit sind. Das Fertig-Fenster bleibt auch im Browser 3 Minuten stehen, der Salzrand kommt auch im Modus Schnell. Vorher: Schläuche entlüften auf der Seite Pumpen, am Display und im Web. Alle Pumpen laufen nacheinander, die Waage stoppt jede, sobald etwas im Glas ankommt; die Höchstzeit je Pumpe ist einstellbar, die gemessene Füllzeit merkt sich der Mixer. Pumpenseite: klarere Texte in der Auswahl, Flasche neu heißt am Display wie im Web, doppelte Reinigungsknöpfe entfernt. Der Not-Aus im Web verdeckt keine Knöpfe mehr. Server: neue Seite Wer ist online für Admin und Besitzer, mit Party und Abgleich je Mixer; Admin kann alle Eingeloggten vor einem Update vorwarnen. Weboberfläche: Abschnitte lassen sich auf allen Seiten einklappen, einzeln oder alle auf einmal; der Browser merkt es sich je Seite. Kartenplaner: Partykarte bei Auswahl nach Cocktails und nach Zutaten gleich, mit Zahlen zu mixbar und alkoholfrei; gewählte und weitere mixbare Cocktails getrennt. Trinkspruch und Lebensweisheit stehen nach dem Mixen jetzt gut sichtbar oben, nach jedem Cocktail andere, ohne Wiederholung hintereinander. Garnitur mit Bildern in Kartenplaner, Rezepten und nach dem Mixen am Display, eigene Bilder möglich; Salz- und Zuckerrand kommt vor dem Mixen dran. Server-Umzug: ganzen Server mit einem Klick sichern und auf einem neuen Server einspielen, der Mixer übernimmt eine neue Server-Adresse von selbst. Kartenplaner: Abschnitte einklappen, Assistent für neue Karten. Mein Barschrank am Smartphone übersichtlicher. Flaschen-Scanner: größeres Kamerabild, ein Tipp weniger, kein Anmelde-Passwort mehr als API-Schlüssel. Online-Bewertungen auch bei Rezepten ohne Schrittfolge und bei ausgeblendeter Garnitur."
+    },
+    {
       "version": "V2026.12.23.2",
       "bin": "tresenwerk_V2026.12.23.2.bin",
       "sha256": "752d00e4aa97c5d99fcfb6e3c153d0b1ff7a7ba28e94f48b6608e6520f3b4c70",
