@@ -1,0 +1,58 @@
+name: Uhren-Firmware bereinigen
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'firmware/wc/**'
+      - 'firmware/mc/**'
+      - 'firmware/eq/**'
+      - '.github/workflows/clock-retention.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  cleanup:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            firmware/wc
+            firmware/eq
+            firmware/mc
+      - name: Fuenf Versionen je Uhr behalten
+        shell: python
+        run: |
+          import json, re
+          from pathlib import Path
+          
+          for project, prefix in [('wc', 'word-clock-IV'), ('eq', 'equinox-clock'), ('mc', 'moon-clock')]:
+              folder = Path('firmware') / project
+              manifest = folder / 'versions.json'
+              data = json.loads(manifest.read_text())
+              update = json.loads((folder / 'update.json').read_text())
+              keep = data['items'][:5]
+              names = {item['bin'] for item in keep}
+              if not keep or keep[0]['bin'] != update['bin'] or keep[0]['version'] != update['version']:
+                  raise SystemExit('Update und Versionsliste widersprechen sich')
+              for item in keep:
+                  name = item['bin']
+                  if name != prefix + '_' + item['version'] + '.bin' or Path(name).name != name or not (folder / name).is_file():
+                      raise SystemExit('Ungueltige Firmwareliste')
+              if len(data['items']) > 5:
+                  data['items'] = keep
+                  manifest.write_text(json.dumps(data, ensure_ascii=False, indent=4) + '\n')
+              for path in folder.glob(prefix + '_V*.bin'):
+                  match = re.fullmatch(re.escape(prefix) + r'_V(\d+(?:\.\d+)+)\.bin', path.name)
+                  if match and path.name not in names:
+                      if tuple(map(int, match[1].split('.'))) < tuple(map(int, update['version'][1:].split('.'))):
+                          path.unlink()
+      - name: Bereinigung speichern
+        run: |
+          git add -u -- firmware/wc firmware/eq firmware/mc
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Uhren: alte Firmware entfernen'
+          git push origin HEAD:main
