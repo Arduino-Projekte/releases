@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V2.26.12.24.1",
+            "bin": "equinox-clock_V2.26.12.24.1.bin",
+            "sha256": "82c623610ab3cc7c621833beda4894f0118fe44462c7cc080a3d285adfb0e90f",
+            "date": "2026-12-24",
+            "note": "Fluessigere Anzeige: Regenbogen und Lauflicht laufen stufenlos statt in groben Schritten; Verbrauchsbalken, Zeiger und Spitzenmarke gleiten, die Warnung pulsiert weich; Speichern stoert kein LED-Bild mehr; Uhr-Einstellungen wechseln auf einmal; beim Update sind die LEDs ganz dunkel; die Update-Pruefung haelt Webseite, MQTT und Timer nicht mehr an"
+        },
+        {
             "version": "V2.26.12.7.1",
             "bin": "equinox-clock_V2.26.12.7.1.bin",
             "sha256": "5f26761b3612ae547b5087aa55e4d42d34ad94784180e76e64c0d77341f44dec",
@@ -27,13 +34,6 @@
             "sha256": "a140fe27aae6df47bdb9d6fb98900d85439dc96d71bb22e9f5ffef75fc810c95",
             "date": "2026-11-28",
             "note": "Weiche Ueberblendung bei Start und Ende von Animationen, Moduswechsel und Uhr an/aus; Wisch-Animationen blenden jede LED weich ein; letzter Punkt von AnimationX 2/4 wird wieder gezeigt; praeziser Sekundenzeiger und Pendel ohne Helligkeitspulsieren; harter Sekundenzeiger tickt genau zur Sekunde; Minutenzeiger springt nicht mehr 30 s zu frueh; Sekundenzeiger im Verbrauchsmodus mit 50 fps; WLAN-Symbol atmet gleichmaessig; Web-Vorschau laeuft fluessig und ohne Sekundenspruenge; neu: weiche Zwischenstufen (Dithering) bei geringer Helligkeit, schaltbar in der Weboberflaeche und per MQTT"
-        },
-        {
-            "version": "V2.26.11.21.4",
-            "bin": "equinox-clock_V2.26.11.21.4.bin",
-            "sha256": "82b4026de4342cef687123187155df828791ea58afc0d9e201dfa9fd96420659",
-            "date": "2026-11-22",
-            "note": "WLAN verbindet nach Abbruch neu; Uhr bleibt nach Online-Update an; Online-Update prueft Zertifikat und SHA-256; Neustart, Speichern und Update nur per POST; WLAN-Passwort nicht mehr im Export; Release-BIN per lokalem Upload moeglich; neuer Setup-AP-Schluessel equinoxclock bzw. liquidclock; Einstellungen in neuem Speicherformat (werden einmalig uebernommen); LED-Anzeige laeuft in eigenem Task ohne Ruckler durch Weboberflaeche; Helligkeit verlustfrei und mit weichem Uebergang; NTP-Abgleich ohne Zeitsprung; neu: MQTT-Anbindung fuer Home Assistant mit automatischer Erkennung (Uhr an/aus, Helligkeit, Nachtmodus, Modus, Sekundenzeiger, Animationen, Verbrauchswert, Status); ohne NTP nach Kaltstart zeigt die Uhr \"keine Zeit\" statt 1970; Zeitplan fuehrt alle Regeln einer Minute aus und holt Nachtmodus/Uhr-an/aus nach Neustart nach; Speichern der Zeitplan-Aktivierung loescht keine Regeln mehr; kurzzeitige Verbrauchsanzeige und Online-Update werden nicht mehr dauerhaft gespeichert; innerer Minutenzeiger im Verbrauchsmodus korrigiert; ungenutzter Code und alte WLAN-Speicher-API entfernt"
         }
     ]
 }
