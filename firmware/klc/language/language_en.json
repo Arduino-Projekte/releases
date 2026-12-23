@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.29",
+  "package_version": "2.7.30",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Sequences",
@@ -2667,6 +2667,7 @@
     "Bitte mit den Testfarben prüfen.": "Please check with the test colours.",
     "Ziel": "Target",
     "Name": "Name",
+    "Einstellungen gelten sofort. Dauerhaft gesichert werden sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Settings are active now. They are stored permanently once the LEDs are still, after 10 minutes at the latest.",
     "Szene gilt sofort. Dauerhaft gesichert wird sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Scene is active now. It is stored permanently once the LEDs are still, after 10 minutes at the latest.",
     "Start-Effekt-Dauer": "Start effect duration",
     "Aus-Effekt-Dauer": "Off effect duration",

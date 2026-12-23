@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.261",
+      "bin": "knx-led-controller-16m-w_0.1.261.bin.gz",
+      "sha256": "8be8ca062b8df8b5f14df2ff06dde4d223e6c8dab1a95087389e8be0314202f5",
+      "date": "2026-12-23",
+      "note": "Einstellungen und Ausgangsfolge speichern haelt laufende Animationen nicht mehr an; Standardwert fuer Weiss ist 10 mA je LED"
+    },
+    {
       "version": "0.1.260",
       "bin": "knx-led-controller-16m-w_0.1.260.bin.gz",
       "sha256": "00d186f2df304113c0e7f956458d695576f84ee6b32f1dc9ff3dd1204124d1c5",
@@ -27,13 +34,6 @@
       "sha256": "0e8b7ca570c1cee8578efaa41c62076b4b744f8dd6bfce300716284da8be382e",
       "date": "2026-12-22",
       "note": "Eigene Auswahl fuer Naechste Szene je Ausgang, Szenen fuer andere Raeume mit fester Helligkeit uebernehmen, LED-Chip traegt passende Farbreihenfolge ein"
-    },
-    {
-      "version": "0.1.256",
-      "bin": "knx-led-controller-16m-w_0.1.256.bin.gz",
-      "sha256": "5da0169fb44b173188b5e706437fae3d38b8aec655c12f382b3a6edfc8458017",
-      "date": "2026-12-22",
-      "note": "Hinweise zur Konfiguration auf der Startseite und der betroffenen Seite, mit Grund und Link. Abgelehnte Einstellungen nennen jetzt Ausgang oder Szene und den Grund"
     }
   ]
 }

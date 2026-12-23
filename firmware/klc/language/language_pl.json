@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.29",
+  "package_version": "2.7.30",
   "translations": {
     "Steuerung": "Sterowanie",
     "Abläufe": "Sekwencje",
@@ -2667,6 +2667,7 @@
     "Bitte mit den Testfarben prüfen.": "Sprawdź za pomocą kolorów testowych.",
     "Ziel": "Cel",
     "Name": "Nazwa",
+    "Einstellungen gelten sofort. Dauerhaft gesichert werden sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Ustawienia działają od razu. Zostaną zapisane na stałe, gdy diody LED będą w spoczynku, najpóźniej po 10 minutach.",
     "Szene gilt sofort. Dauerhaft gesichert wird sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Scena działa od razu. Zostanie zapisana na stałe, gdy diody LED będą w spoczynku, najpóźniej po 10 minutach.",
     "Start-Effekt-Dauer": "Czas efektu startowego",
     "Aus-Effekt-Dauer": "Czas efektu wyłączania",

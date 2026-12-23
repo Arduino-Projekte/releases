@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.260.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.261.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.260",
-  "bin": "knx-led-controller-16m-w_0.1.260.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.260.bin.gz",
-  "sha256": "00d186f2df304113c0e7f956458d695576f84ee6b32f1dc9ff3dd1204124d1c5",
-  "message": "Szeneneditor nennt den Grund, warum ein Feld fehlt, und meldet Farben fuer Aufbau oder Abschalten, die nie gezeigt werden",
+  "version": "0.1.261",
+  "bin": "knx-led-controller-16m-w_0.1.261.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.261.bin.gz",
+  "sha256": "8be8ca062b8df8b5f14df2ff06dde4d223e6c8dab1a95087389e8be0314202f5",
+  "message": "Einstellungen und Ausgangsfolge speichern haelt laufende Animationen nicht mehr an; Standardwert fuer Weiss ist 10 mA je LED",
   "http_code": 200
 }

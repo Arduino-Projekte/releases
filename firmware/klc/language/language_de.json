@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.29",
+  "package_version": "2.7.30",
   "translations": {
     "Steuerung": "Steuerung",
     "Abläufe": "Abläufe",
@@ -2667,6 +2667,7 @@
     "Bitte mit den Testfarben prüfen.": "Bitte mit den Testfarben prüfen.",
     "Ziel": "Ziel",
     "Name": "Name",
+    "Einstellungen gelten sofort. Dauerhaft gesichert werden sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Einstellungen gelten sofort. Dauerhaft gesichert werden sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.",
     "Szene gilt sofort. Dauerhaft gesichert wird sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Szene gilt sofort. Dauerhaft gesichert wird sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.",
     "Start-Effekt-Dauer": "Start-Effekt-Dauer",
     "Aus-Effekt-Dauer": "Aus-Effekt-Dauer",

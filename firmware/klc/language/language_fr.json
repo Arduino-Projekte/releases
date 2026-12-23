@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.29",
+  "package_version": "2.7.30",
   "translations": {
     "Steuerung": "Commande",
     "Abläufe": "Séquences",
@@ -2667,6 +2667,7 @@
     "Bitte mit den Testfarben prüfen.": "Veuillez vérifier avec les couleurs de test.",
     "Ziel": "Cible",
     "Name": "Nom",
+    "Einstellungen gelten sofort. Dauerhaft gesichert werden sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Les réglages sont actifs immédiatement. Ils sont enregistrés durablement dès que les LED sont au repos, au plus tard après 10 minutes.",
     "Szene gilt sofort. Dauerhaft gesichert wird sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "La scène est active immédiatement. Elle est enregistrée durablement dès que les LED sont au repos, au plus tard après 10 minutes.",
     "Start-Effekt-Dauer": "Durée de l’effet de début",
     "Aus-Effekt-Dauer": "Durée de l’effet de fin",

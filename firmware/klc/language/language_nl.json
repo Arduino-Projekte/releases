@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.29",
+  "package_version": "2.7.30",
   "translations": {
     "Steuerung": "Bediening",
     "Abläufe": "Verlopen",
@@ -2667,6 +2667,7 @@
     "Bitte mit den Testfarben prüfen.": "Controleer dit met de testkleuren.",
     "Ziel": "Doel",
     "Name": "Naam",
+    "Einstellungen gelten sofort. Dauerhaft gesichert werden sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Instellingen zijn direct actief. Ze worden permanent opgeslagen zodra de leds rustig zijn, uiterlijk na 10 minuten.",
     "Szene gilt sofort. Dauerhaft gesichert wird sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "De scène is direct actief. Ze wordt permanent opgeslagen zodra de leds rustig zijn, uiterlijk na 10 minuten.",
     "Start-Effekt-Dauer": "Duur starteffect",
     "Aus-Effekt-Dauer": "Duur uit-effect",

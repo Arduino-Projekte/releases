@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.29",
+  "package_version": "2.7.30",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Secuencias",
@@ -2667,6 +2667,7 @@
     "Bitte mit den Testfarben prüfen.": "Compruébelo con los colores de prueba.",
     "Ziel": "Destino",
     "Name": "Nombre",
+    "Einstellungen gelten sofort. Dauerhaft gesichert werden sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Los ajustes se aplican de inmediato. Se guardan de forma permanente cuando los LED están en reposo, como máximo tras 10 minutos.",
     "Szene gilt sofort. Dauerhaft gesichert wird sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "La escena se aplica de inmediato. Se guarda de forma permanente cuando los LED están en reposo, como máximo tras 10 minutos.",
     "Start-Effekt-Dauer": "Duración del efecto inicial",
     "Aus-Effekt-Dauer": "Duración del efecto final",
