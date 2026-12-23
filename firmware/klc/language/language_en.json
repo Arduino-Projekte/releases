@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.27",
+  "package_version": "2.7.28",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Sequences",
@@ -2666,6 +2666,7 @@
     "Eingetragen:": "Filled in:",
     "Bitte mit den Testfarben prüfen.": "Please check with the test colours.",
     "Ziel": "Target",
-    "Name": "Name"
+    "Name": "Name",
+    "Szene gilt sofort. Dauerhaft gesichert wird sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Scene is active now. It is stored permanently once the LEDs are still, after 10 minutes at the latest."
   }
 }

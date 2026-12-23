@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.258.bin.gz",
+  "url": "knx-led-controller-16m_0.1.259.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.258",
-  "bin": "knx-led-controller-16m_0.1.258.bin.gz",
-  "file": "knx-led-controller-16m_0.1.258.bin.gz",
-  "sha256": "95a4874ffc9841e239ba70dec92a43472ef94b3ba88339f542d516357a38fffa",
-  "message": "Code vereinfacht: Szenenwerte je Phase stehen in einer Tabelle, Formular, Backup und Pruefung nutzen dieselben Regeln",
+  "version": "0.1.259",
+  "bin": "knx-led-controller-16m_0.1.259.bin.gz",
+  "file": "knx-led-controller-16m_0.1.259.bin.gz",
+  "sha256": "7331a407e88313b6314a15c2eea4df75f992b775533e50d9db6559bc68e7e243",
+  "message": "Szene speichern haelt laufende Animationen nicht mehr an: Sie gilt sofort und wird dauerhaft gesichert, sobald die LEDs ruhig sind",
   "http_code": 200
 }

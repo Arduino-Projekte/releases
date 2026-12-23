@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.259",
+      "bin": "knx-led-controller-16m_0.1.259.bin.gz",
+      "sha256": "7331a407e88313b6314a15c2eea4df75f992b775533e50d9db6559bc68e7e243",
+      "date": "2026-12-23",
+      "note": "Szene speichern haelt laufende Animationen nicht mehr an: Sie gilt sofort und wird dauerhaft gesichert, sobald die LEDs ruhig sind"
+    },
+    {
       "version": "0.1.258",
       "bin": "knx-led-controller-16m_0.1.258.bin.gz",
       "sha256": "95a4874ffc9841e239ba70dec92a43472ef94b3ba88339f542d516357a38fffa",
@@ -27,13 +34,6 @@
       "sha256": "409bd28fe799b0a6dbeee32b5b13032fbc8b8e39024acda1c79052a84beab86a",
       "date": "2026-12-22",
       "note": "Letzter KNX-Zustand im eigenen Flashring statt als Datei: ein Satz unter 1 ms statt rund 360 ms Stillstand. W5500 filtert fremde Pakete, Diagnose benennt jeden Schreiber und misst die Netzwerkzeit"
-    },
-    {
-      "version": "0.1.254",
-      "bin": "knx-led-controller-16m_0.1.254.bin.gz",
-      "sha256": "acb79ae7a88cc662f4d0cb73f17fd95e88693fcdfcfdbf564e923aca09ef0b63",
-      "date": "2026-12-20",
-      "note": "Dauerlog im eigenen Flashring statt im Dateisystem: ein Eintrag ist eine Flashseite (unter 1 ms statt bis 227 ms), geloescht wird vorausschauend nur bei ruhigen LEDs. Alte Eintraege werden beim ersten Start uebernommen"
     }
   ]
 }

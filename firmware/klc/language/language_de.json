@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.27",
+  "package_version": "2.7.28",
   "translations": {
     "Steuerung": "Steuerung",
     "Abläufe": "Abläufe",
@@ -2666,6 +2666,7 @@
     "Eingetragen:": "Eingetragen:",
     "Bitte mit den Testfarben prüfen.": "Bitte mit den Testfarben prüfen.",
     "Ziel": "Ziel",
-    "Name": "Name"
+    "Name": "Name",
+    "Szene gilt sofort. Dauerhaft gesichert wird sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten.": "Szene gilt sofort. Dauerhaft gesichert wird sie, sobald die LEDs ruhig sind, spätestens nach 10 Minuten."
   }
 }
