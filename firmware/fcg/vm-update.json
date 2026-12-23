@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.36.0",
+  "version": "0.37.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.36.0-debian13-amd64-python313.tar.gz",
-  "sha256": "eb95f59c82b0b5c93cf9a351e4c03ad7086499a210c559c1b3a922f9391d246f",
+  "file": "FCG-Zentrale-0.37.0-debian13-amd64-python313.tar.gz",
+  "sha256": "563919d4bc2842e2cf8d68478a52b8da3059ac4eb32bdcc7dc36d29ed09c0b05",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Fl\u00fcssiger bei mehreren Nutzern: Seiten warten nicht mehr aufeinander, leichtere Statuszeile (Pause in Hintergrund-Tabs), Datenbank-Statistik, Admin-Aktionen und Sicherung halten den Server nicht mehr an.",
-    "en": "Smoother with several users: pages no longer wait for each other, lighter status bar (paused in background tabs), database statistics, admin actions and backups no longer stall the server."
+    "de": "Neues Men\u00fc in sechs Bereichen, Leser d\u00fcrfen auf Wunsch Z\u00e4hler ablesen, neue Warnungen (Gateway-Uhr, unerwartete Neustarts, Dauerfluss, Notadresse/WLAN, Sockets, Abgleich au\u00dferhalb der Toleranz), Lizenz-Frist sichtbar.",
+    "en": "New menu with six areas, readers may read meters on request, new alerts (gateway clock, unexpected restarts, continuous flow, fallback address/WLAN, sockets, calibration out of tolerance), licence grace period visible."
   },
-  "signature": "MEQCIADjV/Wijv6iQuCnfTeXc467DUVH6lQkI8vNEX797v+iAiBLAL1bMsofaWYMb1tfthELvpuYaPBbZ/l8OheNC/06gQ=="
+  "signature": "MEQCICFo/DjDxnI5viX9ktitZDAd1ZYL2g0vX5kvHPIQwIuaAiBua4cIlkYEoPGaWAyF+jGT4cMS0mEsD/vg+swXhHlD1A=="
 }

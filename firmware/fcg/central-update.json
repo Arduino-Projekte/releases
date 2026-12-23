@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.36.0",
+  "version": "0.37.0",
   "notes": {
-    "de": "Flüssiger bei mehreren Nutzern: Seiten warten nicht mehr aufeinander, leichtere Statuszeile (Pause in Hintergrund-Tabs), Datenbank-Statistik, Admin-Aktionen und Sicherung halten den Server nicht mehr an.",
-    "en": "Smoother with several users: pages no longer wait for each other, lighter status bar (paused in background tabs), database statistics, admin actions and backups no longer stall the server."
+    "de": "Neues Menü in sechs Bereichen, Leser dürfen auf Wunsch Zähler ablesen, neue Warnungen (Gateway-Uhr, unerwartete Neustarts, Dauerfluss, Notadresse/WLAN, Sockets, Abgleich außerhalb der Toleranz), Lizenz-Frist sichtbar.",
+    "en": "New menu with six areas, readers may read meters on request, new alerts (gateway clock, unexpected restarts, continuous flow, fallback address/WLAN, sockets, calibration out of tolerance), licence grace period visible."
   }
 }
