@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.263",
+      "bin": "knx-led-controller-16m_0.1.263.bin.gz",
+      "sha256": "7fa50ec3c30a855115bebc7c58cdef5c4f0b117d75b434175875bb40cdc9f831",
+      "date": "2026-12-24",
+      "note": "Netzwerkadresse kommt nach einem Neustart zuverlaessiger, Backup-Import laeuft ueberall ueber denselben Weg, neue Geraete starten im Stable-Kanal mit automatischer Installation"
+    },
+    {
       "version": "0.1.262",
       "bin": "knx-led-controller-16m_0.1.262.bin.gz",
       "sha256": "3870022ee119e040d60de0066da7c98e52713fe2bbad30e1ccd411fc076e81a4",
@@ -27,13 +34,6 @@
       "sha256": "7331a407e88313b6314a15c2eea4df75f992b775533e50d9db6559bc68e7e243",
       "date": "2026-12-23",
       "note": "Szene speichern haelt laufende Animationen nicht mehr an: Sie gilt sofort und wird dauerhaft gesichert, sobald die LEDs ruhig sind"
-    },
-    {
-      "version": "0.1.258",
-      "bin": "knx-led-controller-16m_0.1.258.bin.gz",
-      "sha256": "95a4874ffc9841e239ba70dec92a43472ef94b3ba88339f542d516357a38fffa",
-      "date": "2026-12-22",
-      "note": "Code vereinfacht: Szenenwerte je Phase stehen in einer Tabelle, Formular, Backup und Pruefung nutzen dieselben Regeln"
     }
   ]
 }

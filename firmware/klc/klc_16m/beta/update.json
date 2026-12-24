@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.262.bin.gz",
+  "url": "knx-led-controller-16m_0.1.263.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.262",
-  "bin": "knx-led-controller-16m_0.1.262.bin.gz",
-  "file": "knx-led-controller-16m_0.1.262.bin.gz",
-  "sha256": "3870022ee119e040d60de0066da7c98e52713fe2bbad30e1ccd411fc076e81a4",
-  "message": "Einstellungen pruefen und speichern laeuft neben der Animation, das Bild steht dabei nicht mehr kurz",
+  "version": "0.1.263",
+  "bin": "knx-led-controller-16m_0.1.263.bin.gz",
+  "file": "knx-led-controller-16m_0.1.263.bin.gz",
+  "sha256": "7fa50ec3c30a855115bebc7c58cdef5c4f0b117d75b434175875bb40cdc9f831",
+  "message": "Netzwerkadresse kommt nach einem Neustart zuverlaessiger, Backup-Import laeuft ueberall ueber denselben Weg, neue Geraete starten im Stable-Kanal mit automatischer Installation",
   "http_code": 200
 }
