@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.262",
+      "bin": "knx-led-controller-16m-w_0.1.262.bin.gz",
+      "sha256": "f45eb8151efa1ff8362847ee63c93a98ce4e38257c76e01252684d7007569b63",
+      "date": "2026-12-24",
+      "note": "Einstellungen pruefen und speichern laeuft neben der Animation, das Bild steht dabei nicht mehr kurz"
+    },
+    {
       "version": "0.1.261",
       "bin": "knx-led-controller-16m-w_0.1.261.bin.gz",
       "sha256": "8be8ca062b8df8b5f14df2ff06dde4d223e6c8dab1a95087389e8be0314202f5",
@@ -27,13 +34,6 @@
       "sha256": "5c85c73621135e82be0626fa86e4b0df6015241e28272f5592b05e53e485bb00",
       "date": "2026-12-22",
       "note": "Code vereinfacht: Szenenwerte je Phase stehen in einer Tabelle, Formular, Backup und Pruefung nutzen dieselben Regeln"
-    },
-    {
-      "version": "0.1.257",
-      "bin": "knx-led-controller-16m-w_0.1.257.bin.gz",
-      "sha256": "0e8b7ca570c1cee8578efaa41c62076b4b744f8dd6bfce300716284da8be382e",
-      "date": "2026-12-22",
-      "note": "Eigene Auswahl fuer Naechste Szene je Ausgang, Szenen fuer andere Raeume mit fester Helligkeit uebernehmen, LED-Chip traegt passende Farbreihenfolge ein"
     }
   ]
 }

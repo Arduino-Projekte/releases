@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.261.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.262.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.261",
-  "bin": "knx-led-controller-16m-w_0.1.261.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.261.bin.gz",
-  "sha256": "8be8ca062b8df8b5f14df2ff06dde4d223e6c8dab1a95087389e8be0314202f5",
-  "message": "Einstellungen und Ausgangsfolge speichern haelt laufende Animationen nicht mehr an; Standardwert fuer Weiss ist 10 mA je LED",
+  "version": "0.1.262",
+  "bin": "knx-led-controller-16m-w_0.1.262.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.262.bin.gz",
+  "sha256": "f45eb8151efa1ff8362847ee63c93a98ce4e38257c76e01252684d7007569b63",
+  "message": "Einstellungen pruefen und speichern laeuft neben der Animation, das Bild steht dabei nicht mehr kurz",
   "http_code": 200
 }
