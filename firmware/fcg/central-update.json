@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.37.0",
+  "version": "0.38.0",
   "notes": {
-    "de": "Neues Menü in sechs Bereichen, Leser dürfen auf Wunsch Zähler ablesen, neue Warnungen (Gateway-Uhr, unerwartete Neustarts, Dauerfluss, Notadresse/WLAN, Sockets, Abgleich außerhalb der Toleranz), Lizenz-Frist sichtbar.",
-    "en": "New menu with six areas, readers may read meters on request, new alerts (gateway clock, unexpected restarts, continuous flow, fallback address/WLAN, sockets, calibration out of tolerance), licence grace period visible."
+    "de": "Flüssiger: Export nach jeder Abholung nur noch für Geändertes, Auswertungsseiten vorberechnet, Übersicht und Hallenanzeige aktualisieren sich ohne Neuladen und zählen weich hoch. Neu auf der Startseite: „Zu erledigen“ mit Update-Assistent (Firmware freigeben und verteilen in einem Schritt). Fehler erscheinen direkt am Feld, Warnung bei Ablesung unter dem letzten Stand und bei großer Impulswert-Änderung. Enthält 0.37.1 (Warnungen Kontrollzählung und Hänger für Firmware V0.21.90).",
+    "en": "Smoother: export after each run only for what changed, analysis pages precomputed, overview and hall display update without reloading and count up smoothly. New on the start page: “To do” with update assistant (approve and distribute firmware in one step). Errors appear right at the field, warning for a reading below the last one and for a large pulse value change. Includes 0.37.1 (control count and stall alerts for firmware V0.21.90)."
   }
 }

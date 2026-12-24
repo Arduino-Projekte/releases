@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.37.0",
+  "version": "0.38.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.37.0-debian13-amd64-python313.tar.gz",
-  "sha256": "563919d4bc2842e2cf8d68478a52b8da3059ac4eb32bdcc7dc36d29ed09c0b05",
+  "file": "FCG-Zentrale-0.38.0-debian13-amd64-python313.tar.gz",
+  "sha256": "6a90509d9bc89b950eaf9a578aac53569edd117308133d30d71b1bd25ebef05e",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Neues Men\u00fc in sechs Bereichen, Leser d\u00fcrfen auf Wunsch Z\u00e4hler ablesen, neue Warnungen (Gateway-Uhr, unerwartete Neustarts, Dauerfluss, Notadresse/WLAN, Sockets, Abgleich au\u00dferhalb der Toleranz), Lizenz-Frist sichtbar.",
-    "en": "New menu with six areas, readers may read meters on request, new alerts (gateway clock, unexpected restarts, continuous flow, fallback address/WLAN, sockets, calibration out of tolerance), licence grace period visible."
+    "de": "Fl\u00fcssiger: Export nach jeder Abholung nur noch f\u00fcr Ge\u00e4ndertes, Auswertungsseiten vorberechnet, \u00dcbersicht und Hallenanzeige aktualisieren sich ohne Neuladen und z\u00e4hlen weich hoch. Neu auf der Startseite: \u201eZu erledigen\u201c mit Update-Assistent (Firmware freigeben und verteilen in einem Schritt). Fehler erscheinen direkt am Feld, Warnung bei Ablesung unter dem letzten Stand und bei gro\u00dfer Impulswert-\u00c4nderung. Enth\u00e4lt 0.37.1 (Warnungen Kontrollz\u00e4hlung und H\u00e4nger f\u00fcr Firmware V0.21.90).",
+    "en": "Smoother: export after each run only for what changed, analysis pages precomputed, overview and hall display update without reloading and count up smoothly. New on the start page: \u201cTo do\u201d with update assistant (approve and distribute firmware in one step). Errors appear right at the field, warning for a reading below the last one and for a large pulse value change. Includes 0.37.1 (control count and stall alerts for firmware V0.21.90)."
   },
-  "signature": "MEQCICFo/DjDxnI5viX9ktitZDAd1ZYL2g0vX5kvHPIQwIuaAiBua4cIlkYEoPGaWAyF+jGT4cMS0mEsD/vg+swXhHlD1A=="
+  "signature": "MEUCIQDldwbxknOINBcf0wH/4V0wV+N5Bvt7WAsLPtm4e7z1aAIgLldx5E6I8+2GzarT+4gwBVW47XNJ4fNiDKvcCQ8R53c="
 }
