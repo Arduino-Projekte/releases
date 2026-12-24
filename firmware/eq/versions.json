@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V2.26.12.24.3",
+            "bin": "equinox-clock_V2.26.12.24.3.bin",
+            "sha256": "5478b27d7c1b71d5800477101b97e4fdf7ae9ba15473fdc625df65ab50147741",
+            "date": "2026-12-24",
+            "note": "Einfacher bedienen: Hinweise direkt am Feld, Leiste fuer ungespeicherte Aenderungen, einfache oder vollstaendige Ansicht, Klartext statt Fehlercodes; Nachtmodus nach Uhrzeit; WLAN-Netze suchen und Grund bei Verbindungsfehlern; berechneter LED-Strom mit optionaler Grenze; Anzeigedauer des Verbrauchs wieder einstellbar"
+        },
+        {
             "version": "V2.26.12.24.2",
             "bin": "equinox-clock_V2.26.12.24.2.bin",
             "sha256": "39b57fa3767b11a0158ca82848ca4fefbc91b306e2ac72638baf5f63e7c2d853",
