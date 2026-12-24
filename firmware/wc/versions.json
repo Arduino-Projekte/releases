@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V4.26.12.24.2",
+            "bin": "word-clock-IV_V4.26.12.24.2.bin",
+            "sha256": "1d726215d3d463d38e4cf0345ba11bac8a3c2f78de26ffb8c1b07a006a51316f",
+            "date": "2026-12-24",
+            "note": "Animation laeuft jetzt unabhaengig: Web, Speichern, Wetter, Audio und MQTT halten das Bild nicht mehr an. Hinweise bei falschen Eingaben und bei Timern, die nichts bewirken. Kein Neustart mehr nach 5 min ohne WLAN"
+        },
+        {
             "version": "V4.26.12.24.1",
             "bin": "word-clock-IV_V4.26.12.24.1.bin",
             "sha256": "6194ef80b05b5bf2d7af68b5c9cf1df28a9cf7e0bb9948acf6b8b983bde02043",
