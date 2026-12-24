@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.89",
-  "file": "fcg_main_V0.21.89.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.89.bin",
+  "version": "V0.21.90",
+  "file": "fcg_main_V0.21.90.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.90.bin",
   "min_version": "V0.21.45",
-  "sha256": "68efd7b61ecc9d8de19faeddf19324de3eecff0c42c9063f724c61ce4204e973",
+  "sha256": "bff8864db401c72227a0e5f11dd403c34c4dd9cb2e2f160e26aec59cd90a0246",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEUCIC4/XGQkLRqO6wHR2H4cmyNfJm9c30IOwasdGW5AdEf9AiEA4Jun/7XouS0y+IlehfYekzrHieouBvh5HDFimj1lzKY=",
-  "notes": "# FCG V0.21.89\n\n- Z\u00e4hlung immer per Hardwarez\u00e4hler (PCNT). Die Interrupt-Z\u00e4hlung l\u00e4uft nur noch zum Vergleich mit. Nach dem Update einmal gegen den Referenzz\u00e4hler pr\u00fcfen.\n- Impulswert \u00e4ndern: Kann der Z\u00e4hlerstand nicht beibehalten werden, meldet das Gateway jetzt einen Fehler und stellt den alten Impulswert wieder her.\n- Neues Men\u00fc: Betrieb, Einrichten, Wartung, Diagnose. Neustart, Messdaten zur\u00fccksetzen und Werkseinstellungen stehen gesammelt unter Wartung \u203a Neustart und Zur\u00fccksetzen. Hilfe oben rechts.\n- Schnittstellen-Seite mit Sprungleisten CAN, RS485 und Modbus TCP.\n- F\u00fcr die FCG Zentrale ab 0.37.0: Uhrzeit, Startgrund und belegte Netzwerk-Sockets in /api/health."
+  "signature": "MEYCIQDWj99X5ZNUqnFkgDLHkPMROS2pgzqOQ52/c91DLcZJfQIhAO77YWvcH5xWoQKEiELTDoaEJ877cjwNLHSlrK9lkO19",
+  "notes": "# FCG V0.21.90\n\n- Kontrollz\u00e4hlung: Die Interrupt-Z\u00e4hlung l\u00e4uft neben dem Hardwarez\u00e4hler mit. Weichen beide nach 200 Impulsen um mehr als 10 % ab, zeigen Z\u00e4hlerseite, Selbsttest und Zentrale (ab 0.37.1) eine Warnung. Gez\u00e4hlt wird weiter mit dem Hardwarez\u00e4hler.\n- H\u00e4nger zuordnen: /api/health meldet den l\u00e4ngsten Abschnitt der Hauptschleife und die langsamste Webanfrage seit dem Start. Die Zentrale warnt ab 2 Sekunden.\n- Modbus antwortet auch, w\u00e4hrend das Gateway auf den Zeitserver wartet.\n- Nach einem SD-Fehler sucht das Gateway die letzte Sequenz h\u00f6chstens alle 10 Minuten neu. Bisher konnte das bei jedem Eintrag bis 3,5 s blockieren.\n- Aufger\u00e4umt: alte, nicht mehr genutzte Lesewege der Collector-Historie entfernt. Rohdaten (JSON) werden erst beim Aufklappen erzeugt."
 }
