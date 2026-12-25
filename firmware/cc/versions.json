@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "V2.26.12.23.1",
+      "bin": "clock-clock24_V2.26.12.23.1.bin",
+      "sha256": "69e82f5284cd1a63b6825200ca51d3ef3a9e6621b0c92e6f47f779df857a744f",
+      "date": "2026-12-25",
+      "note": "Flüssigere Animationen bei eingeschaltetem Slave-WLAN: Der Webserver legte bei jedem Durchlauf ohne Anfrage 1 ms Pause ein. Weil der Slave die Motorschritte in seiner Hauptschleife erzeugt, schaffte er dann höchstens rund 1000 Schritte pro Sekunde; ab Tempo 10 liefen die Zeiger langsamer und unruhig. Die Pause ist weg (Master und Slaves)."
+    },
+    {
       "version": "V2.26.12.6.1",
       "bin": "clock-clock24_V2.26.12.6.1.bin",
       "sha256": "11d068cc37ae0b90016c527a606415a2daceeaed505502ceb60c55a71b12a280",
@@ -27,13 +34,6 @@
       "sha256": "09f86658975cf6e4660d751ab2ad0e5ec72a4862d21e3884fc6c676f01aead6b",
       "date": "2026-11-30",
       "note": "Webseiten laden deutlich schneller."
-    },
-    {
-      "version": "V2.26.11.28.4",
-      "bin": "clock-clock24_V2.26.11.28.4.bin",
-      "sha256": "1c84763ff297550f2d7964579e48597c4e86f32dfeacf73d69b29b3b87489e6b",
-      "date": "2026-11-28",
-      "note": "Fehler behoben: Mit „Vorlauf“ über 0 schickte der Master beim Minutenwechsel noch die alte Minute, die Uhr lief fast eine Minute hinterher. Die angezeigte Uhrzeit (auch Motiv „Zeit Gesamtbild“/„Zeit Einzeluhren“ und Datum) wird jetzt um den Vorlauf vorgezogen."
     }
   ]
 }
