@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.30",
+  "package_version": "2.7.31",
   "translations": {
     "Steuerung": "Steuerung",
     "Abläufe": "Abläufe",
@@ -2700,6 +2700,28 @@
     "Kein eingeschalteter Ausgang hat RGBW-LEDs.": "Kein eingeschalteter Ausgang hat RGBW-LEDs.",
     "Nur für Lauflicht und Welle in der Hauptphase.": "Nur für Lauflicht und Welle in der Hauptphase.",
     "Ohne Start-Effekt wird diese Farbe nie gezeigt.": "Ohne Start-Effekt wird diese Farbe nie gezeigt.",
-    "Ohne Aus-Effekt wird diese Farbe nie gezeigt.": "Ohne Aus-Effekt wird diese Farbe nie gezeigt."
+    "Ohne Aus-Effekt wird diese Farbe nie gezeigt.": "Ohne Aus-Effekt wird diese Farbe nie gezeigt.",
+    "Anmeldung abgelaufen": "Anmeldung abgelaufen",
+    "Die Anmeldung ist abgelaufen. Statusabfrage beendet; ein laufendes Update geht im Controller weiter.": "Die Anmeldung ist abgelaufen. Statusabfrage beendet; ein laufendes Update geht im Controller weiter.",
+    "Neu anmelden": "Neu anmelden",
+    "Versionshistorie konnte nicht aktualisiert werden; angezeigt wird der letzte geladene Stand.": "Versionshistorie konnte nicht aktualisiert werden; angezeigt wird der letzte geladene Stand.",
+    "Direkt öffnen": "Direkt öffnen",
+    "Status vorübergehend nicht abrufbar, neuer Versuch …": "Status vorübergehend nicht abrufbar, neuer Versuch …",
+    "Status nicht abrufbar. Ein laufendes Update wird dadurch nicht abgebrochen. Seite neu laden, um den Status erneut zu prüfen.": "Status nicht abrufbar. Ein laufendes Update wird dadurch nicht abgebrochen. Seite neu laden, um den Status erneut zu prüfen.",
+    "Start der Prüfung nicht bestätigt": "Start der Prüfung nicht bestätigt",
+    "Der Controller hat den Auftrag nicht bestätigt. Die Prüfung kann trotzdem laufen; der Status wird abgefragt.": "Der Controller hat den Auftrag nicht bestätigt. Die Prüfung kann trotzdem laufen; der Status wird abgefragt.",
+    "Weiter warten": "Weiter warten",
+    "Gerät erreichbar, Neustart nicht bestätigt.": "Gerät erreichbar, Neustart nicht bestätigt.",
+    "Kontroller nicht erreichbar. Neustart nicht bestätigt.": "Kontroller nicht erreichbar. Neustart nicht bestätigt.",
+    "Die Anmeldung ist abgelaufen.": "Die Anmeldung ist abgelaufen.",
+    "Kontroller antwortet fehlerhaft. Warte auf gültige Antwort …": "Kontroller antwortet fehlerhaft. Warte auf gültige Antwort …",
+    "Übertragung vollständig. Der Controller prüft die Firmware noch; das kann dauern.": "Übertragung vollständig. Der Controller prüft die Firmware noch; das kann dauern.",
+    "Seit über 20 s kein Fortschritt. Die Übertragung läuft weiter, solange die Verbindung besteht.": "Seit über 20 s kein Fortschritt. Die Übertragung läuft weiter, solange die Verbindung besteht.",
+    "Update-Status abrufen": "Update-Status abrufen",
+    "Übertragung vollständig – Controller prüft die Firmware …": "Übertragung vollständig – Controller prüft die Firmware …",
+    "Controller hat die Firmware angenommen.": "Controller hat die Firmware angenommen.",
+    "Upload abgelehnt: Anmeldung abgelaufen oder Sicherheits-Token ungültig. Seite neu laden.": "Upload abgelehnt: Anmeldung abgelaufen oder Sicherheits-Token ungültig. Seite neu laden.",
+    "Firmware vom Controller abgelehnt. Bitte Update-Status prüfen.": "Firmware vom Controller abgelehnt. Bitte Update-Status prüfen.",
+    "Verbindung nach vollständiger Übertragung verloren. Der Controller kann die Firmware trotzdem installieren.": "Verbindung nach vollständiger Übertragung verloren. Der Controller kann die Firmware trotzdem installieren."
   }
 }

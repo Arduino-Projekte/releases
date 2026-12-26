@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.30",
+  "package_version": "2.7.31",
   "translations": {
     "Steuerung": "Control",
     "Abläufe": "Sequences",
@@ -2700,6 +2700,28 @@
     "Kein eingeschalteter Ausgang hat RGBW-LEDs.": "No enabled output has RGBW LEDs.",
     "Nur für Lauflicht und Welle in der Hauptphase.": "Only for running light and wave in the main phase.",
     "Ohne Start-Effekt wird diese Farbe nie gezeigt.": "Without a start effect this color is never shown.",
-    "Ohne Aus-Effekt wird diese Farbe nie gezeigt.": "Without an off effect this color is never shown."
+    "Ohne Aus-Effekt wird diese Farbe nie gezeigt.": "Without an off effect this color is never shown.",
+    "Anmeldung abgelaufen": "Session expired",
+    "Die Anmeldung ist abgelaufen. Statusabfrage beendet; ein laufendes Update geht im Controller weiter.": "Your session has expired. Status polling stopped; a running update continues on the controller.",
+    "Neu anmelden": "Log in again",
+    "Versionshistorie konnte nicht aktualisiert werden; angezeigt wird der letzte geladene Stand.": "Version history could not be refreshed; showing the last loaded state.",
+    "Direkt öffnen": "Open directly",
+    "Status vorübergehend nicht abrufbar, neuer Versuch …": "Status temporarily unavailable, retrying …",
+    "Status nicht abrufbar. Ein laufendes Update wird dadurch nicht abgebrochen. Seite neu laden, um den Status erneut zu prüfen.": "Status unavailable. A running update is not cancelled by this. Reload the page to check the status again.",
+    "Start der Prüfung nicht bestätigt": "Check start not confirmed",
+    "Der Controller hat den Auftrag nicht bestätigt. Die Prüfung kann trotzdem laufen; der Status wird abgefragt.": "The controller did not confirm the request. The check may still be running; polling the status.",
+    "Weiter warten": "Keep waiting",
+    "Gerät erreichbar, Neustart nicht bestätigt.": "Device reachable, restart not confirmed.",
+    "Kontroller nicht erreichbar. Neustart nicht bestätigt.": "Controller not reachable. Restart not confirmed.",
+    "Die Anmeldung ist abgelaufen.": "Your session has expired.",
+    "Kontroller antwortet fehlerhaft. Warte auf gültige Antwort …": "Controller sends invalid replies. Waiting for a valid reply …",
+    "Übertragung vollständig. Der Controller prüft die Firmware noch; das kann dauern.": "Transfer complete. The controller is still checking the firmware; this can take a while.",
+    "Seit über 20 s kein Fortschritt. Die Übertragung läuft weiter, solange die Verbindung besteht.": "No progress for over 20 s. The transfer continues as long as the connection holds.",
+    "Update-Status abrufen": "Get update status",
+    "Übertragung vollständig – Controller prüft die Firmware …": "Transfer complete – controller is checking the firmware …",
+    "Controller hat die Firmware angenommen.": "Controller accepted the firmware.",
+    "Upload abgelehnt: Anmeldung abgelaufen oder Sicherheits-Token ungültig. Seite neu laden.": "Upload rejected: session expired or security token invalid. Reload the page.",
+    "Firmware vom Controller abgelehnt. Bitte Update-Status prüfen.": "Firmware rejected by the controller. Please check the update status.",
+    "Verbindung nach vollständiger Übertragung verloren. Der Controller kann die Firmware trotzdem installieren.": "Connection lost after the complete transfer. The controller may still install the firmware."
   }
 }

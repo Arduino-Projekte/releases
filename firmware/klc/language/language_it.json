@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.30",
+  "package_version": "2.7.31",
   "translations": {
     "Steuerung": "Controllo",
     "Abläufe": "Sequenze",
@@ -2700,6 +2700,28 @@
     "Kein eingeschalteter Ausgang hat RGBW-LEDs.": "Nessuna uscita attiva ha LED RGBW.",
     "Nur für Lauflicht und Welle in der Hauptphase.": "Solo per luce in corsa e onda nella fase principale.",
     "Ohne Start-Effekt wird diese Farbe nie gezeigt.": "Senza effetto iniziale questo colore non viene mai mostrato.",
-    "Ohne Aus-Effekt wird diese Farbe nie gezeigt.": "Senza effetto finale questo colore non viene mai mostrato."
+    "Ohne Aus-Effekt wird diese Farbe nie gezeigt.": "Senza effetto finale questo colore non viene mai mostrato.",
+    "Anmeldung abgelaufen": "Sessione scaduta",
+    "Die Anmeldung ist abgelaufen. Statusabfrage beendet; ein laufendes Update geht im Controller weiter.": "Sessione scaduta. Interrogazione interrotta; un aggiornamento in corso continua sul controller.",
+    "Neu anmelden": "Accedi di nuovo",
+    "Versionshistorie konnte nicht aktualisiert werden; angezeigt wird der letzte geladene Stand.": "Impossibile aggiornare la cronologia; viene mostrato l'ultimo stato caricato.",
+    "Direkt öffnen": "Apri direttamente",
+    "Status vorübergehend nicht abrufbar, neuer Versuch …": "Stato temporaneamente non disponibile, nuovo tentativo …",
+    "Status nicht abrufbar. Ein laufendes Update wird dadurch nicht abgebrochen. Seite neu laden, um den Status erneut zu prüfen.": "Stato non disponibile. Un aggiornamento in corso non viene annullato. Ricaricare la pagina per verificare di nuovo.",
+    "Start der Prüfung nicht bestätigt": "Avvio del controllo non confermato",
+    "Der Controller hat den Auftrag nicht bestätigt. Die Prüfung kann trotzdem laufen; der Status wird abgefragt.": "Il controller non ha confermato la richiesta. Il controllo può essere in corso; lo stato viene interrogato.",
+    "Weiter warten": "Continua ad attendere",
+    "Gerät erreichbar, Neustart nicht bestätigt.": "Dispositivo raggiungibile, riavvio non confermato.",
+    "Kontroller nicht erreichbar. Neustart nicht bestätigt.": "Controller non raggiungibile. Riavvio non confermato.",
+    "Die Anmeldung ist abgelaufen.": "La sessione è scaduta.",
+    "Kontroller antwortet fehlerhaft. Warte auf gültige Antwort …": "Il controller risponde in modo errato. In attesa di una risposta valida …",
+    "Übertragung vollständig. Der Controller prüft die Firmware noch; das kann dauern.": "Trasferimento completato. Il controller sta ancora verificando il firmware; può richiedere tempo.",
+    "Seit über 20 s kein Fortschritt. Die Übertragung läuft weiter, solange die Verbindung besteht.": "Nessun progresso da oltre 20 s. Il trasferimento continua finché la connessione è attiva.",
+    "Update-Status abrufen": "Richiedi stato aggiornamento",
+    "Übertragung vollständig – Controller prüft die Firmware …": "Trasferimento completato – il controller verifica il firmware …",
+    "Controller hat die Firmware angenommen.": "Il controller ha accettato il firmware.",
+    "Upload abgelehnt: Anmeldung abgelaufen oder Sicherheits-Token ungültig. Seite neu laden.": "Caricamento rifiutato: sessione scaduta o token di sicurezza non valido. Ricaricare la pagina.",
+    "Firmware vom Controller abgelehnt. Bitte Update-Status prüfen.": "Firmware rifiutato dal controller. Verificare lo stato dell'aggiornamento.",
+    "Verbindung nach vollständiger Übertragung verloren. Der Controller kann die Firmware trotzdem installieren.": "Connessione persa dopo il trasferimento completo. Il controller può comunque installare il firmware."
   }
 }

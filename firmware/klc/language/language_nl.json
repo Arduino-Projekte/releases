@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.30",
+  "package_version": "2.7.31",
   "translations": {
     "Steuerung": "Bediening",
     "Abläufe": "Verlopen",
@@ -2700,6 +2700,28 @@
     "Kein eingeschalteter Ausgang hat RGBW-LEDs.": "Geen ingeschakelde uitgang heeft RGBW-leds.",
     "Nur für Lauflicht und Welle in der Hauptphase.": "Alleen voor looplicht en golf in de hoofdfase.",
     "Ohne Start-Effekt wird diese Farbe nie gezeigt.": "Zonder starteffect wordt deze kleur nooit getoond.",
-    "Ohne Aus-Effekt wird diese Farbe nie gezeigt.": "Zonder uit-effect wordt deze kleur nooit getoond."
+    "Ohne Aus-Effekt wird diese Farbe nie gezeigt.": "Zonder uit-effect wordt deze kleur nooit getoond.",
+    "Anmeldung abgelaufen": "Sessie verlopen",
+    "Die Anmeldung ist abgelaufen. Statusabfrage beendet; ein laufendes Update geht im Controller weiter.": "Sessie verlopen. Statusopvraag gestopt; een lopende update gaat door op de controller.",
+    "Neu anmelden": "Opnieuw aanmelden",
+    "Versionshistorie konnte nicht aktualisiert werden; angezeigt wird der letzte geladene Stand.": "Versiegeschiedenis kon niet worden vernieuwd; laatst geladen stand wordt getoond.",
+    "Direkt öffnen": "Direct openen",
+    "Status vorübergehend nicht abrufbar, neuer Versuch …": "Status tijdelijk niet beschikbaar, nieuwe poging …",
+    "Status nicht abrufbar. Ein laufendes Update wird dadurch nicht abgebrochen. Seite neu laden, um den Status erneut zu prüfen.": "Status niet beschikbaar. Een lopende update wordt niet afgebroken. Herlaad de pagina om opnieuw te controleren.",
+    "Start der Prüfung nicht bestätigt": "Start van de controle niet bevestigd",
+    "Der Controller hat den Auftrag nicht bestätigt. Die Prüfung kann trotzdem laufen; der Status wird abgefragt.": "De controller heeft de opdracht niet bevestigd. De controle kan toch lopen; status wordt opgevraagd.",
+    "Weiter warten": "Blijven wachten",
+    "Gerät erreichbar, Neustart nicht bestätigt.": "Apparaat bereikbaar, herstart niet bevestigd.",
+    "Kontroller nicht erreichbar. Neustart nicht bestätigt.": "Controller niet bereikbaar. Herstart niet bevestigd.",
+    "Die Anmeldung ist abgelaufen.": "De sessie is verlopen.",
+    "Kontroller antwortet fehlerhaft. Warte auf gültige Antwort …": "Controller antwoordt foutief. Wachten op geldig antwoord …",
+    "Übertragung vollständig. Der Controller prüft die Firmware noch; das kann dauern.": "Overdracht voltooid. De controller controleert de firmware nog; dit kan even duren.",
+    "Seit über 20 s kein Fortschritt. Die Übertragung läuft weiter, solange die Verbindung besteht.": "Al meer dan 20 s geen voortgang. De overdracht loopt door zolang de verbinding bestaat.",
+    "Update-Status abrufen": "Updatestatus opvragen",
+    "Übertragung vollständig – Controller prüft die Firmware …": "Overdracht voltooid – controller controleert de firmware …",
+    "Controller hat die Firmware angenommen.": "Controller heeft de firmware geaccepteerd.",
+    "Upload abgelehnt: Anmeldung abgelaufen oder Sicherheits-Token ungültig. Seite neu laden.": "Upload geweigerd: sessie verlopen of beveiligingstoken ongeldig. Herlaad de pagina.",
+    "Firmware vom Controller abgelehnt. Bitte Update-Status prüfen.": "Firmware geweigerd door de controller. Controleer de updatestatus.",
+    "Verbindung nach vollständiger Übertragung verloren. Der Controller kann die Firmware trotzdem installieren.": "Verbinding verbroken na volledige overdracht. De controller kan de firmware toch installeren."
   }
 }

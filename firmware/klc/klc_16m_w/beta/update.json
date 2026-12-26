@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.265.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.266.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.265",
-  "bin": "knx-led-controller-16m-w_0.1.265.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.265.bin.gz",
-  "sha256": "bf6895c33809bfe107edfe418e83dedc9142fea1c4dd871be04f061ea603d426",
-  "message": "Szenenwechsel ohne Spruenge und dunkle Zwischenbilder: Ende der Uebernahme, Umschalten ohne Uebergangszeit, wiederholte Szene und Wechsel waehrend eines Aufbaus",
+  "version": "0.1.266",
+  "bin": "knx-led-controller-16m-w_0.1.266.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.266.bin.gz",
+  "sha256": "7647a6d4602e8131dc2b74ecd3a7effec38e11dd7b6acf0ca638979792949e4a",
+  "message": "Updateseite: Statusabfragen enden auch ohne Antwort, ein gemeinsamer Abruf statt zwei, Versionsliste nur einmal, klarer Upload- und Neustartstatus, Sicherheits-Token nicht mehr in der Upload-Adresse",
   "http_code": 200
 }

@@ -5,7 +5,7 @@
   "minimum_firmware_version": "0.0.593",
   "maximum_firmware_version": "0.1.999",
   "compatibility_version": 1,
-  "package_version": "2.7.30",
+  "package_version": "2.7.31",
   "translations": {
     "Steuerung": "Sterowanie",
     "Abläufe": "Sekwencje",
@@ -2700,6 +2700,28 @@
     "Kein eingeschalteter Ausgang hat RGBW-LEDs.": "Żadne włączone wyjście nie ma diod RGBW.",
     "Nur für Lauflicht und Welle in der Hauptphase.": "Tylko dla biegnącego światła i fali w fazie głównej.",
     "Ohne Start-Effekt wird diese Farbe nie gezeigt.": "Bez efektu startowego ten kolor nigdy się nie pojawi.",
-    "Ohne Aus-Effekt wird diese Farbe nie gezeigt.": "Bez efektu wyłączania ten kolor nigdy się nie pojawi."
+    "Ohne Aus-Effekt wird diese Farbe nie gezeigt.": "Bez efektu wyłączania ten kolor nigdy się nie pojawi.",
+    "Anmeldung abgelaufen": "Sesja wygasła",
+    "Die Anmeldung ist abgelaufen. Statusabfrage beendet; ein laufendes Update geht im Controller weiter.": "Sesja wygasła. Odpytywanie zatrzymane; trwająca aktualizacja jest kontynuowana.",
+    "Neu anmelden": "Zaloguj ponownie",
+    "Versionshistorie konnte nicht aktualisiert werden; angezeigt wird der letzte geladene Stand.": "Nie odświeżono historii wersji; pokazano ostatni wczytany stan.",
+    "Direkt öffnen": "Otwórz bezpośrednio",
+    "Status vorübergehend nicht abrufbar, neuer Versuch …": "Status chwilowo niedostępny, ponawianie …",
+    "Status nicht abrufbar. Ein laufendes Update wird dadurch nicht abgebrochen. Seite neu laden, um den Status erneut zu prüfen.": "Status niedostępny. Trwająca aktualizacja nie zostaje przerwana. Odśwież stronę, aby sprawdzić ponownie.",
+    "Start der Prüfung nicht bestätigt": "Start sprawdzania niepotwierdzony",
+    "Der Controller hat den Auftrag nicht bestätigt. Die Prüfung kann trotzdem laufen; der Status wird abgefragt.": "Kontroler nie potwierdził zlecenia. Sprawdzanie może trwać; status jest odpytywany.",
+    "Weiter warten": "Czekaj dalej",
+    "Gerät erreichbar, Neustart nicht bestätigt.": "Urządzenie osiągalne, restart niepotwierdzony.",
+    "Kontroller nicht erreichbar. Neustart nicht bestätigt.": "Kontroler nieosiągalny. Restart niepotwierdzony.",
+    "Die Anmeldung ist abgelaufen.": "Sesja wygasła.",
+    "Kontroller antwortet fehlerhaft. Warte auf gültige Antwort …": "Kontroler odpowiada błędnie. Oczekiwanie na poprawną odpowiedź …",
+    "Übertragung vollständig. Der Controller prüft die Firmware noch; das kann dauern.": "Przesyłanie zakończone. Kontroler wciąż sprawdza firmware; to może potrwać.",
+    "Seit über 20 s kein Fortschritt. Die Übertragung läuft weiter, solange die Verbindung besteht.": "Brak postępu od ponad 20 s. Przesyłanie trwa, dopóki jest połączenie.",
+    "Update-Status abrufen": "Pobierz status aktualizacji",
+    "Übertragung vollständig – Controller prüft die Firmware …": "Przesyłanie zakończone – kontroler sprawdza firmware …",
+    "Controller hat die Firmware angenommen.": "Kontroler przyjął firmware.",
+    "Upload abgelehnt: Anmeldung abgelaufen oder Sicherheits-Token ungültig. Seite neu laden.": "Przesyłanie odrzucone: sesja wygasła lub token jest nieważny. Odśwież stronę.",
+    "Firmware vom Controller abgelehnt. Bitte Update-Status prüfen.": "Kontroler odrzucił firmware. Sprawdź status aktualizacji.",
+    "Verbindung nach vollständiger Übertragung verloren. Der Controller kann die Firmware trotzdem installieren.": "Połączenie utracone po pełnym przesłaniu. Kontroler może mimo to zainstalować firmware."
   }
 }

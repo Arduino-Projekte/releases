@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.266",
+      "bin": "knx-led-controller-16m_0.1.266.bin.gz",
+      "sha256": "0d5f9feca069e0678aef7468916a31f753e1f211ab53cf8858a45dcd1bb8e3c5",
+      "date": "2026-12-26",
+      "note": "Updateseite: Statusabfragen enden auch ohne Antwort, ein gemeinsamer Abruf statt zwei, Versionsliste nur einmal, klarer Upload- und Neustartstatus, Sicherheits-Token nicht mehr in der Upload-Adresse"
+    },
+    {
       "version": "0.1.265",
       "bin": "knx-led-controller-16m_0.1.265.bin.gz",
       "sha256": "3ef9ef9d1f936eb1c4e2c4ad66b030fa78573d668f60661ada79411b5e474797",
@@ -27,13 +34,6 @@
       "sha256": "3870022ee119e040d60de0066da7c98e52713fe2bbad30e1ccd411fc076e81a4",
       "date": "2026-12-24",
       "note": "Einstellungen pruefen und speichern laeuft neben der Animation, das Bild steht dabei nicht mehr kurz"
-    },
-    {
-      "version": "0.1.261",
-      "bin": "knx-led-controller-16m_0.1.261.bin.gz",
-      "sha256": "bc9c2f7d2d11db2c7e3b9984a44e6487a162c5056eb77d807c4b0e190ad9f23d",
-      "date": "2026-12-23",
-      "note": "Einstellungen und Ausgangsfolge speichern haelt laufende Animationen nicht mehr an; Standardwert fuer Weiss ist 10 mA je LED"
     }
   ]
 }
