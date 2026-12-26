@@ -1,32 +1,18 @@
 {
     "items": [
         {
+            "version": "V2.26.12.26.1",
+            "bin": "equinox-clock_V2.26.12.26.1.bin",
+            "sha256": "6cf28a57fc0fc8e4f0533a8081f5a4527b312c583a61519c64c2ca59641b75d9",
+            "date": "2026-12-26",
+            "note": "Animationen stocken nicht mehr, solange die Uhrzeit fehlt; kein Flimmern mehr, wenn die Strombegrenzung bei voller Helligkeit greift; weniger Flash-Schreiben beim WLAN; Webseite laedt nach dem ersten Mal deutlich schneller; Update und Hochladen stoeren sich nicht mehr"
+        },
+        {
             "version": "V2.26.12.24.4",
             "bin": "equinox-clock_V2.26.12.24.4.bin",
             "sha256": "aa3dc1d6ec0ab8bd83da978d4bb1711ae235192e3804aa11e5cf1209f2d1ba2b",
             "date": "2026-12-24",
             "note": "Sicherung enthaelt jetzt alles: auch Timer, Datenquelle, Animationen und andere Uhren; fest gewaehlte Verbrauchsanzeige springt bei neuen Werten nicht mehr zurueck; Automatisch anzeigen gilt fuer alle Quellen; Schalten ueber Web, Home Assistant und Timer wirkt ueberall gleich; weniger Speicherbedarf"
-        },
-        {
-            "version": "V2.26.12.24.3",
-            "bin": "equinox-clock_V2.26.12.24.3.bin",
-            "sha256": "5478b27d7c1b71d5800477101b97e4fdf7ae9ba15473fdc625df65ab50147741",
-            "date": "2026-12-24",
-            "note": "Einfacher bedienen: Hinweise direkt am Feld, Leiste fuer ungespeicherte Aenderungen, einfache oder vollstaendige Ansicht, Klartext statt Fehlercodes; Nachtmodus nach Uhrzeit; WLAN-Netze suchen und Grund bei Verbindungsfehlern; berechneter LED-Strom mit optionaler Grenze; Anzeigedauer des Verbrauchs wieder einstellbar"
-        },
-        {
-            "version": "V2.26.12.24.2",
-            "bin": "equinox-clock_V2.26.12.24.2.bin",
-            "sha256": "39b57fa3767b11a0158ca82848ca4fefbc91b306e2ac72638baf5f63e7c2d853",
-            "date": "2026-12-24",
-            "note": "Fehler behoben: ein leeres WLAN-Passwortfeld loescht das Passwort nicht mehr; Schnellknoepfe zeigen wieder eine Rueckmeldung; die Anzeige Eine Animation laeuft jetzt dauerhaft und ist waehlbar; Timer-Animationen nutzen die eingestellte Geschwindigkeit; fehlerhafte Timer-Zeilen werden mit Zeilennummer gemeldet statt verworfen"
-        },
-        {
-            "version": "V2.26.12.24.1",
-            "bin": "equinox-clock_V2.26.12.24.1.bin",
-            "sha256": "82c623610ab3cc7c621833beda4894f0118fe44462c7cc080a3d285adfb0e90f",
-            "date": "2026-12-24",
-            "note": "Fluessigere Anzeige: Regenbogen und Lauflicht laufen stufenlos statt in groben Schritten; Verbrauchsbalken, Zeiger und Spitzenmarke gleiten, die Warnung pulsiert weich; Speichern stoert kein LED-Bild mehr; Uhr-Einstellungen wechseln auf einmal; beim Update sind die LEDs ganz dunkel; die Update-Pruefung haelt Webseite, MQTT und Timer nicht mehr an"
         },
         {
             "version": "V2.26.12.7.1",
