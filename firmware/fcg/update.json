@@ -3,13 +3,13 @@
   "project": "fcg_main",
   "target": "esp32s3",
   "board_profile": "1",
-  "version": "V0.21.90",
-  "file": "fcg_main_V0.21.90.bin",
-  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.90.bin",
+  "version": "V0.21.91",
+  "file": "fcg_main_V0.21.91.bin",
+  "url": "http://10.200.23.11/fcg_update/fcg_main_V0.21.91.bin",
   "min_version": "V0.21.45",
-  "sha256": "bff8864db401c72227a0e5f11dd403c34c4dd9cb2e2f160e26aec59cd90a0246",
+  "sha256": "052182a4e8495e807434d57f5c76be86fe339916fa186e0fc855a4d57561a67c",
   "key_id": "prod-2026-09",
   "signature_algorithm": "ecdsa-p256-sha256",
-  "signature": "MEYCIQDWj99X5ZNUqnFkgDLHkPMROS2pgzqOQ52/c91DLcZJfQIhAO77YWvcH5xWoQKEiELTDoaEJ877cjwNLHSlrK9lkO19",
-  "notes": "# FCG V0.21.90\n\n- Kontrollz\u00e4hlung: Die Interrupt-Z\u00e4hlung l\u00e4uft neben dem Hardwarez\u00e4hler mit. Weichen beide nach 200 Impulsen um mehr als 10 % ab, zeigen Z\u00e4hlerseite, Selbsttest und Zentrale (ab 0.37.1) eine Warnung. Gez\u00e4hlt wird weiter mit dem Hardwarez\u00e4hler.\n- H\u00e4nger zuordnen: /api/health meldet den l\u00e4ngsten Abschnitt der Hauptschleife und die langsamste Webanfrage seit dem Start. Die Zentrale warnt ab 2 Sekunden.\n- Modbus antwortet auch, w\u00e4hrend das Gateway auf den Zeitserver wartet.\n- Nach einem SD-Fehler sucht das Gateway die letzte Sequenz h\u00f6chstens alle 10 Minuten neu. Bisher konnte das bei jedem Eintrag bis 3,5 s blockieren.\n- Aufger\u00e4umt: alte, nicht mehr genutzte Lesewege der Collector-Historie entfernt. Rohdaten (JSON) werden erst beim Aufklappen erzeugt."
+  "signature": "MEYCIQCPRLrDwBYSLZOjmfrtsalWy8SS7KfeTXXpxVe2q6DdzgIhALq4cnamjt1M21L3bu/1WQYlqRzzl4QwpiGIJjbLZ6w0",
+  "notes": "# FuelCounterGateway V0.21.91\n\n- Geplante Neustarts und Firmware-Updates pr\u00fcfen die Sicherung aller Z\u00e4hler. Offene Impulse werden m\u00f6glichst sp\u00e4t gespeichert.\n- Die Weboberfl\u00e4che beh\u00e4lt eine ungespeicherte Z\u00e4hleranzahl bei und markiert veraltete Z\u00e4hlerdaten.\n- Die Eingangsprotokollierung zeigt den best\u00e4tigten Ger\u00e4testand. Fehlermeldungen lassen Anfrageparameter weg."
 }
