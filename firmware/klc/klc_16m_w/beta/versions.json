@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.265",
+      "bin": "knx-led-controller-16m-w_0.1.265.bin.gz",
+      "sha256": "bf6895c33809bfe107edfe418e83dedc9142fea1c4dd871be04f061ea603d426",
+      "date": "2026-12-26",
+      "note": "Szenenwechsel ohne Spruenge und dunkle Zwischenbilder: Ende der Uebernahme, Umschalten ohne Uebergangszeit, wiederholte Szene und Wechsel waehrend eines Aufbaus"
+    },
+    {
       "version": "0.1.264",
       "bin": "knx-led-controller-16m-w_0.1.264.bin.gz",
       "sha256": "19f6951e056ae618830f8ad7f3a22ea565db7793c0797caf0abe4962127a3e54",
@@ -27,13 +34,6 @@
       "sha256": "8be8ca062b8df8b5f14df2ff06dde4d223e6c8dab1a95087389e8be0314202f5",
       "date": "2026-12-23",
       "note": "Einstellungen und Ausgangsfolge speichern haelt laufende Animationen nicht mehr an; Standardwert fuer Weiss ist 10 mA je LED"
-    },
-    {
-      "version": "0.1.260",
-      "bin": "knx-led-controller-16m-w_0.1.260.bin.gz",
-      "sha256": "00d186f2df304113c0e7f956458d695576f84ee6b32f1dc9ff3dd1204124d1c5",
-      "date": "2026-12-23",
-      "note": "Szeneneditor nennt den Grund, warum ein Feld fehlt, und meldet Farben fuer Aufbau oder Abschalten, die nie gezeigt werden"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.264.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.265.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.264",
-  "bin": "knx-led-controller-16m-w_0.1.264.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.264.bin.gz",
-  "sha256": "19f6951e056ae618830f8ad7f3a22ea565db7793c0797caf0abe4962127a3e54",
-  "message": "Ausgangsfolge laeuft waehrend Webseitenaufrufen im Takt weiter, Backup und Szenenexport halten Animationen nicht mehr an, automatische Updates versuchen es nach einem Fehler erneut",
+  "version": "0.1.265",
+  "bin": "knx-led-controller-16m-w_0.1.265.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.265.bin.gz",
+  "sha256": "bf6895c33809bfe107edfe418e83dedc9142fea1c4dd871be04f061ea603d426",
+  "message": "Szenenwechsel ohne Spruenge und dunkle Zwischenbilder: Ende der Uebernahme, Umschalten ohne Uebergangszeit, wiederholte Szene und Wechsel waehrend eines Aufbaus",
   "http_code": 200
 }
