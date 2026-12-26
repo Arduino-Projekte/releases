@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.38.0",
+  "version": "0.39.0",
   "notes": {
-    "de": "Flüssiger: Export nach jeder Abholung nur noch für Geändertes, Auswertungsseiten vorberechnet, Übersicht und Hallenanzeige aktualisieren sich ohne Neuladen und zählen weich hoch. Neu auf der Startseite: „Zu erledigen“ mit Update-Assistent (Firmware freigeben und verteilen in einem Schritt). Fehler erscheinen direkt am Feld, Warnung bei Ablesung unter dem letzten Stand und bei großer Impulswert-Änderung. Enthält 0.37.1 (Warnungen Kontrollzählung und Hänger für Firmware V0.21.90).",
-    "en": "Smoother: export after each run only for what changed, analysis pages precomputed, overview and hall display update without reloading and count up smoothly. New on the start page: “To do” with update assistant (approve and distribute firmware in one step). Errors appear right at the field, warning for a reading below the last one and for a large pulse value change. Includes 0.37.1 (control count and stall alerts for firmware V0.21.90)."
+    "de": "Schneller: Datenprüfung, Statistik und Auswertung bleiben nach einer Abholung ohne neue Einträge im Zwischenspeicher (bisher jedes Mal neu gerechnet). Export hängt neue Einträge nur noch an, Vorrechnen nur für kürzlich geöffnete Seiten, Auswertung lädt nur den nötigen Zeitraum. Warnung „Hänger“ ohne Dauer- und Fehlalarme. Übersicht frischt nicht auf, während du im Update-Assistenten tippst.",
+    "en": "Faster: data check, statistics and analysis stay cached after a run without new entries (previously recomputed every time). Export only appends new entries, precomputing only for recently opened pages, analysis loads only the needed range. Stall alert without permanent or false alarms. Overview no longer refreshes while you type in the update assistant."
   }
 }
