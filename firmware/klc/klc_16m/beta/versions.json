@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.264",
+      "bin": "knx-led-controller-16m_0.1.264.bin.gz",
+      "sha256": "8954acbe01da9ac10e7884ff4559bdc9e41b78ee7d99db65ef7350ef11f37d14",
+      "date": "2026-12-26",
+      "note": "Ausgangsfolge laeuft waehrend Webseitenaufrufen im Takt weiter, Backup und Szenenexport halten Animationen nicht mehr an, automatische Updates versuchen es nach einem Fehler erneut"
+    },
+    {
       "version": "0.1.263",
       "bin": "knx-led-controller-16m_0.1.263.bin.gz",
       "sha256": "7fa50ec3c30a855115bebc7c58cdef5c4f0b117d75b434175875bb40cdc9f831",
@@ -27,13 +34,6 @@
       "sha256": "d9350f22ee04f1a6ddbe9c7631b961598805bd4bf84ecaccf64a9afd28ca116f",
       "date": "2026-12-23",
       "note": "Szeneneditor nennt den Grund, warum ein Feld fehlt, und meldet Farben fuer Aufbau oder Abschalten, die nie gezeigt werden"
-    },
-    {
-      "version": "0.1.259",
-      "bin": "knx-led-controller-16m_0.1.259.bin.gz",
-      "sha256": "7331a407e88313b6314a15c2eea4df75f992b775533e50d9db6559bc68e7e243",
-      "date": "2026-12-23",
-      "note": "Szene speichern haelt laufende Animationen nicht mehr an: Sie gilt sofort und wird dauerhaft gesichert, sobald die LEDs ruhig sind"
     }
   ]
 }

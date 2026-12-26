@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.263.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.264.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.263",
-  "bin": "knx-led-controller-16m-w_0.1.263.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.263.bin.gz",
-  "sha256": "b3cf991a15a4603b293ffc625cbef25de1d43e786d7858e58b5d8090020efd28",
-  "message": "Netzwerkadresse kommt nach einem Neustart zuverlaessiger, Backup-Import laeuft ueberall ueber denselben Weg, neue Geraete starten im Stable-Kanal mit automatischer Installation",
+  "version": "0.1.264",
+  "bin": "knx-led-controller-16m-w_0.1.264.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.264.bin.gz",
+  "sha256": "19f6951e056ae618830f8ad7f3a22ea565db7793c0797caf0abe4962127a3e54",
+  "message": "Ausgangsfolge laeuft waehrend Webseitenaufrufen im Takt weiter, Backup und Szenenexport halten Animationen nicht mehr an, automatische Updates versuchen es nach einem Fehler erneut",
   "http_code": 200
 }
