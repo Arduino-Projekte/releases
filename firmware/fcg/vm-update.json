@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.40.0",
+  "version": "0.40.1",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.40.0-debian13-amd64-python313.tar.gz",
-  "sha256": "0d2525b2892fd6171d99c74dc0af4160396424dd08006769e370cdff7eec820b",
+  "file": "FCG-Zentrale-0.40.1-debian13-amd64-python313.tar.gz",
+  "sha256": "191b1a555c5aaff017a6e4b891ebb3414f798b7b3d0f14a510193f976122d0bc",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Fl\u00fcssig auch bei 10 bis 20 gleichzeitigen Aufrufen: Datenpr\u00fcfung, Statistik und Auswertung rechnen in eigenen Rechenprozessen auf mehreren Kernen, jede Ansicht nur einmal, und w\u00e4hrend einer Abholung kommt sofort das letzte Ergebnis statt zu warten. Leichte Seiten brauchen etwa halb so viel Rechenzeit. Gemessen mit 20 gleichzeitigen Aufrufen: h\u00f6chstens 0,3 s statt bis 8 s, w\u00e4hrend einer Abholung h\u00f6chstens 0,75 s statt bis 28 s.",
-    "en": "Smooth even with 10 to 20 simultaneous requests: data check, statistics and analysis are computed in separate worker processes on several cores, each view only once, and during a collection run the last result is shown at once instead of waiting. Light pages need about half the CPU time. Measured with 20 simultaneous requests: at most 0.3 s instead of up to 8 s, during a run at most 0.75 s instead of up to 28 s."
+    "de": "Fehlgeschlagene CSV-Exporte werden nachgeholt. Die automatische Abholung erholt sich von tempor\u00e4ren Datenbankfehlern und nutzt eine monotone Uhr. Tagesberichte unterscheiden Z\u00e4hler desselben Gateways. Gro\u00dfe ZIP-Downloads nutzen weniger Arbeitsspeicher.",
+    "en": "Failed CSV exports are retried. Scheduled collection recovers from temporary database errors and uses a monotonic clock. Daily reports distinguish counters on the same gateway. Large ZIP downloads use less memory."
   },
-  "signature": "MEUCIFijsCL5B4npOx0/5JUiG/ViE2ayoenSaWbADHjqJbmoAiEAgbe4+ZPDk6dQ72fZnVJ/q23WUL6jFIMcYzzNMrJshfI="
+  "signature": "MEQCICrIHD9d4uGZ9SUCkSplXNWkumW9oswuIaIXRfAY6XdXAiBrynzq/0R8FCzOzIOfmcoXZdr1bQ5mX++NXsLQ6QDMfQ=="
 }

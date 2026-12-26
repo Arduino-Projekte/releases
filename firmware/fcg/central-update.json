@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.40.0",
+  "version": "0.40.1",
   "notes": {
-    "de": "Flüssig auch bei 10 bis 20 gleichzeitigen Aufrufen: Datenprüfung, Statistik und Auswertung rechnen in eigenen Rechenprozessen auf mehreren Kernen, jede Ansicht nur einmal, und während einer Abholung kommt sofort das letzte Ergebnis statt zu warten. Leichte Seiten brauchen etwa halb so viel Rechenzeit. Gemessen mit 20 gleichzeitigen Aufrufen: höchstens 0,3 s statt bis 8 s, während einer Abholung höchstens 0,75 s statt bis 28 s.",
-    "en": "Smooth even with 10 to 20 simultaneous requests: data check, statistics and analysis are computed in separate worker processes on several cores, each view only once, and during a collection run the last result is shown at once instead of waiting. Light pages need about half the CPU time. Measured with 20 simultaneous requests: at most 0.3 s instead of up to 8 s, during a run at most 0.75 s instead of up to 28 s."
+    "de": "Fehlgeschlagene CSV-Exporte werden nachgeholt. Die automatische Abholung erholt sich von temporären Datenbankfehlern und nutzt eine monotone Uhr. Tagesberichte unterscheiden Zähler desselben Gateways. Große ZIP-Downloads nutzen weniger Arbeitsspeicher.",
+    "en": "Failed CSV exports are retried. Scheduled collection recovers from temporary database errors and uses a monotonic clock. Daily reports distinguish counters on the same gateway. Large ZIP downloads use less memory."
   }
 }
