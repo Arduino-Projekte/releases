@@ -1,6 +1,13 @@
 {
     "items": [
         {
+            "version": "V2.26.12.26.3",
+            "bin": "equinox-clock_V2.26.12.26.3.bin",
+            "sha256": "ab28f0dd872de4136f1d014d21b8df70c1c9845be02e8c1108e6d29be892479d",
+            "date": "2026-12-26",
+            "note": "Sicherer Datenabruf: HTTPS wird geprueft, Zugangsdaten bleiben geheim, Antworten sind begrenzt; Speichern meldet nur echten Erfolg"
+        },
+        {
             "version": "V2.26.12.26.2",
             "bin": "equinox-clock_V2.26.12.26.2.bin",
             "sha256": "913bf7b2ca9adcfb931f499eb3e90c3b4b0a286700928c7b8f1460555f2cdee8",
