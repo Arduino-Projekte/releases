@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "V2.26.12.26.6",
+      "bin": "clock-clock24_V2.26.12.26.6.bin",
+      "sha256": "e2b95e4af631c3bde49de8e9d89298ac0e2beae19789488ef9a1810a7823b4a5",
+      "date": "2026-12-26",
+      "note": "Slaves merken sich die Zeigerstellung: im RAM bei jeder Fahrt (überlebt Absturz, Watchdog und Software-Neustart) und im Flash, sobald die Zeiger 3 Sekunden stehen. Nach einem Neustart ohne Parken übernimmt der Slave die gemerkte Stellung statt anzunehmen, dass alle Zeiger auf 6 Uhr stehen. Fällt der Strom mitten in einer Fahrt aus, meldet der Slave „Neustart während der Fahrt, ggf. kalibrieren“."
+    },
+    {
       "version": "V2.26.12.26.1",
       "bin": "clock-clock24_V2.26.12.26.1.bin",
       "sha256": "9be30c9eedd89e5a99e11dd4e3cfcab9049bebf5c2f5381ad352b8654dca541d",
@@ -27,13 +34,6 @@
       "sha256": "c47ed26fdd7d5d7ed46dddc22bf2ebe201a8c367d5c6dc5e9f3743aa4d421b8a",
       "date": "2026-12-06",
       "note": "Fehler behoben: „Zahl anzeigen“ zeigte auf den rechten zwei Stellen die alte Minute. Ab 100 (Home Assistant erlaubt bis 255) lasen die Slaves ungültige Ziffern, und die Zeiger fuhren auf zufällige Winkel. Jetzt steht die Zahl rechtsbündig auf allen vier Stellen, führende Stellen bleiben leer (Schrägstrich wie bei der Temperatur)."
-    },
-    {
-      "version": "V2.26.12.3.1",
-      "bin": "clock-clock24_V2.26.12.3.1.bin",
-      "sha256": "50c1dbc7ac1b69f8ca6391c6e5651e340c71fe490afbeedcdb12ae538882c899",
-      "date": "2026-12-03",
-      "note": "Webseiten hängen nicht mehr sekundenlang. Ursache war der Webserver: Er nahm immer genau eine Verbindung an und wartete darauf bis zu 5 Sekunden auf eine Anfrage. Browser wie Chrome, Edge und Safari öffnen aber vorsorglich mehrere Verbindungen, von denen einige leer bleiben. Erwischte der Server eine leere, lag die echte Anfrage (Seite oder Daten) bis zu 5 Sekunden, bei mehreren leeren Verbindungen auch länger."
     }
   ]
 }
