@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.39.0",
+  "version": "0.40.0",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.39.0-debian13-amd64-python313.tar.gz",
-  "sha256": "253c7e3d6876b8c6e19752b3650e7618aa8e4dd39c24d164f0ac5e0a4c9c72af",
+  "file": "FCG-Zentrale-0.40.0-debian13-amd64-python313.tar.gz",
+  "sha256": "0d2525b2892fd6171d99c74dc0af4160396424dd08006769e370cdff7eec820b",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Schneller: Datenpr\u00fcfung, Statistik und Auswertung bleiben nach einer Abholung ohne neue Eintr\u00e4ge im Zwischenspeicher (bisher jedes Mal neu gerechnet). Export h\u00e4ngt neue Eintr\u00e4ge nur noch an, Vorrechnen nur f\u00fcr k\u00fcrzlich ge\u00f6ffnete Seiten, Auswertung l\u00e4dt nur den n\u00f6tigen Zeitraum. Warnung \u201eH\u00e4nger\u201c ohne Dauer- und Fehlalarme. \u00dcbersicht frischt nicht auf, w\u00e4hrend du im Update-Assistenten tippst.",
-    "en": "Faster: data check, statistics and analysis stay cached after a run without new entries (previously recomputed every time). Export only appends new entries, precomputing only for recently opened pages, analysis loads only the needed range. Stall alert without permanent or false alarms. Overview no longer refreshes while you type in the update assistant."
+    "de": "Fl\u00fcssig auch bei 10 bis 20 gleichzeitigen Aufrufen: Datenpr\u00fcfung, Statistik und Auswertung rechnen in eigenen Rechenprozessen auf mehreren Kernen, jede Ansicht nur einmal, und w\u00e4hrend einer Abholung kommt sofort das letzte Ergebnis statt zu warten. Leichte Seiten brauchen etwa halb so viel Rechenzeit. Gemessen mit 20 gleichzeitigen Aufrufen: h\u00f6chstens 0,3 s statt bis 8 s, w\u00e4hrend einer Abholung h\u00f6chstens 0,75 s statt bis 28 s.",
+    "en": "Smooth even with 10 to 20 simultaneous requests: data check, statistics and analysis are computed in separate worker processes on several cores, each view only once, and during a collection run the last result is shown at once instead of waiting. Light pages need about half the CPU time. Measured with 20 simultaneous requests: at most 0.3 s instead of up to 8 s, during a run at most 0.75 s instead of up to 28 s."
   },
-  "signature": "MEQCIHy119e9ZU3Fqfb4O/RLQUzsG+/8p8A8hirFJlxkmZG8AiAodrLZVngbN+bNsBeLDgw3GJoA13KHVs8apQuMcpwwzQ=="
+  "signature": "MEUCIFijsCL5B4npOx0/5JUiG/ViE2ayoenSaWbADHjqJbmoAiEAgbe4+ZPDk6dQ72fZnVJ/q23WUL6jFIMcYzzNMrJshfI="
 }
