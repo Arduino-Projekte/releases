@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.40.2",
+  "version": "0.40.3",
   "notes": {
-    "de": "Übersicht, Messstellen und Warnungen reagieren bei paralleler Nutzung schneller. Datenprüfungen lesen die Historie nur einmal, und parallele ZIP-Downloads teilen sich bei gleichem Datenstand den Archivaufbau. Auswertungen zeigen den Berechnungszeitpunkt und kennzeichnen Zwischenstände.",
-    "en": "Overview, measuring points and alerts respond faster under concurrent use. Data quality checks read the history once, and concurrent ZIP downloads share archive generation for the same snapshot. Analysis pages show when results were calculated and label previous results."
+    "de": "Die Zentrale speichert Abruffehler mit Ursache, Abhollauf und bestätigter Behebung. RAM-Log-Fehler sind direkt am Gateway und im Abhollauf verlinkt. Die Abrufhistorie lässt sich filtern und als CSV exportieren.",
+    "en": "The central application keeps a history of fetch failures, their causes, collection runs and confirmed recovery. RAM log failures are linked from the gateway and collection run. The history supports filters and CSV export."
   }
 }
