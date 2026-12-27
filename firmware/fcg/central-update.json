@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.40.1",
+  "version": "0.40.2",
   "notes": {
-    "de": "Fehlgeschlagene CSV-Exporte werden nachgeholt. Die automatische Abholung erholt sich von temporären Datenbankfehlern und nutzt eine monotone Uhr. Tagesberichte unterscheiden Zähler desselben Gateways. Große ZIP-Downloads nutzen weniger Arbeitsspeicher.",
-    "en": "Failed CSV exports are retried. Scheduled collection recovers from temporary database errors and uses a monotonic clock. Daily reports distinguish counters on the same gateway. Large ZIP downloads use less memory."
+    "de": "Übersicht, Messstellen und Warnungen reagieren bei paralleler Nutzung schneller. Datenprüfungen lesen die Historie nur einmal, und parallele ZIP-Downloads teilen sich bei gleichem Datenstand den Archivaufbau. Auswertungen zeigen den Berechnungszeitpunkt und kennzeichnen Zwischenstände.",
+    "en": "Overview, measuring points and alerts respond faster under concurrent use. Data quality checks read the history once, and concurrent ZIP downloads share archive generation for the same snapshot. Analysis pages show when results were calculated and label previous results."
   }
 }

@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.40.1",
+  "version": "0.40.2",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.40.1-debian13-amd64-python313.tar.gz",
-  "sha256": "191b1a555c5aaff017a6e4b891ebb3414f798b7b3d0f14a510193f976122d0bc",
+  "file": "FCG-Zentrale-0.40.2-debian13-amd64-python313.tar.gz",
+  "sha256": "1aedd3aeeaa6e28ecff74e56408e1b4d089ae482302c304e3e76dc64c6ae5938",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Fehlgeschlagene CSV-Exporte werden nachgeholt. Die automatische Abholung erholt sich von tempor\u00e4ren Datenbankfehlern und nutzt eine monotone Uhr. Tagesberichte unterscheiden Z\u00e4hler desselben Gateways. Gro\u00dfe ZIP-Downloads nutzen weniger Arbeitsspeicher.",
-    "en": "Failed CSV exports are retried. Scheduled collection recovers from temporary database errors and uses a monotonic clock. Daily reports distinguish counters on the same gateway. Large ZIP downloads use less memory."
+    "de": "\u00dcbersicht, Messstellen und Warnungen reagieren bei paralleler Nutzung schneller. Datenpr\u00fcfungen lesen die Historie nur einmal, und parallele ZIP-Downloads teilen sich bei gleichem Datenstand den Archivaufbau. Auswertungen zeigen den Berechnungszeitpunkt und kennzeichnen Zwischenst\u00e4nde.",
+    "en": "Overview, measuring points and alerts respond faster under concurrent use. Data quality checks read the history once, and concurrent ZIP downloads share archive generation for the same snapshot. Analysis pages show when results were calculated and label previous results."
   },
-  "signature": "MEQCICrIHD9d4uGZ9SUCkSplXNWkumW9oswuIaIXRfAY6XdXAiBrynzq/0R8FCzOzIOfmcoXZdr1bQ5mX++NXsLQ6QDMfQ=="
+  "signature": "MEYCIQCW4rFQBEoscrBzX+La6oBqyJr6ZZuYWfN2xodgLB07jwIhAO3c2eOE/xOZ3gtkM3YkY7oxIlft+YdYNirzG+jZG6M1"
 }
