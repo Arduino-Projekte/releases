@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.268.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.269.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.268",
-  "bin": "knx-led-controller-16m-w_0.1.268.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.268.bin.gz",
-  "sha256": "043e222023bf0ae0eb2c29fd830f263fd0aab6cc134c3998c0b9493cfd04c442",
-  "message": "Hinweise zur Konfiguration springen direkt zur betroffenen Einstellung: Seite, Reiter und Regler werden geoeffnet und markiert",
+  "version": "0.1.269",
+  "bin": "knx-led-controller-16m-w_0.1.269.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.269.bin.gz",
+  "sha256": "46b17ffbf623bfa4e6e6db8048008bc98e176c8fdf2cb13746a2e28353af4a88",
+  "message": "Korrektur: Der KNX-Empfang konnte Core 0 bis zu mehrere Sekunden festhalten; Lichtstart und Animation ruckelten",
   "http_code": 200
 }

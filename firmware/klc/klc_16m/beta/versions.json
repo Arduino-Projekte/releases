@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.269",
+      "bin": "knx-led-controller-16m_0.1.269.bin.gz",
+      "sha256": "5fe398b6c3b6df3c68e0f655e6c3505d6293b0b67b277775d1df4eaac1d0e548",
+      "date": "2026-12-27",
+      "note": "Korrektur: Der KNX-Empfang konnte Core 0 bis zu mehrere Sekunden festhalten; Lichtstart und Animation ruckelten"
+    },
+    {
       "version": "0.1.268",
       "bin": "knx-led-controller-16m_0.1.268.bin.gz",
       "sha256": "09af41c6527006cb43bda2ae91a0b17de9eb1cee8679cd7b9a985acd59e3ef38",
@@ -27,13 +34,6 @@
       "sha256": "3ef9ef9d1f936eb1c4e2c4ad66b030fa78573d668f60661ada79411b5e474797",
       "date": "2026-12-26",
       "note": "Szenenwechsel ohne Spruenge und dunkle Zwischenbilder: Ende der Uebernahme, Umschalten ohne Uebergangszeit, wiederholte Szene und Wechsel waehrend eines Aufbaus"
-    },
-    {
-      "version": "0.1.264",
-      "bin": "knx-led-controller-16m_0.1.264.bin.gz",
-      "sha256": "8954acbe01da9ac10e7884ff4559bdc9e41b78ee7d99db65ef7350ef11f37d14",
-      "date": "2026-12-26",
-      "note": "Ausgangsfolge laeuft waehrend Webseitenaufrufen im Takt weiter, Backup und Szenenexport halten Animationen nicht mehr an, automatische Updates versuchen es nach einem Fehler erneut"
     }
   ]
 }
