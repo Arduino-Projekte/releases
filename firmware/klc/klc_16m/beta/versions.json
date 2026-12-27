@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.268",
+      "bin": "knx-led-controller-16m_0.1.268.bin.gz",
+      "sha256": "09af41c6527006cb43bda2ae91a0b17de9eb1cee8679cd7b9a985acd59e3ef38",
+      "date": "2026-12-27",
+      "note": "Hinweise zur Konfiguration springen direkt zur betroffenen Einstellung: Seite, Reiter und Regler werden geoeffnet und markiert"
+    },
+    {
       "version": "0.1.267",
       "bin": "knx-led-controller-16m_0.1.267.bin.gz",
       "sha256": "1dd51eca6c9d4d323916a08cdee7d2d789b64cfe4e55ac0912e834f74d8467f7",
@@ -27,13 +34,6 @@
       "sha256": "8954acbe01da9ac10e7884ff4559bdc9e41b78ee7d99db65ef7350ef11f37d14",
       "date": "2026-12-26",
       "note": "Ausgangsfolge laeuft waehrend Webseitenaufrufen im Takt weiter, Backup und Szenenexport halten Animationen nicht mehr an, automatische Updates versuchen es nach einem Fehler erneut"
-    },
-    {
-      "version": "0.1.263",
-      "bin": "knx-led-controller-16m_0.1.263.bin.gz",
-      "sha256": "7fa50ec3c30a855115bebc7c58cdef5c4f0b117d75b434175875bb40cdc9f831",
-      "date": "2026-12-24",
-      "note": "Netzwerkadresse kommt nach einem Neustart zuverlaessiger, Backup-Import laeuft ueberall ueber denselben Weg, neue Geraete starten im Stable-Kanal mit automatischer Installation"
     }
   ]
 }

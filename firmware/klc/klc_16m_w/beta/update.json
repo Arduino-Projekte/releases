@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.267.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.268.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.267",
-  "bin": "knx-led-controller-16m-w_0.1.267.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.267.bin.gz",
-  "sha256": "f179d6ebee5c5ae731761c69e1dcee06e4dabf5b3f1050eda011dad27853eec8",
-  "message": "Ausgaenge: LED pruefen, Konfiguration pruefen, Weitere Einstellungen; Szeneneditor: Leistung abschaetzen, Vergleichen, fruehere Staende, Favoriten; Support: lesbarer Diagnosebericht; Hilfe: Problem finden; Korrektur: Max. Helligkeit des Ausgangs wirkt nur noch einmal",
+  "version": "0.1.268",
+  "bin": "knx-led-controller-16m-w_0.1.268.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.268.bin.gz",
+  "sha256": "043e222023bf0ae0eb2c29fd830f263fd0aab6cc134c3998c0b9493cfd04c442",
+  "message": "Hinweise zur Konfiguration springen direkt zur betroffenen Einstellung: Seite, Reiter und Regler werden geoeffnet und markiert",
   "http_code": 200
 }
