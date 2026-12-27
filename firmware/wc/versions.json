@@ -1,18 +1,18 @@
 {
     "items": [
         {
+            "version": "V4.26.12.27.1",
+            "bin": "word-clock-IV_V4.26.12.27.1.bin",
+            "sha256": "d75b26b374884b6d9041c4cf1f63810c4bcb29ebdc9df094dc061c1b463569c3",
+            "date": "2026-12-27",
+            "note": "Grosses Ausbaupaket: Zugriffsschutz, Einrichtungsassistent, Suche, Favoriten, Profile, Nachtbetrieb, Stromgrenze, Ereigniskalender, Anzeigesequenzen, Nachrichtenzentrale, CO2-Verlauf, Diagnose-Seite mit Bericht, LDR-Kalibrierung, Selbsttest, Icon-Werkzeuge, abgesicherter Modus und viele Stabilitaetskorrekturen"
+        },
+        {
             "version": "V4.26.12.26.2",
             "bin": "word-clock-IV_V4.26.12.26.2.bin",
             "sha256": "e7f45bae402d11378f30136979ca29019b31219b06264179f098f6ce47c94d1f",
             "date": "2026-12-26",
             "note": "Wetter- und Finanzabruf nutzen gleich nach dem Start den grossen Zusatzspeicher (PSRAM) statt des knappen internen RAM. Die Wetterseite nennt bei Fehlern die genaue Ursache"
-        },
-        {
-            "version": "V4.26.12.26.1",
-            "bin": "word-clock-IV_V4.26.12.26.1.bin",
-            "sha256": "1341f493fb5c8880abb9a56a5a7440dfb21788f4df174b75b15740b53611bac3",
-            "date": "2026-12-26",
-            "note": "Info-Seite und Bilderverwaltung halten das Bild nicht mehr an. Timer werden nach einer Unterbrechung nachgeholt. Haengendes Online-Update bricht ab, statt die Uhr dunkel zu lassen; nie zwei Updates oder Toene gleichzeitig"
         },
         {
             "version": "V4.26.12.24.2",
