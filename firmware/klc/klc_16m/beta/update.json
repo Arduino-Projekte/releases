@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.266.bin.gz",
+  "url": "knx-led-controller-16m_0.1.267.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.266",
-  "bin": "knx-led-controller-16m_0.1.266.bin.gz",
-  "file": "knx-led-controller-16m_0.1.266.bin.gz",
-  "sha256": "0d5f9feca069e0678aef7468916a31f753e1f211ab53cf8858a45dcd1bb8e3c5",
-  "message": "Updateseite: Statusabfragen enden auch ohne Antwort, ein gemeinsamer Abruf statt zwei, Versionsliste nur einmal, klarer Upload- und Neustartstatus, Sicherheits-Token nicht mehr in der Upload-Adresse",
+  "version": "0.1.267",
+  "bin": "knx-led-controller-16m_0.1.267.bin.gz",
+  "file": "knx-led-controller-16m_0.1.267.bin.gz",
+  "sha256": "1dd51eca6c9d4d323916a08cdee7d2d789b64cfe4e55ac0912e834f74d8467f7",
+  "message": "Ausgaenge: LED pruefen, Konfiguration pruefen, Weitere Einstellungen; Szeneneditor: Leistung abschaetzen, Vergleichen, fruehere Staende, Favoriten; Support: lesbarer Diagnosebericht; Hilfe: Problem finden; Korrektur: Max. Helligkeit des Ausgangs wirkt nur noch einmal",
   "http_code": 200
 }

@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.267",
+      "bin": "knx-led-controller-16m-w_0.1.267.bin.gz",
+      "sha256": "f179d6ebee5c5ae731761c69e1dcee06e4dabf5b3f1050eda011dad27853eec8",
+      "date": "2026-12-27",
+      "note": "Ausgaenge: LED pruefen, Konfiguration pruefen, Weitere Einstellungen; Szeneneditor: Leistung abschaetzen, Vergleichen, fruehere Staende, Favoriten; Support: lesbarer Diagnosebericht; Hilfe: Problem finden; Korrektur: Max. Helligkeit des Ausgangs wirkt nur noch einmal"
+    },
+    {
       "version": "0.1.266",
       "bin": "knx-led-controller-16m-w_0.1.266.bin.gz",
       "sha256": "7647a6d4602e8131dc2b74ecd3a7effec38e11dd7b6acf0ca638979792949e4a",
@@ -27,13 +34,6 @@
       "sha256": "b3cf991a15a4603b293ffc625cbef25de1d43e786d7858e58b5d8090020efd28",
       "date": "2026-12-24",
       "note": "Netzwerkadresse kommt nach einem Neustart zuverlaessiger, Backup-Import laeuft ueberall ueber denselben Weg, neue Geraete starten im Stable-Kanal mit automatischer Installation"
-    },
-    {
-      "version": "0.1.262",
-      "bin": "knx-led-controller-16m-w_0.1.262.bin.gz",
-      "sha256": "f45eb8151efa1ff8362847ee63c93a98ce4e38257c76e01252684d7007569b63",
-      "date": "2026-12-24",
-      "note": "Einstellungen pruefen und speichern laeuft neben der Animation, das Bild steht dabei nicht mehr kurz"
     }
   ]
 }
