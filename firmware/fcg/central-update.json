@@ -1,8 +1,8 @@
 {
   "schema": "fcg_central_release_v1",
-  "version": "0.40.4",
+  "version": "0.40.5",
   "notes": {
-    "de": "Ein gemeinsames Docker-Paket für Installation und Updates auf amd64 und arm64. Die Zentrale liest das ZIP über Webupload oder SMB ein.",
-    "en": "One Docker package for installation and updates on amd64 and arm64. The central application imports the ZIP from the browser or SMB."
+    "de": "Offline-Updates der Zentrale lassen sich direkt unter Verwaltung → Zentrale-Update auf SMB suchen, prüfen und zur Installation bestätigen.",
+    "en": "Search SMB for offline central updates, review the checks and confirm installation from Administration → Central update."
   }
 }

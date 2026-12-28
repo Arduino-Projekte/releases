@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.40.4",
+  "version": "0.40.5",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.40.4-debian13-amd64-python313.tar.gz",
-  "sha256": "d30c58eb76e740fdd4dd244830d4106efd1f81403051fab8ad6016d735eebe75",
+  "file": "FCG-Zentrale-0.40.5-debian13-amd64-python313.tar.gz",
+  "sha256": "028bb85ed021a25e34598ca6374050f26212a02a3e9ff9322ce933a1fc2413a5",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Ein gemeinsames Docker-Paket f\u00fcr Installation und Updates auf amd64 und arm64. Die Zentrale liest das ZIP \u00fcber Webupload oder SMB ein.",
-    "en": "One Docker package for installation and updates on amd64 and arm64. The central application imports the ZIP from the browser or SMB."
+    "de": "Offline-Updates der Zentrale lassen sich direkt unter Verwaltung \u2192 Zentrale-Update auf SMB suchen, pr\u00fcfen und zur Installation best\u00e4tigen.",
+    "en": "Search SMB for offline central updates, review the checks and confirm installation from Administration \u2192 Central update."
   },
-  "signature": "MEUCIBxQ5rpyfG79/s284YU/HNtM+GHpQ/6xaOfHGQX2YUz1AiEAjAH9quZwiMcMjDyuifU6pFhBLlosBCtq+hpOKMBt5ts="
+  "signature": "MEQCIHMSqIMC8wdPo+4OrVSqEPKielkCPt6LQxCBYkf6e+qRAiB6khHSAzPUYlxGNprRvS4bMbQu/7tJv1QfdbNVmzypeA=="
 }
