@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.271",
+      "bin": "knx-led-controller-16m-w_0.1.271.bin.gz",
+      "sha256": "ca25632e14b5cde6410f06223dd99afd7665db749b6fbd606d8c050437582101",
+      "date": "2026-12-28",
+      "note": "KNX-Verbindung haelt Animationen nicht mehr an: Empfang, Quittungen und Wiederholungen laufen ohne Rendersperre"
+    },
+    {
       "version": "0.1.269",
       "bin": "knx-led-controller-16m-w_0.1.269.bin.gz",
       "sha256": "46b17ffbf623bfa4e6e6db8048008bc98e176c8fdf2cb13746a2e28353af4a88",
@@ -27,13 +34,6 @@
       "sha256": "7647a6d4602e8131dc2b74ecd3a7effec38e11dd7b6acf0ca638979792949e4a",
       "date": "2026-12-26",
       "note": "Updateseite: Statusabfragen enden auch ohne Antwort, ein gemeinsamer Abruf statt zwei, Versionsliste nur einmal, klarer Upload- und Neustartstatus, Sicherheits-Token nicht mehr in der Upload-Adresse"
-    },
-    {
-      "version": "0.1.265",
-      "bin": "knx-led-controller-16m-w_0.1.265.bin.gz",
-      "sha256": "bf6895c33809bfe107edfe418e83dedc9142fea1c4dd871be04f061ea603d426",
-      "date": "2026-12-26",
-      "note": "Szenenwechsel ohne Spruenge und dunkle Zwischenbilder: Ende der Uebernahme, Umschalten ohne Uebergangszeit, wiederholte Szene und Wechsel waehrend eines Aufbaus"
     }
   ]
 }

@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.269.bin.gz",
+  "url": "knx-led-controller-16m_0.1.271.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.269",
-  "bin": "knx-led-controller-16m_0.1.269.bin.gz",
-  "file": "knx-led-controller-16m_0.1.269.bin.gz",
-  "sha256": "5fe398b6c3b6df3c68e0f655e6c3505d6293b0b67b277775d1df4eaac1d0e548",
-  "message": "Korrektur: Der KNX-Empfang konnte Core 0 bis zu mehrere Sekunden festhalten; Lichtstart und Animation ruckelten",
+  "version": "0.1.271",
+  "bin": "knx-led-controller-16m_0.1.271.bin.gz",
+  "file": "knx-led-controller-16m_0.1.271.bin.gz",
+  "sha256": "dae6537d68c5e7d5a1f12b6119f202b10fb3121751e2a446be91986ad7827e6d",
+  "message": "KNX-Verbindung haelt Animationen nicht mehr an: Empfang, Quittungen und Wiederholungen laufen ohne Rendersperre",
   "http_code": 200
 }
