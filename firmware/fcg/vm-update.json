@@ -1,13 +1,13 @@
 {
   "schema": "fcg_vm_package_v1",
-  "version": "0.40.3",
+  "version": "0.40.4",
   "target": "debian13-amd64-python313",
-  "file": "FCG-Zentrale-0.40.3-debian13-amd64-python313.tar.gz",
-  "sha256": "5548d4506a66468418165a9b5a2599efde912aefa0992f2896d6ae70a995582a",
+  "file": "FCG-Zentrale-0.40.4-debian13-amd64-python313.tar.gz",
+  "sha256": "d30c58eb76e740fdd4dd244830d4106efd1f81403051fab8ad6016d735eebe75",
   "key_id": "prod-2026-09",
   "notes": {
-    "de": "Die Zentrale speichert Abruffehler mit Ursache, Abhollauf und best\u00e4tigter Behebung. RAM-Log-Fehler sind direkt am Gateway und im Abhollauf verlinkt. Die Abrufhistorie l\u00e4sst sich filtern und als CSV exportieren.",
-    "en": "The central application keeps a history of fetch failures, their causes, collection runs and confirmed recovery. RAM log failures are linked from the gateway and collection run. The history supports filters and CSV export."
+    "de": "Ein gemeinsames Docker-Paket f\u00fcr Installation und Updates auf amd64 und arm64. Die Zentrale liest das ZIP \u00fcber Webupload oder SMB ein.",
+    "en": "One Docker package for installation and updates on amd64 and arm64. The central application imports the ZIP from the browser or SMB."
   },
-  "signature": "MEYCIQCggbthyRWGTnysdnih7/xgQw2pAiTjQgyjoyaguvv9+gIhAIxRluzUz04warJeZcKwWxTkDk9EhbR2NQhEaf5upOxN"
+  "signature": "MEUCIBxQ5rpyfG79/s284YU/HNtM+GHpQ/6xaOfHGQX2YUz1AiEAjAH9quZwiMcMjDyuifU6pFhBLlosBCtq+hpOKMBt5ts="
 }
