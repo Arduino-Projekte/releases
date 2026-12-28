@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.274",
+      "bin": "knx-led-controller-16m-w_0.1.274.bin.gz",
+      "sha256": "0c6c884e05f63a65744c5fa7140402b5bc625039e271bcd9b24b547d2d15d796",
+      "date": "2026-12-28",
+      "note": "Hinweise und Markierung verschwinden nach dem Speichern ohne Neuladen; Szeneneditor: Aenderungen speichern direkt in der Leiste oben"
+    },
+    {
       "version": "0.1.273",
       "bin": "knx-led-controller-16m-w_0.1.273.bin.gz",
       "sha256": "3ea75430c41212a2f8ccc4049b94324795e570e7e3d330c5d967e68eb1230c04",
@@ -27,13 +34,6 @@
       "sha256": "043e222023bf0ae0eb2c29fd830f263fd0aab6cc134c3998c0b9493cfd04c442",
       "date": "2026-12-27",
       "note": "Hinweise zur Konfiguration springen direkt zur betroffenen Einstellung: Seite, Reiter und Regler werden geoeffnet und markiert"
-    },
-    {
-      "version": "0.1.267",
-      "bin": "knx-led-controller-16m-w_0.1.267.bin.gz",
-      "sha256": "f179d6ebee5c5ae731761c69e1dcee06e4dabf5b3f1050eda011dad27853eec8",
-      "date": "2026-12-27",
-      "note": "Ausgaenge: LED pruefen, Konfiguration pruefen, Weitere Einstellungen; Szeneneditor: Leistung abschaetzen, Vergleichen, fruehere Staende, Favoriten; Support: lesbarer Diagnosebericht; Hilfe: Problem finden; Korrektur: Max. Helligkeit des Ausgangs wirkt nur noch einmal"
     }
   ]
 }

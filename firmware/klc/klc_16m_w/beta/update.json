@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.273.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.274.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.273",
-  "bin": "knx-led-controller-16m-w_0.1.273.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.273.bin.gz",
-  "sha256": "3ea75430c41212a2f8ccc4049b94324795e570e7e3d330c5d967e68eb1230c04",
-  "message": "Animationen laufen unabhaengig von KNX, Webseite und Netzwerk weiter; die gemeinsame Sperre beider Prozessorkerne ist entfernt",
+  "version": "0.1.274",
+  "bin": "knx-led-controller-16m-w_0.1.274.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.274.bin.gz",
+  "sha256": "0c6c884e05f63a65744c5fa7140402b5bc625039e271bcd9b24b547d2d15d796",
+  "message": "Hinweise und Markierung verschwinden nach dem Speichern ohne Neuladen; Szeneneditor: Aenderungen speichern direkt in der Leiste oben",
   "http_code": 200
 }
