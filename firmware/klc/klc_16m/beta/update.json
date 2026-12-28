@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.271.bin.gz",
+  "url": "knx-led-controller-16m_0.1.273.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.271",
-  "bin": "knx-led-controller-16m_0.1.271.bin.gz",
-  "file": "knx-led-controller-16m_0.1.271.bin.gz",
-  "sha256": "dae6537d68c5e7d5a1f12b6119f202b10fb3121751e2a446be91986ad7827e6d",
-  "message": "KNX-Verbindung haelt Animationen nicht mehr an: Empfang, Quittungen und Wiederholungen laufen ohne Rendersperre",
+  "version": "0.1.273",
+  "bin": "knx-led-controller-16m_0.1.273.bin.gz",
+  "file": "knx-led-controller-16m_0.1.273.bin.gz",
+  "sha256": "159ecd9bceb3d73c84cef97c1487059bfce930f2743954f5b6a85ea00583a82b",
+  "message": "Animationen laufen unabhaengig von KNX, Webseite und Netzwerk weiter; die gemeinsame Sperre beider Prozessorkerne ist entfernt",
   "http_code": 200
 }

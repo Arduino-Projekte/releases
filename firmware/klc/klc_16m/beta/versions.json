@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.273",
+      "bin": "knx-led-controller-16m_0.1.273.bin.gz",
+      "sha256": "159ecd9bceb3d73c84cef97c1487059bfce930f2743954f5b6a85ea00583a82b",
+      "date": "2026-12-28",
+      "note": "Animationen laufen unabhaengig von KNX, Webseite und Netzwerk weiter; die gemeinsame Sperre beider Prozessorkerne ist entfernt"
+    },
+    {
       "version": "0.1.271",
       "bin": "knx-led-controller-16m_0.1.271.bin.gz",
       "sha256": "dae6537d68c5e7d5a1f12b6119f202b10fb3121751e2a446be91986ad7827e6d",
@@ -27,13 +34,6 @@
       "sha256": "1dd51eca6c9d4d323916a08cdee7d2d789b64cfe4e55ac0912e834f74d8467f7",
       "date": "2026-12-27",
       "note": "Ausgaenge: LED pruefen, Konfiguration pruefen, Weitere Einstellungen; Szeneneditor: Leistung abschaetzen, Vergleichen, fruehere Staende, Favoriten; Support: lesbarer Diagnosebericht; Hilfe: Problem finden; Korrektur: Max. Helligkeit des Ausgangs wirkt nur noch einmal"
-    },
-    {
-      "version": "0.1.266",
-      "bin": "knx-led-controller-16m_0.1.266.bin.gz",
-      "sha256": "0d5f9feca069e0678aef7468916a31f753e1f211ab53cf8858a45dcd1bb8e3c5",
-      "date": "2026-12-26",
-      "note": "Updateseite: Statusabfragen enden auch ohne Antwort, ein gemeinsamer Abruf statt zwei, Versionsliste nur einmal, klarer Upload- und Neustartstatus, Sicherheits-Token nicht mehr in der Upload-Adresse"
     }
   ]
 }
