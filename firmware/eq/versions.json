@@ -1,25 +1,18 @@
 {
     "items": [
         {
+            "version": "V2.26.12.30.1",
+            "bin": "equinox-clock_V2.26.12.30.1.bin",
+            "sha256": "816a53e069b0fe4dde1378fcba384481f88336fc85b7ef965783bd0113e1dfd6",
+            "date": "2026-12-30",
+            "note": "Die Uhr meldet sich im Router als Equinox-Clock bzw. Liquid-Clock statt mit dem Chipnamen esp32s3-XXXXXX"
+        },
+        {
             "version": "V2.26.12.26.3",
             "bin": "equinox-clock_V2.26.12.26.3.bin",
             "sha256": "ab28f0dd872de4136f1d014d21b8df70c1c9845be02e8c1108e6d29be892479d",
             "date": "2026-12-26",
             "note": "Sicherer Datenabruf: HTTPS wird geprueft, Zugangsdaten bleiben geheim, Antworten sind begrenzt; Speichern meldet nur echten Erfolg"
-        },
-        {
-            "version": "V2.26.12.26.2",
-            "bin": "equinox-clock_V2.26.12.26.2.bin",
-            "sha256": "913bf7b2ca9adcfb931f499eb3e90c3b4b0a286700928c7b8f1460555f2cdee8",
-            "date": "2026-12-26",
-            "note": "Neue Seite Diagnose: Die Uhr misst selbst, wie gleichmaessig die LED-Bilder laufen, zaehlt Ruckler und zeigt, was sie ausgeloest hat"
-        },
-        {
-            "version": "V2.26.12.26.1",
-            "bin": "equinox-clock_V2.26.12.26.1.bin",
-            "sha256": "6cf28a57fc0fc8e4f0533a8081f5a4527b312c583a61519c64c2ca59641b75d9",
-            "date": "2026-12-26",
-            "note": "Animationen stocken nicht mehr, solange die Uhrzeit fehlt; kein Flimmern mehr, wenn die Strombegrenzung bei voller Helligkeit greift; weniger Flash-Schreiben beim WLAN; Webseite laedt nach dem ersten Mal deutlich schneller; Update und Hochladen stoeren sich nicht mehr"
         },
         {
             "version": "V2.26.12.24.4",
