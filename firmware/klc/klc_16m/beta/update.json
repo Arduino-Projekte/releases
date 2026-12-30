@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.274.bin.gz",
+  "url": "knx-led-controller-16m_0.1.275.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.274",
-  "bin": "knx-led-controller-16m_0.1.274.bin.gz",
-  "file": "knx-led-controller-16m_0.1.274.bin.gz",
-  "sha256": "700239d39734bbf45dc6a6f4175a1c1ef9da1ba7ace24d9e65edd4e15dfd6afa",
-  "message": "Hinweise und Markierung verschwinden nach dem Speichern ohne Neuladen; Szeneneditor: Aenderungen speichern direkt in der Leiste oben",
+  "version": "0.1.275",
+  "bin": "knx-led-controller-16m_0.1.275.bin.gz",
+  "file": "knx-led-controller-16m_0.1.275.bin.gz",
+  "sha256": "7ed80b0d3627e2359d5e5d4f931a8e720c67a71932713b1f0c88c459158d973f",
+  "message": "Animationen auf langen Streifen laufen wieder fluessig: Was je LED gerechnet wird, liegt im RAM und wartet nicht mehr auf den Flash",
   "http_code": 200
 }

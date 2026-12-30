@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.275",
+      "bin": "knx-led-controller-16m-w_0.1.275.bin.gz",
+      "sha256": "d619e53b0d5a25ce9eda28668497d461beeb45e33ba5a6bfd98722123612b098",
+      "date": "2026-12-30",
+      "note": "Animationen auf langen Streifen laufen wieder fluessig: Was je LED gerechnet wird, liegt im RAM und wartet nicht mehr auf den Flash"
+    },
+    {
       "version": "0.1.274",
       "bin": "knx-led-controller-16m-w_0.1.274.bin.gz",
       "sha256": "0c6c884e05f63a65744c5fa7140402b5bc625039e271bcd9b24b547d2d15d796",
@@ -27,13 +34,6 @@
       "sha256": "46b17ffbf623bfa4e6e6db8048008bc98e176c8fdf2cb13746a2e28353af4a88",
       "date": "2026-12-27",
       "note": "Korrektur: Der KNX-Empfang konnte Core 0 bis zu mehrere Sekunden festhalten; Lichtstart und Animation ruckelten"
-    },
-    {
-      "version": "0.1.268",
-      "bin": "knx-led-controller-16m-w_0.1.268.bin.gz",
-      "sha256": "043e222023bf0ae0eb2c29fd830f263fd0aab6cc134c3998c0b9493cfd04c442",
-      "date": "2026-12-27",
-      "note": "Hinweise zur Konfiguration springen direkt zur betroffenen Einstellung: Seite, Reiter und Regler werden geoeffnet und markiert"
     }
   ]
 }
