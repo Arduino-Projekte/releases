@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.277",
+      "bin": "knx-led-controller-16m-w_0.1.277.bin.gz",
+      "sha256": "d08cb15cbf27b021a4f71ce5fc7e69c17d2def632f71e91cce38b1a0911093d9",
+      "date": "2026-12-30",
+      "note": "Updates ueber das Netz brauchen weniger freien Arbeitsspeicher, wichtig fuer Geraete mit vielen LEDs. Rund 8 KB mehr Speicher bleiben frei."
+    },
+    {
       "version": "0.1.275",
       "bin": "knx-led-controller-16m-w_0.1.275.bin.gz",
       "sha256": "d619e53b0d5a25ce9eda28668497d461beeb45e33ba5a6bfd98722123612b098",
@@ -27,13 +34,6 @@
       "sha256": "ca25632e14b5cde6410f06223dd99afd7665db749b6fbd606d8c050437582101",
       "date": "2026-12-28",
       "note": "KNX-Verbindung haelt Animationen nicht mehr an: Empfang, Quittungen und Wiederholungen laufen ohne Rendersperre"
-    },
-    {
-      "version": "0.1.269",
-      "bin": "knx-led-controller-16m-w_0.1.269.bin.gz",
-      "sha256": "46b17ffbf623bfa4e6e6db8048008bc98e176c8fdf2cb13746a2e28353af4a88",
-      "date": "2026-12-27",
-      "note": "Korrektur: Der KNX-Empfang konnte Core 0 bis zu mehrere Sekunden festhalten; Lichtstart und Animation ruckelten"
     }
   ]
 }

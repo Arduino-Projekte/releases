@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.275.bin.gz",
+  "url": "knx-led-controller-16m_0.1.277.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.275",
-  "bin": "knx-led-controller-16m_0.1.275.bin.gz",
-  "file": "knx-led-controller-16m_0.1.275.bin.gz",
-  "sha256": "7ed80b0d3627e2359d5e5d4f931a8e720c67a71932713b1f0c88c459158d973f",
-  "message": "Animationen auf langen Streifen laufen wieder fluessig: Was je LED gerechnet wird, liegt im RAM und wartet nicht mehr auf den Flash",
+  "version": "0.1.277",
+  "bin": "knx-led-controller-16m_0.1.277.bin.gz",
+  "file": "knx-led-controller-16m_0.1.277.bin.gz",
+  "sha256": "ddb70aebde5cc097c493849fc72a8cd24e722a4d9fac278dd5178c07177b7ce0",
+  "message": "Updates ueber das Netz brauchen weniger freien Arbeitsspeicher, wichtig fuer Geraete mit vielen LEDs. Rund 8 KB mehr Speicher bleiben frei.",
   "http_code": 200
 }
