@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.278",
+      "bin": "knx-led-controller-16m-w_0.1.278.bin.gz",
+      "sha256": "0449e5abfce03d8b7f729aa735858dd796414011891b751c32949ab6be3a0cd9",
+      "date": "2026-12-31",
+      "note": "Dauerlog: Datum und Uhrzeit stehen jetzt auch dann an den Eintraegen, wenn nur Fehler oder Warnungen gespeichert werden."
+    },
+    {
       "version": "0.1.277",
       "bin": "knx-led-controller-16m-w_0.1.277.bin.gz",
       "sha256": "d08cb15cbf27b021a4f71ce5fc7e69c17d2def632f71e91cce38b1a0911093d9",
@@ -27,13 +34,6 @@
       "sha256": "3ea75430c41212a2f8ccc4049b94324795e570e7e3d330c5d967e68eb1230c04",
       "date": "2026-12-28",
       "note": "Animationen laufen unabhaengig von KNX, Webseite und Netzwerk weiter; die gemeinsame Sperre beider Prozessorkerne ist entfernt"
-    },
-    {
-      "version": "0.1.271",
-      "bin": "knx-led-controller-16m-w_0.1.271.bin.gz",
-      "sha256": "ca25632e14b5cde6410f06223dd99afd7665db749b6fbd606d8c050437582101",
-      "date": "2026-12-28",
-      "note": "KNX-Verbindung haelt Animationen nicht mehr an: Empfang, Quittungen und Wiederholungen laufen ohne Rendersperre"
     }
   ]
 }

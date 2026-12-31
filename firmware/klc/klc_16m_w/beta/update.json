@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.277.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.278.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.277",
-  "bin": "knx-led-controller-16m-w_0.1.277.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.277.bin.gz",
-  "sha256": "d08cb15cbf27b021a4f71ce5fc7e69c17d2def632f71e91cce38b1a0911093d9",
-  "message": "Updates ueber das Netz brauchen weniger freien Arbeitsspeicher, wichtig fuer Geraete mit vielen LEDs. Rund 8 KB mehr Speicher bleiben frei.",
+  "version": "0.1.278",
+  "bin": "knx-led-controller-16m-w_0.1.278.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.278.bin.gz",
+  "sha256": "0449e5abfce03d8b7f729aa735858dd796414011891b751c32949ab6be3a0cd9",
+  "message": "Dauerlog: Datum und Uhrzeit stehen jetzt auch dann an den Eintraegen, wenn nur Fehler oder Warnungen gespeichert werden.",
   "http_code": 200
 }
