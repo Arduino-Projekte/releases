@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.279",
+      "bin": "knx-led-controller-16m-w_0.1.279.bin.gz",
+      "sha256": "ede2ddc765a6dfbc7434e729ea06b8a44daca4c00c2f7194a503a1b6b31eabca",
+      "date": "2027-01-02",
+      "note": "Farb- und Helligkeitswerte ueber KNX halten laufende Animationen nicht mehr kurz an, auch wenn mehrere lange Ausgaenge dieselbe Szene zeigen."
+    },
+    {
       "version": "0.1.278",
       "bin": "knx-led-controller-16m-w_0.1.278.bin.gz",
       "sha256": "0449e5abfce03d8b7f729aa735858dd796414011891b751c32949ab6be3a0cd9",
@@ -27,13 +34,6 @@
       "sha256": "0c6c884e05f63a65744c5fa7140402b5bc625039e271bcd9b24b547d2d15d796",
       "date": "2026-12-28",
       "note": "Hinweise und Markierung verschwinden nach dem Speichern ohne Neuladen; Szeneneditor: Aenderungen speichern direkt in der Leiste oben"
-    },
-    {
-      "version": "0.1.273",
-      "bin": "knx-led-controller-16m-w_0.1.273.bin.gz",
-      "sha256": "3ea75430c41212a2f8ccc4049b94324795e570e7e3d330c5d967e68eb1230c04",
-      "date": "2026-12-28",
-      "note": "Animationen laufen unabhaengig von KNX, Webseite und Netzwerk weiter; die gemeinsame Sperre beider Prozessorkerne ist entfernt"
     }
   ]
 }

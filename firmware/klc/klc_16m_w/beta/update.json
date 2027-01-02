@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m-w_0.1.278.bin.gz",
+  "url": "knx-led-controller-16m-w_0.1.279.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.278",
-  "bin": "knx-led-controller-16m-w_0.1.278.bin.gz",
-  "file": "knx-led-controller-16m-w_0.1.278.bin.gz",
-  "sha256": "0449e5abfce03d8b7f729aa735858dd796414011891b751c32949ab6be3a0cd9",
-  "message": "Dauerlog: Datum und Uhrzeit stehen jetzt auch dann an den Eintraegen, wenn nur Fehler oder Warnungen gespeichert werden.",
+  "version": "0.1.279",
+  "bin": "knx-led-controller-16m-w_0.1.279.bin.gz",
+  "file": "knx-led-controller-16m-w_0.1.279.bin.gz",
+  "sha256": "ede2ddc765a6dfbc7434e729ea06b8a44daca4c00c2f7194a503a1b6b31eabca",
+  "message": "Farb- und Helligkeitswerte ueber KNX halten laufende Animationen nicht mehr kurz an, auch wenn mehrere lange Ausgaenge dieselbe Szene zeigen.",
   "http_code": 200
 }
