@@ -1,11 +1,11 @@
 {
-  "url": "knx-led-controller-16m_0.1.279.bin.gz",
+  "url": "knx-led-controller-16m_0.1.280.bin.gz",
   "check_ok": true,
   "update_available": false,
-  "version": "0.1.279",
-  "bin": "knx-led-controller-16m_0.1.279.bin.gz",
-  "file": "knx-led-controller-16m_0.1.279.bin.gz",
-  "sha256": "4c023b88c79f3a17b124495f49693c913eca2b472d321097f68d8daebf7f614d",
-  "message": "Farb- und Helligkeitswerte ueber KNX halten laufende Animationen nicht mehr kurz an, auch wenn mehrere lange Ausgaenge dieselbe Szene zeigen.",
+  "version": "0.1.280",
+  "bin": "knx-led-controller-16m_0.1.280.bin.gz",
+  "file": "knx-led-controller-16m_0.1.280.bin.gz",
+  "sha256": "fabc8b67bd0ae18a88bc58e342f7d1fc4615ac4e4e919032317b6aa167a86dc5",
+  "message": "Farbwechsel ueber KNX: Die LEDs gehen nicht mehr kurz aus, alle Ausgaenge blenden gleichzeitig um, und der Uebergang ruckelt nicht mehr.",
   "http_code": 200
 }

@@ -1,6 +1,13 @@
 {
   "items": [
     {
+      "version": "0.1.280",
+      "bin": "knx-led-controller-16m-w_0.1.280.bin.gz",
+      "sha256": "addc80781a94f050eac4d096b9261f5cbd30442f9cf0a63f954c9bac6b04ed5c",
+      "date": "2027-01-02",
+      "note": "Farbwechsel ueber KNX: Die LEDs gehen nicht mehr kurz aus, alle Ausgaenge blenden gleichzeitig um, und der Uebergang ruckelt nicht mehr."
+    },
+    {
       "version": "0.1.279",
       "bin": "knx-led-controller-16m-w_0.1.279.bin.gz",
       "sha256": "ede2ddc765a6dfbc7434e729ea06b8a44daca4c00c2f7194a503a1b6b31eabca",
@@ -27,13 +34,6 @@
       "sha256": "d619e53b0d5a25ce9eda28668497d461beeb45e33ba5a6bfd98722123612b098",
       "date": "2026-12-30",
       "note": "Animationen auf langen Streifen laufen wieder fluessig: Was je LED gerechnet wird, liegt im RAM und wartet nicht mehr auf den Flash"
-    },
-    {
-      "version": "0.1.274",
-      "bin": "knx-led-controller-16m-w_0.1.274.bin.gz",
-      "sha256": "0c6c884e05f63a65744c5fa7140402b5bc625039e271bcd9b24b547d2d15d796",
-      "date": "2026-12-28",
-      "note": "Hinweise und Markierung verschwinden nach dem Speichern ohne Neuladen; Szeneneditor: Aenderungen speichern direkt in der Leiste oben"
     }
   ]
 }
